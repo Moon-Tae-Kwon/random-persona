@@ -157,4 +157,4 @@ $ python3 scripts/gen_vectors.py   # 엔진·사전을 바꾼 뒤 공용 기준�
 
 ## 라이선스
 
-코드: [MIT](LICENSE). 사전 데이터: CC0-1.0 — 공개 표준에서 가져온 식별자·구조는 [DATA-SOURCES.md](DATA-SOURCES.md)에 출처를 적었습니다.
+코드: [MIT](LICENSE). 사전 데이터: [CC0-1.0](LICENSE-DATA.md) — 공개 표준에서 가져온 식별자·구조는 [DATA-SOURCES.md](DATA-SOURCES.md)에 출처를 적었습니다.

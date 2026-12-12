@@ -19,7 +19,7 @@ The file format is described in [docs/DICTIONARY-SCHEMA.md](docs/DICTIONARY-SCHE
 
 ## Licensing of contributions
 
-- Code is licensed under MIT. Dictionary data (the JSON files in `random_persona/catalog` and `random_persona/starter_catalog`) is dedicated to the public domain under CC0-1.0. See [LICENSE](LICENSE).
+- Code is licensed under MIT. Dictionary data (the JSON files in `random_persona/catalog` and `random_persona/starter_catalog`) is dedicated to the public domain under CC0-1.0. See [LICENSE](LICENSE) and [LICENSE-DATA.md](LICENSE-DATA.md).
 - By opening a pull request you agree that your code is contributed under MIT and your dictionary data under CC0-1.0.
 - Dictionary data must be either written by you, or taken from an openly licensed source. In the second case, record the source in the `source_url` and `license` fields of each record and add the source to [DATA-SOURCES.md](DATA-SOURCES.md).
 

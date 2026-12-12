@@ -1,2 +1,2 @@
-include LICENSE DATA-SOURCES.md CONTRIBUTING.md CONTRIBUTING.ko.md README.ko.md
+include LICENSE LICENSE-DATA.md DATA-SOURCES.md CONTRIBUTING.md CONTRIBUTING.ko.md README.ko.md
 recursive-include docs *.md

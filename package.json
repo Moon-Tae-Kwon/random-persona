@@ -17,6 +17,7 @@
     "README.md",
     "README.ko.md",
     "LICENSE",
+    "LICENSE-DATA.md",
     "DATA-SOURCES.md"
   ],
   "engines": {

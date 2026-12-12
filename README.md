@@ -214,5 +214,5 @@ $ python3 scripts/gen_vectors.py   # regenerate shared golden vectors after an e
 
 ## Licence
 
-Code: [MIT](LICENSE). Dictionary data: CC0-1.0, with identifiers and structure from public standards credited in
+Code: [MIT](LICENSE). Dictionary data: [CC0-1.0](LICENSE-DATA.md), with identifiers and structure from public standards credited in
 [DATA-SOURCES.md](DATA-SOURCES.md).

@@ -19,7 +19,7 @@
 
 ## 기여물의 이용조건
 
-- 코드는 MIT, 사전 데이터(`random_persona/catalog` 와 `random_persona/starter_catalog` 의 JSON 파일)는 CC0-1.0(퍼블릭 도메인 기증)입니다. [LICENSE](LICENSE) 를 보세요.
+- 코드는 MIT, 사전 데이터(`random_persona/catalog` 와 `random_persona/starter_catalog` 의 JSON 파일)는 CC0-1.0(퍼블릭 도메인 기증)입니다. [LICENSE](LICENSE) 와 [LICENSE-DATA.md](LICENSE-DATA.md) 를 보세요.
 - 변경 요청(PR)을 올리면 코드는 MIT 로, 사전 데이터는 CC0-1.0 으로 기여하는 데 동의한 것으로 봅니다.
 - 사전 데이터는 직접 작성한 것이거나, 공개 이용조건이 붙은 자료에서 온 것이어야 합니다. 뒤의 경우 레코드의 `source_url` 과 `license` 필드에 출처를 적고 [DATA-SOURCES.md](DATA-SOURCES.md) 에도 그 자료를 더합니다.
 
