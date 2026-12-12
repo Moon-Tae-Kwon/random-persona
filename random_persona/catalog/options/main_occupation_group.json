@@ -1,0 +1,191 @@
+{
+ "dimension_id": "main_occupation_group",
+ "options": [
+  {
+   "dimension_id": "main_occupation_group",
+   "option_id": "main_occupation_group.isco1",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "관리자",
+    "en": "Managers"
+   },
+   "tags": [
+    "isco:1"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.ilo.org/public/english/bureau/stat/isco/isco08/",
+   "license": "Codes, structure and English group titles follow ILO ISCO-08 (International Labour Organization), used with attribution - see DATA-SOURCES.md / Korean labels and tags are project-authored, CC0-1.0",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "main_occupation_group",
+   "option_id": "main_occupation_group.isco2",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전문가",
+    "en": "Professionals"
+   },
+   "tags": [
+    "isco:2"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "education_stage": [
+      "tertiary_completed"
+     ]
+    }
+   },
+   "source_url": "https://www.ilo.org/public/english/bureau/stat/isco/isco08/",
+   "license": "Codes, structure and English group titles follow ILO ISCO-08 (International Labour Organization), used with attribution - see DATA-SOURCES.md / Korean labels and tags are project-authored, CC0-1.0",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "main_occupation_group",
+   "option_id": "main_occupation_group.isco3",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기술공 및 준전문가",
+    "en": "Technicians and associate professionals"
+   },
+   "tags": [
+    "isco:3"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.ilo.org/public/english/bureau/stat/isco/isco08/",
+   "license": "Codes, structure and English group titles follow ILO ISCO-08 (International Labour Organization), used with attribution - see DATA-SOURCES.md / Korean labels and tags are project-authored, CC0-1.0",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "main_occupation_group",
+   "option_id": "main_occupation_group.isco4",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사무 종사자",
+    "en": "Clerical support workers"
+   },
+   "tags": [
+    "isco:4"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.ilo.org/public/english/bureau/stat/isco/isco08/",
+   "license": "Codes, structure and English group titles follow ILO ISCO-08 (International Labour Organization), used with attribution - see DATA-SOURCES.md / Korean labels and tags are project-authored, CC0-1.0",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "main_occupation_group",
+   "option_id": "main_occupation_group.isco5",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "서비스 및 판매 종사자",
+    "en": "Service and sales workers"
+   },
+   "tags": [
+    "isco:5"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.ilo.org/public/english/bureau/stat/isco/isco08/",
+   "license": "Codes, structure and English group titles follow ILO ISCO-08 (International Labour Organization), used with attribution - see DATA-SOURCES.md / Korean labels and tags are project-authored, CC0-1.0",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "main_occupation_group",
+   "option_id": "main_occupation_group.isco6",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농림어업 숙련 종사자",
+    "en": "Skilled agricultural, forestry and fishery workers"
+   },
+   "tags": [
+    "isco:6"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.ilo.org/public/english/bureau/stat/isco/isco08/",
+   "license": "Codes, structure and English group titles follow ILO ISCO-08 (International Labour Organization), used with attribution - see DATA-SOURCES.md / Korean labels and tags are project-authored, CC0-1.0",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "main_occupation_group",
+   "option_id": "main_occupation_group.isco7",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기능원 및 관련 기능 종사자",
+    "en": "Craft and related trades workers"
+   },
+   "tags": [
+    "isco:7"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.ilo.org/public/english/bureau/stat/isco/isco08/",
+   "license": "Codes, structure and English group titles follow ILO ISCO-08 (International Labour Organization), used with attribution - see DATA-SOURCES.md / Korean labels and tags are project-authored, CC0-1.0",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "main_occupation_group",
+   "option_id": "main_occupation_group.isco8",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장치·기계 조작 및 조립 종사자",
+    "en": "Plant and machine operators, and assemblers"
+   },
+   "tags": [
+    "isco:8"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.ilo.org/public/english/bureau/stat/isco/isco08/",
+   "license": "Codes, structure and English group titles follow ILO ISCO-08 (International Labour Organization), used with attribution - see DATA-SOURCES.md / Korean labels and tags are project-authored, CC0-1.0",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "main_occupation_group",
+   "option_id": "main_occupation_group.isco9",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "단순노무 종사자",
+    "en": "Elementary occupations"
+   },
+   "tags": [
+    "isco:9"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.ilo.org/public/english/bureau/stat/isco/isco08/",
+   "license": "Codes, structure and English group titles follow ILO ISCO-08 (International Labour Organization), used with attribution - see DATA-SOURCES.md / Korean labels and tags are project-authored, CC0-1.0",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "main_occupation_group",
+   "option_id": "main_occupation_group.isco0",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "군인",
+    "en": "Armed forces occupations"
+   },
+   "tags": [
+    "isco:0"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.ilo.org/public/english/bureau/stat/isco/isco08/",
+   "license": "Codes, structure and English group titles follow ILO ISCO-08 (International Labour Organization), used with attribution - see DATA-SOURCES.md / Korean labels and tags are project-authored, CC0-1.0",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "public_standard"
+  }
+ ]
+}

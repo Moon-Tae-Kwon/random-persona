@@ -1,0 +1,691 @@
+{
+ "dimension_id": "transport_mode",
+ "options": [
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.walking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주로 걸어서 이동",
+    "en": "Mostly walks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.bicycle",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자전거",
+    "en": "Bicycle"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.e_scooter",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전동 킥보드",
+    "en": "E-scooter"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.city_bus",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시내버스",
+    "en": "City bus"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.subway",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지하철",
+    "en": "Subway or metro"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.commuter_rail",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "광역 철도",
+    "en": "Commuter rail"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.school_bus",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "통학 버스",
+    "en": "School bus"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.family_car_passenger",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족 차량에 동승",
+    "en": "Rides in a family car"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.own_car",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자가용 운전",
+    "en": "Drives own car"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.electric_car",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전기차 운전",
+    "en": "Drives an electric car"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.motorcycle",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오토바이",
+    "en": "Motorcycle"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.car_sharing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "차량 공유 서비스",
+    "en": "Car sharing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 21
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.taxi_ride_hailing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "택시·호출 차량",
+    "en": "Taxi or ride hailing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.company_shuttle",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "통근 셔틀",
+    "en": "Company shuttle"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.ferry",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배편",
+    "en": "Ferry"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.mobility_aid",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "휠체어·전동 보조기기",
+    "en": "Wheelchair or mobility aid"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.community_van",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마을 버스·수요응답 교통",
+    "en": "Community van or on-demand transit"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.shared_bike",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공공 자전거 대여",
+    "en": "Public bike share"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.e_bike",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전기 자전거",
+    "en": "E-bike"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.intercity_bus",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시외·고속버스",
+    "en": "Intercity coach"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.high_speed_rail",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고속 열차",
+    "en": "High-speed rail"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.tram",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "노면 전차",
+    "en": "Tram"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.carpool",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동료와 카풀",
+    "en": "Carpools with colleagues"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.work_van",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "업무용 화물차",
+    "en": "Work van or truck"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.farm_vehicle",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "경운기·농업용 차량",
+    "en": "Farm vehicle"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.kick_scooter",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "어린이 킥보드",
+    "en": "Kick scooter"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 15
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.skateboard",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스케이트보드",
+    "en": "Skateboard"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.delivery_motorbike",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배달용 이륜차",
+    "en": "Delivery motorbike"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.rental_car",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "렌터카",
+    "en": "Rental car"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 21
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.night_bus",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "심야 버스",
+    "en": "Late-night bus"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.water_taxi",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수상 택시",
+    "en": "Water taxi"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.cable_car",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "케이블카·곤돌라",
+    "en": "Cable car or gondola"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.frequent_flights",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비행기로 자주 이동",
+    "en": "Flies often"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.rides_from_neighbours",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이웃 차를 얻어 탐",
+    "en": "Gets rides from neighbours"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.accessible_call_taxi",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "교통약자 콜택시",
+    "en": "Accessible call taxi"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.stroller_walk",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "유모차를 밀며 걸어 다님",
+    "en": "Walks with a stroller"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.own_small_boat",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "개인 소형 보트",
+    "en": "Own small boat"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.park_and_ride",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "환승 주차 후 대중교통",
+    "en": "Park and ride"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.multimodal",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 교통수단을 갈아탐",
+    "en": "Mixes several modes of transport"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "transport_mode",
+   "option_id": "transport_mode.inline_skates",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인라인스케이트",
+    "en": "Inline skates"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

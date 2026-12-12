@@ -1,0 +1,738 @@
+{
+ "dimension_id": "business_experience",
+ "options": [
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.none",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사업 경험 없음",
+    "en": "No business experience"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.school_market",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교·동아리 장터 운영 경험",
+    "en": "Ran a school or club market stall"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.family_shop_helper",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족 가게 일을 도운 경험",
+    "en": "Helped in a family shop"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.online_resale",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인 중고·리셀 판매 경험",
+    "en": "Sold items online as a side activity"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.side_project",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부업 프로젝트 운영 경험",
+    "en": "Ran a side project for income"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.failed_startup",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "창업 후 폐업 경험",
+    "en": "Started and closed a business"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.running_small_shop",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "작은 가게 운영 중",
+    "en": "Currently runs a small shop"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22,
+    "requires_tags": {
+     "employment_type": [
+      "owner"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.running_online_store",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인 스토어 운영 중",
+    "en": "Currently runs an online store"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 20
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.franchise_owner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "프랜차이즈 가맹점 운영 경험",
+    "en": "Operated a franchise outlet"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.serial_founder",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 번 창업한 경험",
+    "en": "Founded several ventures"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.co_founder_early",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "초기 스타트업 공동 창업 경험",
+    "en": "Co-founded an early-stage startup"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 20
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.inherited_business",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가업을 이어받은 경험",
+    "en": "Took over a family business"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.cooperative_member",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "협동조합·마을기업 참여 경험",
+    "en": "Took part in a cooperative or community enterprise"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.freelance_business",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "프리랜서로 직접 영업한 경험",
+    "en": "Sold own services as a freelancer"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.considering",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "창업을 구체적으로 준비 중",
+    "en": "Actively preparing to start a business"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.street_stall",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "노점·푸드트럭 운영 경험",
+    "en": "Ran a street stall or food truck"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.popup_store",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "팝업 매장을 열어 본 경험",
+    "en": "Opened a pop-up shop"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.craft_market_seller",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수공예품 장터 판매 경험",
+    "en": "Sold crafts at makers' markets"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.subscription_box",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정기 배송 상품을 기획해 본 경험",
+    "en": "Designed a subscription box product"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.app_launch",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직접 만든 앱을 출시해 본 경험",
+    "en": "Launched an app they built"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.creator_monetization",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "콘텐츠 채널로 수익을 낸 경험",
+    "en": "Earned money from a content channel"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.tutoring_business",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "과외·소규모 교습소 운영 경험",
+    "en": "Ran private tutoring or a small study centre"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 20
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.farm_direct_sales",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농산물 직거래 판매 경험",
+    "en": "Sold farm produce directly to customers"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.cafe_owner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카페를 운영한 경험",
+    "en": "Ran a café"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.restaurant_owner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "식당을 운영한 경험",
+    "en": "Ran a restaurant"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.workshop_studio",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공방·작업실 운영 중",
+    "en": "Currently runs a workshop or studio"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22,
+    "requires_tags": {
+     "employment_type": [
+      "owner"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.consulting_firm",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "1인 자문 사업 운영 중",
+    "en": "Currently runs a one-person consultancy"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 28,
+    "requires_tags": {
+     "employment_type": [
+      "owner"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.manufacturing_small",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소규모 제조 공장 운영 경험",
+    "en": "Ran a small manufacturing workshop"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.import_export",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소규모 수입·수출 거래 경험",
+    "en": "Did small-scale import and export trading"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.rental_property",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "임대 사업을 해 본 경험",
+    "en": "Ran a property rental business"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.social_venture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사회적 기업 창업 경험",
+    "en": "Founded a social enterprise"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.startup_employee_early",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "초기 스타트업 초창기 직원 경험",
+    "en": "Was an early employee at a startup"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 20
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.acquired_startup",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "창업한 회사를 매각한 경험",
+    "en": "Sold a company they founded"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.investor_angel",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "초기 기업에 투자해 본 경험",
+    "en": "Invested in early-stage companies"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.crowdfunding_campaign",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "크라우드펀딩으로 제품을 판 경험",
+    "en": "Sold a product through crowdfunding"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.event_business",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "행사 대행 사업 경험",
+    "en": "Ran an event services business"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.delivery_agency",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배달 대행 지점 운영 경험",
+    "en": "Ran a delivery agency branch"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.license_brand",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자기 상표로 상품을 낸 경험",
+    "en": "Launched products under their own label"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.student_club_venture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교 창업 동아리 활동 경험",
+    "en": "Took part in a school startup club"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "business_experience",
+   "option_id": "business_experience.failed_twice",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "두 번 이상 폐업을 겪은 경험",
+    "en": "Closed a business more than once"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 28
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

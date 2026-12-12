@@ -1,0 +1,1651 @@
+{
+ "dimension_id": "learning_interest",
+ "options": [
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.foreign_language",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "외국어",
+    "en": "Foreign languages"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.coding",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "코딩",
+    "en": "Coding"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.ai_tools",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "AI 도구 활용",
+    "en": "Using AI tools"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.data_literacy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "데이터 읽기",
+    "en": "Data literacy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.personal_finance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "개인 재무",
+    "en": "Personal finance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.investing_basics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "투자 기초",
+    "en": "Investing basics"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.cooking_skills",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요리 기술",
+    "en": "Cooking skills"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.nutrition",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영양과 식단",
+    "en": "Nutrition"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.fitness_science",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운동 원리",
+    "en": "Exercise science"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.mental_health",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마음 건강",
+    "en": "Mental health"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.parenting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "양육",
+    "en": "Parenting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.elder_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "노인 돌봄",
+    "en": "Elder care"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.home_repair",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집수리",
+    "en": "Home repair"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.gardening_skills",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "텃밭 가꾸기",
+    "en": "Gardening skills"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.music_instrument",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "악기 연주",
+    "en": "Playing an instrument"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.drawing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그림 그리기",
+    "en": "Drawing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.writing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "글쓰기",
+    "en": "Writing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.public_speaking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말하기·발표",
+    "en": "Public speaking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.history",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "역사",
+    "en": "History"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.science_news",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "과학 소식",
+    "en": "Science news"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.space",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우주",
+    "en": "Space"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.climate",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기후와 환경",
+    "en": "Climate and environment"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.law_rights",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "생활 법률과 권리",
+    "en": "Everyday law and rights"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.small_business",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소규모 창업",
+    "en": "Starting a small business"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.marketing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마케팅",
+    "en": "Marketing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.career_change",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직무 전환",
+    "en": "Career change skills"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.craft_skills",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공예 기술",
+    "en": "Craft skills"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.photography",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사진",
+    "en": "Photography"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.video_making",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영상 제작",
+    "en": "Video making"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.animals",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동물과 자연",
+    "en": "Animals and nature"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.games_strategy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "게임 전략",
+    "en": "Game strategy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.religion_philosophy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "종교와 철학",
+    "en": "Religion and philosophy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.logic_reasoning",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "논리와 추론",
+    "en": "Logic and reasoning"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.geometry_patterns",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기하와 도형",
+    "en": "Geometry and shapes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.acoustics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소리의 전달 원리",
+    "en": "How sound travels"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.geology",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "암석과 지층",
+    "en": "Rocks and geological layers"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.cartography",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지도 읽기와 제작",
+    "en": "Map reading and cartography"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.weather_observation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일상 기상 관측",
+    "en": "Everyday weather observation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.ocean_tides",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바다의 조류와 밀물·썰물",
+    "en": "Ocean currents and tides"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.water_systems",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "상하수도의 작동 원리",
+    "en": "How water supply and drainage systems work"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.transport_networks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "교통망의 구조",
+    "en": "Transport network structure"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.building_design",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "건축 공간 설계",
+    "en": "Architectural space design"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.material_properties",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "생활 재료의 성질",
+    "en": "Properties of everyday materials"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.electric_circuits",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전기 회로 기초",
+    "en": "Electric circuit basics"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.mechanical_motion",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기계의 움직임 원리",
+    "en": "Principles of mechanical motion"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.textile_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "섬유의 특성과 관리",
+    "en": "Textile properties and care"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.archival_preservation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기록물 보존",
+    "en": "Archival preservation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.media_literacy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보도와 광고 읽기",
+    "en": "Interpreting news reports and advertisements"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.information_search",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자료 검색과 출처 확인",
+    "en": "Information search and source checking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.digital_security",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "디지털 보안 기초",
+    "en": "Digital security basics"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.accessible_design",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "접근성을 고려한 설계",
+    "en": "Design for accessibility"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.negotiation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "협상과 합의",
+    "en": "Negotiation and agreement"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.conflict_mediation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "갈등 중재",
+    "en": "Conflict mediation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.listening_skills",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "경청과 질문",
+    "en": "Listening and asking questions"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.project_planning",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "프로젝트 일정 계획",
+    "en": "Project scheduling"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.logistics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물류와 유통 흐름",
+    "en": "Logistics and distribution"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.sign_language",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수어 의사소통",
+    "en": "Sign language communication"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.braille",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "점자 읽기",
+    "en": "Braille reading"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.first_aid",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "응급처치 기초",
+    "en": "First aid basics"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.stage_lighting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무대 조명 원리",
+    "en": "Principles of stage lighting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.astronomy_observing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "별자리와 천체 관측",
+    "en": "Stargazing and sky observation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.botany",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "식물의 구조와 생장",
+    "en": "Plant structure and growth"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.insect_ecology",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "곤충의 생태",
+    "en": "Insect ecology"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.bird_watching_id",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새 구별하기",
+    "en": "Identifying birds"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.marine_biology",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바다 생물",
+    "en": "Marine life"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.genetics_basics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "유전의 원리",
+    "en": "How inheritance works"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.human_anatomy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사람 몸의 구조",
+    "en": "Human anatomy"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.chemistry_kitchen",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부엌에서 보는 화학",
+    "en": "Kitchen chemistry"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.renewable_energy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "재생에너지 기술",
+    "en": "Renewable energy technology"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.robotics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "로봇 만들기",
+    "en": "Building robots"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.electronics_tinkering",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전자 부품 다루기",
+    "en": "Tinkering with electronics"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.three_d_printing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "입체 출력과 모델링",
+    "en": "Three-dimensional printing and modelling"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.app_making",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "간단한 앱 만들기",
+    "en": "Making simple apps"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.spreadsheet_skills",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "표 계산 프로그램 활용",
+    "en": "Spreadsheet skills"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.statistics_everyday",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "생활 속 통계 읽기",
+    "en": "Reading everyday statistics"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.economics_news",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "경제 뉴스 이해",
+    "en": "Understanding economic news"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.real_estate_knowledge",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부동산 기초 지식",
+    "en": "Property basics"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.tax_knowledge",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세금 상식",
+    "en": "Tax know-how"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.retirement_planning_study",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "노후 설계",
+    "en": "Planning for later life"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 35
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.world_cultures",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세계 여러 문화",
+    "en": "Cultures of the world"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.local_history",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우리 동네의 옛이야기",
+    "en": "History of the local area"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.art_history",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미술사",
+    "en": "Painting and sculpture through the ages"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.classical_music_listening",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고전 음악 감상",
+    "en": "Listening to classical music"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.film_analysis",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영화 깊이 보기",
+    "en": "Film analysis"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.poetry",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시 읽기와 쓰기",
+    "en": "Reading and writing poetry"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.calligraphy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "붓글씨와 손글씨",
+    "en": "Calligraphy and handwriting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.fashion_styling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "옷 조합과 스타일링",
+    "en": "Clothing and styling"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.interior_design",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집 꾸미기와 공간 배치",
+    "en": "Interior decorating and layout"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.woodworking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "목공",
+    "en": "Woodworking"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.sewing_mending",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바느질과 옷 수선",
+    "en": "Sewing and mending"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.baking_bread",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "빵 굽기",
+    "en": "Bread baking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.fermentation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "발효 음식 만들기",
+    "en": "Making fermented foods"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.coffee_tea",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "커피와 차",
+    "en": "Coffee and tea"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.pet_training",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반려동물 훈련",
+    "en": "Training pets"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.childhood_development",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아이 발달 과정",
+    "en": "Child development"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.psychology_basics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "심리학 입문",
+    "en": "Introductory psychology"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.sleep_science",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "잠의 과학",
+    "en": "The science of sleep"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.yoga_meditation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요가와 명상",
+    "en": "Yoga and meditation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.self_defense",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "호신술",
+    "en": "Self-defence skills"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_interest",
+   "option_id": "learning_interest.volunteer_skills",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "봉사에 필요한 기술",
+    "en": "Skills for volunteering"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

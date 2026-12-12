@@ -1,0 +1,581 @@
+{
+ "dimension_id": "migration_experience",
+ "options": [
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.none",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이주 경험 없음",
+    "en": "No migration experience"
+   },
+   "tags": [
+    "none"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.domestic_once",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "국내 다른 지역으로 한 번 이주",
+    "en": "Moved once within the country"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.domestic_frequent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "국내에서 잦은 이사",
+    "en": "Moved frequently within the country"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.rural_to_urban",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농촌에서 도시로 이주",
+    "en": "Moved from rural to urban area"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.urban_to_rural",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도시에서 농촌으로 귀촌",
+    "en": "Moved from city to countryside"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.study_abroad_short",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "단기 유학·교환학생 경험",
+    "en": "Short study abroad or exchange"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.study_abroad_long",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장기 유학 경험",
+    "en": "Long-term study abroad"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.work_abroad",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해외 취업 경험",
+    "en": "Worked abroad"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.immigrant_first_gen",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이민 1세대",
+    "en": "First-generation immigrant"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.immigrant_child",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "어릴 때 가족과 함께 이민",
+    "en": "Immigrated with family as a child"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.second_gen",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이민 2세대",
+    "en": "Second-generation immigrant"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.returnee",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해외 거주 후 귀국",
+    "en": "Returned after living abroad"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.expat_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주재원 가족으로 해외 거주",
+    "en": "Lived abroad as an expat family member"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.digital_nomad",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 나라를 옮겨 다니며 원격 근무",
+    "en": "Works remotely while moving between countries"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.seasonal_mover",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "계절에 따라 거주지를 옮김",
+    "en": "Moves seasonally between places"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.moved_for_university",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대학 진학으로 고향을 떠남",
+    "en": "Left home to attend university"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.moved_for_job",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일자리를 따라 다른 지역으로 옮김",
+    "en": "Moved to another region for work"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.moved_for_marriage",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "결혼하며 배우자의 지역으로 옮김",
+    "en": "Moved to a spouse's region after marrying"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.moved_for_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족을 돌보려고 거처를 옮김",
+    "en": "Relocated to care for family"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.returned_hometown",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "타지 생활 후 고향으로 돌아옴",
+    "en": "Returned to their hometown after years away"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.transfer_household",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부모의 전근으로 여러 지역을 거침",
+    "en": "Moved around as a child because of a parent's job transfers"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.military_relocations",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직업 군인 가족으로 자주 옮김",
+    "en": "Moved often as a military family"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.island_to_mainland",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "섬에서 육지로 나옴",
+    "en": "Moved from an island to the mainland"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.city_to_city_big",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지방 도시에서 수도권으로 옮김",
+    "en": "Moved from a regional city to the capital area"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.capital_to_regional",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수도권에서 지방 도시로 옮김",
+    "en": "Moved from the capital area to a regional city"
+   },
+   "tags": [
+    "domestic"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.working_holiday",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해외 일하며 여행하기 체험",
+    "en": "Did a working holiday overseas"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.overseas_language_course",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해외 어학연수 경험",
+    "en": "Took a language course overseas"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.cross_border_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "국경을 넘나드는 가족 사이에서 성장",
+    "en": "Grew up between families in two countries"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.marriage_migration",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "결혼으로 다른 나라에 정착",
+    "en": "Settled in another country through marriage"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_experience",
+   "option_id": "migration_experience.retired_abroad",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "은퇴 후 해외로 거처를 옮김",
+    "en": "Moved abroad after retiring"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {
+    "age_min": 55
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

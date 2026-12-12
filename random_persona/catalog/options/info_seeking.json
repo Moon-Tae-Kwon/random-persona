@@ -1,0 +1,869 @@
+{
+ "dimension_id": "info_seeking",
+ "options": [
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.ask_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족에게 먼저 물어봄",
+    "en": "Asks family first"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.ask_friends",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "친구·동료에게 물어봄",
+    "en": "Asks friends or colleagues"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.ask_teacher",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "선생님·전문가에게 물어봄",
+    "en": "Asks a teacher or expert"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.search_engine",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "검색 엔진으로 찾아봄",
+    "en": "Uses a search engine"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.video_search",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영상으로 찾아봄",
+    "en": "Searches for videos"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.ai_chat",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "AI 챗봇에게 물어봄",
+    "en": "Asks an AI chatbot"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.community_forum",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "커뮤니티 게시판을 뒤짐",
+    "en": "Digs through community forums"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.social_feed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "SNS 피드에서 접함",
+    "en": "Picks things up from social feeds"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.official_sources",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공식 자료를 확인함",
+    "en": "Checks official sources"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.books_library",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "책·도서관을 찾음",
+    "en": "Turns to books and libraries"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.newspaper_tv",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "신문·방송에 의존함",
+    "en": "Relies on newspapers and TV"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.reviews_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "후기부터 읽음",
+    "en": "Reads reviews first"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.cross_checker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 출처를 교차 확인함",
+    "en": "Cross-checks multiple sources"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.experiment",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직접 해 보고 판단함",
+    "en": "Tries it out to find out"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.newsletter",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "뉴스레터·구독 콘텐츠로 챙김",
+    "en": "Follows newsletters and subscriptions"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.word_of_mouth",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동네 입소문에 의존함",
+    "en": "Relies on local word of mouth"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.manual_reader",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "설명서를 처음부터 읽음",
+    "en": "Reads the manual from the start"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.podcasts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "팟캐스트로 들음",
+    "en": "Listens to podcasts"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.service_desk",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주민센터·안내 창구에 물어봄",
+    "en": "Asks at a community service desk"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.pharmacist_doctor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "약사·의사에게 물어봄",
+    "en": "Asks a pharmacist or doctor"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.store_staff",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "매장 직원에게 물어봄",
+    "en": "Asks store staff"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.online_courses",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인 강의를 찾아 들음",
+    "en": "Takes online courses"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.papers_reports",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "논문·보고서를 찾아 읽음",
+    "en": "Reads papers and reports"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.online_encyclopedia",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인 백과사전부터 봄",
+    "en": "Starts with an online encyclopedia"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.group_chat",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "단체 대화방에 물어봄",
+    "en": "Asks in group chats"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.price_comparison",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가격 비교 사이트를 봄",
+    "en": "Checks price-comparison sites"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.radio",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "라디오로 소식을 들음",
+    "en": "Gets news from the radio"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.saved_archive",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자료를 모아 두고 필요할 때 꺼냄",
+    "en": "Saves material and pulls it out when needed"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.goes_in_person",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직접 찾아가 물어봄",
+    "en": "Goes in person to ask"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.helpline",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고객 상담 전화로 물어봄",
+    "en": "Calls the customer helpline"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.talks_sessions",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "강연·설명회에 참석",
+    "en": "Attends talks and info sessions"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.trusted_mentor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "믿는 선배에게 조언을 구함",
+    "en": "Asks a trusted mentor"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.short_videos",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "짧은 영상으로 훑어봄",
+    "en": "Skims short-form videos"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.raw_statistics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "원자료·통계를 직접 봄",
+    "en": "Looks at raw data and statistics"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.skips_research",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "찾아보지 않고 그냥 함",
+    "en": "Skips research and just goes ahead"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.one_familiar_source",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "늘 보던 한 곳만 봄",
+    "en": "Sticks to one familiar source"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.illustrated_guides",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그림 설명서·도표를 찾음",
+    "en": "Looks for illustrated guides and diagrams"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.asks_younger_relatives",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자녀·손주에게 물어봄",
+    "en": "Asks their children or grandchildren"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 35
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.study_group",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스터디 모임에서 함께 알아봄",
+    "en": "Looks things up with a study group"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.librarian",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사서에게 물어봄",
+    "en": "Asks a librarian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.keyword_alerts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "키워드 알림을 걸어 둠",
+    "en": "Sets keyword alerts"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.question_sites",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "질문 답변 사이트에 질문을 올림",
+    "en": "Posts on question-and-answer sites"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.notice_boards",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "게시판·안내문을 챙겨 봄",
+    "en": "Reads notice boards and flyers"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.specialist_blogs",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전문가 블로그를 구독",
+    "en": "Follows specialist blogs"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.translated_sources",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "외국어 자료까지 번역해 봄",
+    "en": "Translates sources in other languages"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.old_records",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "예전 기사·기록을 찾아봄",
+    "en": "Looks up old articles and records"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.observes_firsthand",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직접 관찰하며 알아냄",
+    "en": "Learns by observing firsthand"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.asks_neighbours",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이웃에게 물어봄",
+    "en": "Asks neighbours"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.place_ratings",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지도 앱의 장소 평가를 봄",
+    "en": "Checks place ratings in map apps"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "info_seeking",
+   "option_id": "info_seeking.fact_check_services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사실 확인 기관 자료를 찾음",
+    "en": "Consults fact-checking services"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

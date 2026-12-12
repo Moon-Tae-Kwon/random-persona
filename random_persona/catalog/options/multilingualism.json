@@ -1,0 +1,214 @@
+{
+ "dimension_id": "multilingualism",
+ "options": [
+  {
+   "dimension_id": "multilingualism",
+   "option_id": "multilingualism.monolingual",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한 언어만 사용",
+    "en": "Uses one language"
+   },
+   "tags": [
+    "mono"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "multilingualism",
+   "option_id": "multilingualism.dialect_and_standard",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지역어와 표준어를 오가며 사용",
+    "en": "Switches between a regional variety and the standard language"
+   },
+   "tags": [
+    "mono"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "multilingualism",
+   "option_id": "multilingualism.bilingual_home_society",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가정 언어와 사회 언어가 다른 이중 언어",
+    "en": "Bilingual: home language differs from the community language"
+   },
+   "tags": [
+    "bi"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "multilingualism",
+   "option_id": "multilingualism.bilingual_balanced",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "두 언어를 고르게 쓰는 이중 언어",
+    "en": "Bilingual: uses two languages about equally"
+   },
+   "tags": [
+    "bi"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "multilingualism",
+   "option_id": "multilingualism.bilingual_school_work",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교·직장에서 익힌 제2언어를 함께 사용",
+    "en": "Also uses a second language learned at school or work"
+   },
+   "tags": [
+    "bi"
+   ],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "multilingualism",
+   "option_id": "multilingualism.heritage_listener",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가정 언어를 알아듣지만 말하기는 서툼",
+    "en": "Understands the home language but speaks it less"
+   },
+   "tags": [
+    "bi"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "multilingualism",
+   "option_id": "multilingualism.multilingual",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세 개 이상의 언어를 사용",
+    "en": "Uses three or more languages"
+   },
+   "tags": [
+    "multi"
+   ],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "multilingualism",
+   "option_id": "multilingualism.sign_language_primary",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수어를 주 언어로 사용",
+    "en": "Uses a sign language as the main language"
+   },
+   "tags": [
+    "sign"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "multilingualism",
+   "option_id": "multilingualism.sign_and_spoken",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수어와 음성·문자 언어를 함께 사용",
+    "en": "Uses both a sign language and a spoken or written language"
+   },
+   "tags": [
+    "sign"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "multilingualism",
+   "option_id": "multilingualism.learning_local_language",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "거주지 언어를 새로 배우는 중",
+    "en": "Learning the local language"
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "multilingualism",
+   "option_id": "multilingualism.literacy_learning",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "글 읽기·쓰기를 배우는 중",
+    "en": "Learning to read and write"
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "education_stage": [
+      "tertiary",
+      "tertiary_completed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "random-persona": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/Moon-Tae-Kwon/random-persona", "random-persona", "mcp"]
+    }
+  }
+}

@@ -1,0 +1,531 @@
+{
+ "dimension_id": "era_perspective",
+ "options": [
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.future_optimist",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미래는 더 나아진다고 봄",
+    "en": "Believes the future will be better"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.future_worrier",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미래가 걱정스러움",
+    "en": "Worried about the future"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.nostalgic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "예전 방식이 좋았다고 느낌",
+    "en": "Feels the old ways were better"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.present_focused",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지금 이 순간에 집중",
+    "en": "Focused on the present"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.analog_attached",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아날로그에 애착",
+    "en": "Attached to analogue ways"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.digital_native_view",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "디지털이 당연한 세대 감각",
+    "en": "Takes digital life for granted"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 39
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.bridge_generation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아날로그와 디지털을 모두 겪음",
+    "en": "Lived through both analogue and digital eras"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 35
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.long_memory",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "긴 세월의 변화를 직접 겪음",
+    "en": "Has lived through decades of change"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 60
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.tradition_keeper",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전통을 이어야 한다고 봄",
+    "en": "Thinks traditions should be kept"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.change_embracer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "변화를 반기는 편",
+    "en": "Welcomes change"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.cyclical_view",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "유행은 돌고 돈다고 봄",
+    "en": "Thinks trends come back around"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.next_generation_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다음 세대를 기준으로 생각",
+    "en": "Thinks in terms of the next generation"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.tech_cautious",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기술 변화가 너무 빠르다고 느낌",
+    "en": "Feels technology changes too fast"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.climate_conscious_era",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기후 위기 시대라는 인식",
+    "en": "Sees this as the era of climate crisis"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.trusts_science",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "과학이 문제를 풀어 줄 거라 믿음",
+    "en": "Trusts science to solve problems"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.slow_living",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "느리게 사는 삶을 지향",
+    "en": "Prefers a slower way of life"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.daily_life_over_trends",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시대보다 당장의 생활이 중요함",
+    "en": "Daily life matters more than big trends"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.local_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세계화보다 지역을 먼저 봄",
+    "en": "Puts the local ahead of the global"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.borderless_world",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "국경 없는 세상을 당연하게 여김",
+    "en": "Sees a borderless world as normal"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.remembers_hard_times",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "어려운 시절을 기억해 아끼며 삶",
+    "en": "Remembers hard times and lives frugally"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 50
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.trend_follower",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "유행을 빠르게 따라감",
+    "en": "Quick to follow new trends"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.hype_skeptic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새 유행에 쉽게 휩쓸리지 않음",
+    "en": "Hard to sway with hype"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.intelligent_machines_era",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인공지능 시대가 왔다고 느낌",
+    "en": "Feels the age of artificial intelligence has arrived"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.aging_society",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고령화 사회를 체감함",
+    "en": "Feels society growing older around them"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.generation_gap",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세대 차이를 크게 느낌",
+    "en": "Feels a wide generation gap"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.bridges_generations",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세대 사이를 잇고 싶어 함",
+    "en": "Wants to bridge generations"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.recovery_lessons",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "위기 뒤 다시 일어선 경험을 중시",
+    "en": "Values lessons from recovering after a crisis"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.best_time_now",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지금이 가장 좋은 때라고 느낌",
+    "en": "Feels now is the best time to be alive"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.history_lessons",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "역사에서 배워야 한다고 봄",
+    "en": "Believes history holds lessons"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "era_perspective",
+   "option_id": "era_perspective.undecided_future",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미래가 어떨지 판단을 미룸",
+    "en": "Undecided about where things are heading"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

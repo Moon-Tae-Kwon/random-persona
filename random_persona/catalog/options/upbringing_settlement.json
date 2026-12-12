@@ -1,0 +1,533 @@
+{
+ "dimension_id": "upbringing_settlement",
+ "options": [
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.metro_core",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대도시 도심",
+    "en": "Big-city centre"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.metro_residential",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대도시 주택가",
+    "en": "Big-city residential district"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.metro_dense_housing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대도시의 공동주택 밀집 지역",
+    "en": "Dense apartment area of a big city"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.regional_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지방 중심 도시",
+    "en": "Regional hub city"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.industrial_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공업 도시",
+    "en": "Industrial city"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.port_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "항구 도시",
+    "en": "Port city"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.suburb_new_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "교외 신도시",
+    "en": "Suburban new town"
+   },
+   "tags": [
+    "suburban"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.metro_outskirts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대도시 외곽 주거지",
+    "en": "Residential outskirts of a big city"
+   },
+   "tags": [
+    "suburban"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.satellite_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대도시 주변 위성 도시",
+    "en": "Satellite city near a big city"
+   },
+   "tags": [
+    "suburban"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.small_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중소도시",
+    "en": "Small or mid-sized city"
+   },
+   "tags": [
+    "town"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.county_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "읍내·군 소재지",
+    "en": "County town"
+   },
+   "tags": [
+    "town"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.market_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장이 서는 소읍",
+    "en": "Small market town"
+   },
+   "tags": [
+    "town"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.farming_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농촌 마을",
+    "en": "Farming village"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.fishing_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "어촌 마을",
+    "en": "Fishing village"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.mountain_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "산촌 마을",
+    "en": "Mountain village"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.pastoral_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "목축 지대의 마을",
+    "en": "Village in a herding area"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.island_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "섬 마을",
+    "en": "Island village"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.remote_island",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "뭍에서 먼 외딴 섬",
+    "en": "Remote island far from the mainland"
+   },
+   "tags": [
+    "remote"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.remote_highland",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "외딴 고지대·오지",
+    "en": "Remote highland or backcountry"
+   },
+   "tags": [
+    "remote"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "origin_region": [
+      "rural"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.nomadic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "유목·이동 생활",
+    "en": "Nomadic or itinerant life"
+   },
+   "tags": [
+    "mobile"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "origin_region": [
+      "mobile"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.moved_often",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 곳을 옮겨 다님",
+    "en": "Moved between many places"
+   },
+   "tags": [
+    "mobile"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "origin_region": [
+      "mobile"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "option_id": "upbringing_settlement.city_and_country",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도시와 시골을 오가며 지냄",
+    "en": "Split between city and countryside"
+   },
+   "tags": [
+    "mobile"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "origin_region": [
+      "mobile"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

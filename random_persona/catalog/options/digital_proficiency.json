@@ -1,0 +1,527 @@
+{
+ "dimension_id": "digital_proficiency",
+ "options": [
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.minimal",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전화·문자 정도만 사용",
+    "en": "Uses only calls and texts"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 40
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.needs_help",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새 기능은 주변 도움을 받아 사용",
+    "en": "Needs help with new features"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.basic_user",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "메신저·검색 등 기본 기능 사용",
+    "en": "Comfortable with basic apps"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.everyday_user",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일상 대부분을 앱으로 처리",
+    "en": "Handles most daily tasks with apps"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.power_user",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "단축키·자동화까지 활용",
+    "en": "Uses shortcuts and automation"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.troubleshooter",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주변 사람의 기기 문제를 해결해 줌",
+    "en": "Fixes devices for people around them"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.maker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직접 도구·스크립트를 만들어 씀",
+    "en": "Builds own tools and scripts"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.professional",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "IT를 직업으로 다룸",
+    "en": "Works with IT professionally"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.selective_minimalist",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "잘 알지만 의도적으로 적게 씀",
+    "en": "Skilled but deliberately uses little"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.supervised_user",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보호자 관리 아래 제한적으로 사용",
+    "en": "Uses devices under guardian supervision"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 15
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.relearning_basics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오랜 공백 뒤 다시 배우는 중",
+    "en": "Relearning digital basics after a long break"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.voice_and_camera",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "음성 입력과 사진 찍기 위주로 사용",
+    "en": "Mostly uses voice input and the camera"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.written_steps",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "알려 준 순서를 메모해 따라 함",
+    "en": "Writes down steps others show and follows them"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.online_payments_alone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인 결제·송금을 혼자 처리",
+    "en": "Handles online payments and transfers alone"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.security_minded",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보안 설정을 꼼꼼히 챙김",
+    "en": "Carefully manages security settings"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.cloud_organizer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사진·파일을 클라우드에 정리해 둠",
+    "en": "Keeps photos and files organised in the cloud"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.spreadsheet_fluent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "표 계산 프로그램을 능숙하게 다룸",
+    "en": "Fluent with spreadsheets"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.video_tutorial_learner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영상 강좌로 새 프로그램을 혼자 익힘",
+    "en": "Learns new software from video tutorials"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.gaming_fluent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "게임으로 익힌 기기 감각이 좋음",
+    "en": "Picked up device skills through gaming"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.media_editing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사진·영상 편집 도구를 다룸",
+    "en": "Uses photo and video editing tools"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.slow_typist",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화면 자판 입력이 느림",
+    "en": "Types slowly on touch keyboards"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.settings_avoider",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "설정 화면은 건드리지 않음",
+    "en": "Never touches the settings screen"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.zoom_and_read_aloud",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "글씨 확대·읽어 주기 기능에 기대 사용",
+    "en": "Relies on zoom and read-aloud features"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.feature_explorer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새 기능이 나오면 먼저 만져 봄",
+    "en": "Tries new features as soon as they appear"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.privacy_hardened",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "추적 차단·광고 차단을 직접 설정",
+    "en": "Sets up tracker and ad blocking"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.home_network_admin",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집 인터넷 공유기를 직접 관리",
+    "en": "Manages the home router"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.school_taught",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교 수업에서 배운 만큼 사용",
+    "en": "Uses what was taught in school classes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.work_software_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "업무 프로그램만 능숙함",
+    "en": "Skilled only with work software"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.scam_spotter",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사기 문자를 잘 가려냄",
+    "en": "Good at spotting scam messages"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.regular_backups",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정기적으로 자료를 백업해 둠",
+    "en": "Backs up data regularly"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

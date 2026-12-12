@@ -1,0 +1,37 @@
+{
+  "name": "random-persona",
+  "version": "0.2.0",
+  "description": "Draw random fictional personas from a 66-dimension attribute dictionary - a dependency-free library and CLI. The same engine as the Python package: same seed, same people.",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./js/src/index.mjs",
+  "bin": {
+    "random-persona": "js/bin/random-persona.mjs"
+  },
+  "files": [
+    "js/src",
+    "js/bin",
+    "random_persona/catalog",
+    "random_persona/starter_catalog",
+    "random_persona/schema",
+    "README.md",
+    "README.ko.md",
+    "LICENSE",
+    "DATA-SOURCES.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test js/test/*.test.mjs"
+  },
+  "repository": "github:Moon-Tae-Kwon/random-persona",
+  "keywords": [
+    "persona",
+    "random",
+    "diversity",
+    "user-research",
+    "llm",
+    "agents"
+  ]
+}

@@ -1,0 +1,725 @@
+{
+ "dimension_id": "living_environment",
+ "options": [
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.metro_core",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대도시 도심",
+    "en": "Metropolitan core"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.metro_residential",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대도시 주거 밀집 지역",
+    "en": "Dense residential district of a big city"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.suburb",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대도시 근교 교외",
+    "en": "Suburb"
+   },
+   "tags": [
+    "suburban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.new_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "계획 신도시",
+    "en": "Planned new town"
+   },
+   "tags": [
+    "suburban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.small_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중소도시",
+    "en": "Small city"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.old_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "구도심·원도심",
+    "en": "Old town centre"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.industrial_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공단 인근",
+    "en": "Near an industrial zone"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.university_district",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대학가",
+    "en": "University district"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.market_district",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전통시장 인근",
+    "en": "Next to a traditional market"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.rural_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농촌 마을",
+    "en": "Farming village"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.fishing_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "어촌 마을",
+    "en": "Fishing village"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.mountain_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "산간 마을",
+    "en": "Mountain village"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.island",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "섬",
+    "en": "Island"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.tourist_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "관광지",
+    "en": "Tourist area"
+   },
+   "tags": [
+    "mixed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.border_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "접경 지역",
+    "en": "Border area"
+   },
+   "tags": [
+    "mixed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.remote_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인구 희소 오지",
+    "en": "Sparsely populated remote area"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.station_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "역세권 상업 지역",
+    "en": "Commercial area around a rail station"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.riverside_apartments",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "강변 아파트 단지",
+    "en": "Riverside apartment complex"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.hillside_neighborhood",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "언덕 위 오래된 주택가",
+    "en": "Older hillside housing area"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.office_district",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "업무 지구 인근",
+    "en": "Next to a business district"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.nightlife_district",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "유흥가 인근",
+    "en": "Near a nightlife strip"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.redevelopment_zone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "재개발 진행 지역",
+    "en": "Area under redevelopment"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.satellite_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대도시 위성 도시",
+    "en": "Satellite city of a metropolis"
+   },
+   "tags": [
+    "suburban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.commuter_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "통근자가 많은 베드타운",
+    "en": "Commuter dormitory town"
+   },
+   "tags": [
+    "suburban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.gated_complex",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대단지 아파트가 모인 교외",
+    "en": "Suburb of large apartment estates"
+   },
+   "tags": [
+    "suburban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.farm_edge_suburb",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "논밭과 맞닿은 도시 외곽",
+    "en": "Urban fringe bordering farmland"
+   },
+   "tags": [
+    "suburban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.logistics_hub",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물류 단지 주변",
+    "en": "Around a logistics park"
+   },
+   "tags": [
+    "mixed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.port_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "항구 도시",
+    "en": "Port city"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.coastal_resort",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해안 휴양지",
+    "en": "Coastal resort town"
+   },
+   "tags": [
+    "mixed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.hot_spring_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온천 관광 마을",
+    "en": "Hot-spring town"
+   },
+   "tags": [
+    "mixed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.military_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "군부대 인근 마을",
+    "en": "Town next to a military base"
+   },
+   "tags": [
+    "mixed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.mining_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "옛 탄광 지역",
+    "en": "Former mining area"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.county_seat",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "군청 소재지 읍내",
+    "en": "Small county seat town"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.orchard_valley",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "과수원이 많은 계곡 마을",
+    "en": "Orchard valley village"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.plains_farm",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "넓은 평야의 농가",
+    "en": "Farmstead on open plains"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.highland_farm",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고랭지 농업 지역",
+    "en": "Highland farming area"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.reclaimed_land",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "간척지 마을",
+    "en": "Village on reclaimed land"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.airport_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공항 주변 지역",
+    "en": "Near an airport"
+   },
+   "tags": [
+    "mixed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.research_park",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연구 단지 인근",
+    "en": "Near a research park"
+   },
+   "tags": [
+    "suburban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.creative_district",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공방·작업실이 모인 동네",
+    "en": "Neighbourhood of workshops and studios"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

@@ -1,0 +1,3321 @@
+{
+ "dimension_id": "hobby",
+ "options": [
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.reading_novels",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소설 읽기",
+    "en": "Reading novels"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.reading_comics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "만화·웹툰 보기",
+    "en": "Reading comics and webtoons"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.journaling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일기 쓰기",
+    "en": "Journaling"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.poetry",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시 쓰기",
+    "en": "Writing poetry"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.blogging",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "블로그 운영",
+    "en": "Blogging"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.drawing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그림 그리기",
+    "en": "Drawing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.watercolor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수채화",
+    "en": "Watercolour painting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.calligraphy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "캘리그래피",
+    "en": "Calligraphy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.pottery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도예",
+    "en": "Pottery"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.knitting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "뜨개질",
+    "en": "Knitting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.sewing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바느질·옷 수선",
+    "en": "Sewing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.woodworking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "목공",
+    "en": "Woodworking"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.model_building",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "프라모델 조립",
+    "en": "Scale model building"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.origami",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "종이접기",
+    "en": "Origami"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.photography",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사진 촬영",
+    "en": "Photography"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.video_editing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영상 편집",
+    "en": "Video editing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.singing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "노래 부르기",
+    "en": "Singing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.choir",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "합창",
+    "en": "Choir"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.guitar",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기타 연주",
+    "en": "Playing guitar"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.piano",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "피아노 연주",
+    "en": "Playing piano"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.drums",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "드럼 연주",
+    "en": "Playing drums"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.dance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "춤",
+    "en": "Dancing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.theater",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연극 활동",
+    "en": "Amateur theatre"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.board_games",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보드게임",
+    "en": "Board games"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.chess_go",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "체스·바둑",
+    "en": "Chess or Go"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.puzzles",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "퍼즐 맞추기",
+    "en": "Jigsaw and logic puzzles"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.video_games",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비디오 게임",
+    "en": "Video games"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.mobile_games",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모바일 게임",
+    "en": "Mobile games"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.tabletop_rpg",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "테이블 롤플레잉 게임",
+    "en": "Tabletop role-playing games"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.soccer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "축구",
+    "en": "Football (soccer)"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.basketball",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농구",
+    "en": "Basketball"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.badminton",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배드민턴",
+    "en": "Badminton"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.table_tennis",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "탁구",
+    "en": "Table tennis"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.swimming",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수영",
+    "en": "Swimming"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.running",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "달리기",
+    "en": "Running"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.hiking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "등산",
+    "en": "Hiking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.cycling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자전거 타기",
+    "en": "Cycling"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.yoga",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요가",
+    "en": "Yoga"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.strength_training",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "근력 운동",
+    "en": "Strength training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.martial_arts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무술",
+    "en": "Martial arts"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.climbing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "클라이밍",
+    "en": "Climbing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.fishing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "낚시",
+    "en": "Fishing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.camping",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "캠핑",
+    "en": "Camping"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.gardening",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "텃밭·정원 가꾸기",
+    "en": "Gardening"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.houseplants",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "실내 식물 키우기",
+    "en": "Keeping houseplants"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.bird_watching",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새 관찰",
+    "en": "Bird watching"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.stargazing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "별 보기",
+    "en": "Stargazing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.pet_training",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반려동물 훈련",
+    "en": "Pet training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.cooking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요리",
+    "en": "Cooking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.baking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "베이킹",
+    "en": "Baking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.coffee_brewing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "커피 내리기",
+    "en": "Coffee brewing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.tea_ceremony",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "차 마시기·다도",
+    "en": "Tea appreciation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.fermentation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "발효 음식 만들기",
+    "en": "Fermenting foods"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.volunteering",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "봉사 활동",
+    "en": "Volunteering"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.language_exchange",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "언어 교환 모임",
+    "en": "Language exchange meetups"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.coding_projects",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "취미 코딩",
+    "en": "Hobby coding"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.electronics_diy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전자 공작",
+    "en": "DIY electronics"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.home_diy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집 꾸미기·수리",
+    "en": "Home DIY"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.thrifting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중고 가게 탐방",
+    "en": "Thrift shopping"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.podcasts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "팟캐스트 듣기",
+    "en": "Listening to podcasts"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.film_watching",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영화 감상",
+    "en": "Watching films"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.drama_series",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "드라마 몰아보기",
+    "en": "Binge-watching series"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.sports_fandom",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스포츠 팀 응원",
+    "en": "Following a sports team"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.music_fandom",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가수·밴드 팬 활동",
+    "en": "Music fandom"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.museum_visits",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전시·박물관 관람",
+    "en": "Visiting museums and exhibitions"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.local_walks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동네 산책",
+    "en": "Neighbourhood walks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.radio_listening",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "라디오 듣기",
+    "en": "Listening to radio"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.crossword",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "낱말 퍼즐",
+    "en": "Crosswords"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.genealogy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족사 기록",
+    "en": "Recording family history"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.reading_nonfiction",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "교양서 읽기",
+    "en": "Reading non-fiction"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.reading_web_novels",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "웹소설 읽기",
+    "en": "Reading web novels"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.audiobooks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오디오북 듣기",
+    "en": "Listening to audiobooks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.book_club",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "독서 모임",
+    "en": "Book club"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.short_story_writing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "단편 소설 쓰기",
+    "en": "Writing short stories"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.letter_writing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손편지 쓰기",
+    "en": "Writing letters by hand"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.hand_copying_texts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "필사",
+    "en": "Copying texts by hand"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.newsletter_writing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "뉴스레터 발행",
+    "en": "Writing a newsletter"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.comics_drawing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "만화 그리기",
+    "en": "Drawing comics"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.oil_painting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "유화",
+    "en": "Oil painting"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.ink_wash_painting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수묵화",
+    "en": "Ink wash painting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.folk_painting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "민화 그리기",
+    "en": "Folk painting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.digital_illustration",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "디지털 드로잉",
+    "en": "Digital illustration"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.printmaking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "판화",
+    "en": "Printmaking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.sculpture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조소",
+    "en": "Sculpture"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.embroidery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자수",
+    "en": "Embroidery"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.quilting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "퀼트",
+    "en": "Quilting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.natural_dyeing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "천연 염색",
+    "en": "Natural dyeing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.decorative_knotting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "매듭 공예",
+    "en": "Decorative knotting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.traditional_paper_craft",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한지 공예",
+    "en": "Traditional paper craft"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.leathercraft",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가죽 공예",
+    "en": "Leathercraft"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.candle_making",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "캔들 만들기",
+    "en": "Candle making"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.soap_making",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비누 만들기",
+    "en": "Soap making"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.jewelry_making",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장신구 만들기",
+    "en": "Jewellery making"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.glass_craft",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "유리 공예",
+    "en": "Glass craft"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.metal_craft",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "금속 공예",
+    "en": "Metalwork"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.flower_arranging",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "꽃꽂이",
+    "en": "Flower arranging"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.scrapbooking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스크랩북 꾸미기",
+    "en": "Scrapbooking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.doll_making",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인형 만들기",
+    "en": "Doll and soft toy making"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.miniature_making",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미니어처 만들기",
+    "en": "Miniature making"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.block_building",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "블록 조립",
+    "en": "Building with construction blocks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.furniture_refinishing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가구 리폼",
+    "en": "Furniture refinishing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.model_railways",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "철도 모형",
+    "en": "Model railways"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.drone_flying",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "드론 조종",
+    "en": "Flying drones"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.animation_making",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "애니메이션 만들기",
+    "en": "Making animations"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.violin",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바이올린 연주",
+    "en": "Playing violin"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.ukulele",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우쿨렐레 연주",
+    "en": "Playing ukulele"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.flute",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "플루트 연주",
+    "en": "Playing flute"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.traditional_instrument",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전통 악기 연주",
+    "en": "Playing a traditional instrument"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.band_playing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "밴드 활동",
+    "en": "Playing in a band"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.songwriting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "작곡",
+    "en": "Songwriting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.music_production",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "디지털 음악 만들기",
+    "en": "Digital music production"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.dj_mixing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "디제잉",
+    "en": "DJ mixing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.concert_going",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "콘서트 관람",
+    "en": "Going to concerts"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.stage_show_going",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "뮤지컬·공연 관람",
+    "en": "Attending musicals and plays"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.ballet",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "발레",
+    "en": "Ballet"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.ballroom_dance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사교댄스",
+    "en": "Ballroom dancing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.magic_tricks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마술",
+    "en": "Magic tricks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.cosplay",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "코스프레",
+    "en": "Cosplay"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.card_games",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카드 게임",
+    "en": "Card games"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.trading_card_games",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "트레이딩 카드 게임",
+    "en": "Trading card games"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.speedcubing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "큐브 맞추기",
+    "en": "Speedcubing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.escape_rooms",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "방탈출 게임",
+    "en": "Escape rooms"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.billiards",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "당구",
+    "en": "Billiards"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.bowling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "볼링",
+    "en": "Bowling"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.esports_watching",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "e스포츠 관람",
+    "en": "Watching esports"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.game_making",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "게임 만들기",
+    "en": "Making games"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.baseball",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "야구",
+    "en": "Baseball"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.volleyball",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배구",
+    "en": "Volleyball"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.tennis",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "테니스",
+    "en": "Tennis"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.golf",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "골프",
+    "en": "Golf"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.cricket",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "크리켓",
+    "en": "Cricket"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.ice_skating",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스케이트",
+    "en": "Ice skating"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.inline_skating",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인라인 스케이트",
+    "en": "Inline skating"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.skateboarding",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스케이트보드",
+    "en": "Skateboarding"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.skiing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스키",
+    "en": "Skiing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.snowboarding",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스노보드",
+    "en": "Snowboarding"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.surfing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "서핑",
+    "en": "Surfing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.scuba_diving",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스쿠버 다이빙",
+    "en": "Scuba diving"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.kayaking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카약·카누",
+    "en": "Kayaking and canoeing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.sailing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요트 세일링",
+    "en": "Sailing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.gymnastics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "체조",
+    "en": "Gymnastics"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.jump_rope",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "줄넘기",
+    "en": "Jump rope"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.archery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "활쏘기",
+    "en": "Archery"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.fencing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "펜싱",
+    "en": "Fencing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.boxing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "복싱",
+    "en": "Boxing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.horse_riding",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "승마",
+    "en": "Horse riding"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.home_workouts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "홈 트레이닝",
+    "en": "Home workouts"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.meditation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "명상",
+    "en": "Meditation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.park_golf",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "파크골프",
+    "en": "Park golf"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.long_distance_walking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "둘레길 걷기",
+    "en": "Long-distance trail walking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.scenic_drives",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "드라이브",
+    "en": "Scenic drives"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.foraging",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "나물·버섯 채집",
+    "en": "Foraging"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.beekeeping",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "취미 양봉",
+    "en": "Hobby beekeeping"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.fishkeeping",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물고기 키우기",
+    "en": "Fishkeeping"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.bonsai",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "분재",
+    "en": "Bonsai"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.terrarium_building",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "테라리엄 만들기",
+    "en": "Terrarium building"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.nature_journaling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자연 관찰 기록",
+    "en": "Nature journaling"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.picnicking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "피크닉",
+    "en": "Picnicking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.dog_walking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반려견 산책",
+    "en": "Dog walking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.lunchbox_making",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도시락 싸기",
+    "en": "Packing lunch boxes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.preserves_making",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "잼·청 만들기",
+    "en": "Making jams and preserves"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.barbecuing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바비큐",
+    "en": "Barbecuing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.home_brewing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "술 빚기",
+    "en": "Home brewing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 21
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.wine_tasting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "와인 시음",
+    "en": "Wine tasting"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 21
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.cafe_hopping",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카페 탐방",
+    "en": "Café hopping"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.restaurant_exploring",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "맛집 탐방",
+    "en": "Exploring restaurants"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.market_browsing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전통시장 구경",
+    "en": "Browsing traditional markets"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.three_d_printing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "3D 프린팅",
+    "en": "3D printing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.hobby_robotics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "로봇 만들기",
+    "en": "Hobby robotics"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.amateur_radio",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아마추어 무선",
+    "en": "Amateur radio"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.pc_building",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "컴퓨터 조립",
+    "en": "Building computers"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.online_encyclopedia_editing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인 백과 편집",
+    "en": "Editing online encyclopedias"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.language_learning",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "외국어 공부",
+    "en": "Learning languages"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.sign_language_learning",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수어 배우기",
+    "en": "Learning sign language"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.online_courses",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인 강의 듣기",
+    "en": "Taking online courses"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.history_exploring",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "역사 탐구",
+    "en": "Exploring history"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.citizen_science",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시민 과학 참여",
+    "en": "Citizen science projects"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.personal_finance_study",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "재테크 공부",
+    "en": "Studying personal finance"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.debate_club",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "토론 모임",
+    "en": "Debate club"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.public_speaking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스피치 연습",
+    "en": "Public speaking practice"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.documentary_watching",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다큐멘터리 감상",
+    "en": "Watching documentaries"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.animation_watching",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "애니메이션 감상",
+    "en": "Watching animation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.live_streaming",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "개인 방송 진행",
+    "en": "Live streaming"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.podcast_making",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "팟캐스트 제작",
+    "en": "Making podcasts"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.travel_planning",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여행 계획 세우기",
+    "en": "Travel planning"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.day_trips",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "당일치기 여행",
+    "en": "Day trips"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.rail_travel",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기차 여행",
+    "en": "Rail travel"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.bathhouse_visits",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온천·목욕탕 가기",
+    "en": "Visiting bathhouses and hot springs"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.local_festivals",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지역 축제 구경",
+    "en": "Going to local festivals"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.flea_market_selling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "플리마켓 참여",
+    "en": "Selling at flea markets"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.library_visits",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도서관 다니기",
+    "en": "Visiting libraries"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.bookshop_browsing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "서점 구경",
+    "en": "Browsing bookshops"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.architecture_walks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "건축물 답사",
+    "en": "Architecture walks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.heritage_visits",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "문화유산 답사",
+    "en": "Visiting heritage sites"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.zoo_aquarium_visits",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동물원·수족관 가기",
+    "en": "Visiting zoos and aquariums"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.decluttering",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정리 정돈",
+    "en": "Decluttering and organising"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.fashion_styling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "옷 코디하기",
+    "en": "Fashion styling"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.nail_art",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "네일 아트",
+    "en": "Nail art"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.car_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자동차 관리·세차",
+    "en": "Car care"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.bicycle_maintenance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자전거 정비",
+    "en": "Bicycle maintenance"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.1",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

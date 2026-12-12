@@ -1,0 +1,703 @@
+{
+ "dimension_id": "purchase_channel",
+ "options": [
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.guardian_buys",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보호자가 대신 구매",
+    "en": "A guardian buys for them"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.neighborhood_store",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동네 가게",
+    "en": "Neighbourhood shops"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.traditional_market",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전통시장",
+    "en": "Traditional market"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.supermarket",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대형 마트",
+    "en": "Supermarket"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.convenience_store",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "편의점",
+    "en": "Convenience store"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.department_store",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "백화점",
+    "en": "Department store"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.discount_outlet",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아울렛·창고형 매장",
+    "en": "Outlet or warehouse store"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.online_marketplace",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "종합 온라인 몰",
+    "en": "General online marketplace"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.mobile_app_shopping",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모바일 앱 쇼핑",
+    "en": "Mobile app shopping"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.social_commerce",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "SNS·라이브 커머스",
+    "en": "Social and live commerce"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.secondhand_app",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중고 거래 앱",
+    "en": "Second-hand marketplace app"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.subscription_box",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정기 구독 배송",
+    "en": "Subscription delivery"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.tv_home_shopping",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "TV 홈쇼핑",
+    "en": "TV home shopping"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.direct_from_producer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "생산자 직거래",
+    "en": "Direct from producers"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.group_buying",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공동 구매",
+    "en": "Group buying"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.cross_border_online",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해외 직구",
+    "en": "Cross-border online shopping"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.specialty_shop",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전문점·편집숍",
+    "en": "Specialty shops"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.door_to_door",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "방문 판매·이동 상인",
+    "en": "Door-to-door or mobile vendors"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.farmers_market",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주말 농부 장터",
+    "en": "Weekend farmers' market"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.vending_machines",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자판기",
+    "en": "Vending machines"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.school_tuck_shop",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교 매점",
+    "en": "School tuck shop"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.pharmacy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "약국·드럭스토어",
+    "en": "Pharmacy or drugstore"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.charity_thrift_shop",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자선 중고 가게",
+    "en": "Charity thrift shop"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.flea_market",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "벼룩시장",
+    "en": "Flea market"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.rapid_delivery_app",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "30분 즉시 배송 앱",
+    "en": "Rapid delivery app"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.early_grocery_delivery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새벽 배송 장보기",
+    "en": "Early-morning grocery delivery"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.manufacturer_store",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "브랜드 직영 매장",
+    "en": "Store run by the maker"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.membership_warehouse",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "회원제 창고형 할인점",
+    "en": "Membership warehouse club"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.mail_phone_order",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우편·전화 주문",
+    "en": "Mail or phone orders"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.self_service_kiosk",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무인 키오스크 매장",
+    "en": "Self-service kiosk shop"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.pop_up_store",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "팝업 스토어",
+    "en": "Pop-up stores"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.consumer_coop",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "생활협동조합 매장",
+    "en": "Consumer co-op store"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.duty_free",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "면세점",
+    "en": "Duty-free shops"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.lowest_price_search",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가격 비교 후 최저가 구매",
+    "en": "Buys wherever the price comparison is lowest"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.neighbourhood_chat",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동네 단체 대화방 거래",
+    "en": "Neighbourhood group chat sales"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.street_stalls",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "길거리 노점",
+    "en": "Street stalls"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.refill_shop",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "리필·무포장 가게",
+    "en": "Refill and zero-packaging shop"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.rents_not_buys",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사지 않고 빌려 씀",
+    "en": "Rents instead of buying"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.family_sends",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족이 사서 보내 줌",
+    "en": "Family sends what they need"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 60
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "option_id": "purchase_channel.hardware_store",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "철물점",
+    "en": "Hardware store"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

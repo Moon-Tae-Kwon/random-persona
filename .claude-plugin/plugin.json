@@ -1,0 +1,19 @@
+{
+  "name": "random-persona",
+  "description": "Every new session starts with a randomly drawn fictional persona as a lens, so your thinking does not narrow to the people you already had in mind. /persona redraws, /persona-panel runs a multi-persona discussion, and an MCP server exposes the same engine as tools.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Moon-Tae-Kwon",
+    "url": "https://github.com/Moon-Tae-Kwon"
+  },
+  "homepage": "https://github.com/Moon-Tae-Kwon/random-persona",
+  "repository": "https://github.com/Moon-Tae-Kwon/random-persona",
+  "license": "MIT",
+  "keywords": ["persona", "perspective", "diversity", "user-research", "brainstorming", "mcp"],
+  "mcpServers": {
+    "random-persona": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/bin/random-persona",
+      "args": ["mcp"]
+    }
+  }
+}

@@ -1,0 +1,533 @@
+{
+ "dimension_id": "ai_familiarity",
+ "options": [
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.never_used",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "AI 서비스를 써 본 적 없음",
+    "en": "Has never used AI services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.heard_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "들어만 봤음",
+    "en": "Has only heard of it"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.tried_once",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "호기심에 몇 번 써 봄",
+    "en": "Tried it a few times"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.occasional",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가끔 검색 대신 사용",
+    "en": "Occasionally uses it instead of search"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.study_helper",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공부·숙제 보조로 사용",
+    "en": "Uses it as a study helper"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.daily_assistant",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "매일 업무·생활 보조로 사용",
+    "en": "Uses it daily as an assistant"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.workflow_builder",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "업무 흐름에 직접 연결해 사용",
+    "en": "Builds it into own workflows"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.developer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "AI 기능을 직접 개발",
+    "en": "Develops AI features"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.skeptic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "써 봤지만 신뢰하지 않음",
+    "en": "Has used it but does not trust it"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.avoider",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "의도적으로 사용을 피함",
+    "en": "Deliberately avoids it"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.voice_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "음성 비서 형태로만 사용",
+    "en": "Uses it only through voice assistants"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.translation_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "번역할 때만 사용",
+    "en": "Uses it only for translation"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.image_generation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그림 생성 도구를 즐겨 씀",
+    "en": "Enjoys image-generation tools"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.writing_polisher",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "글 다듬기에 주로 사용",
+    "en": "Mainly uses it to polish writing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.coding_helper",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "코드 작성 보조로 사용",
+    "en": "Has it help write code"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.double_checks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "답을 다른 출처로 꼭 확인",
+    "en": "Always checks its answers elsewhere"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.privacy_wary",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "개인정보가 걱정돼 조심스럽게 씀",
+    "en": "Uses it carefully over privacy worries"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.job_impact_worried",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일자리에 미칠 영향을 걱정함",
+    "en": "Worries about its effect on jobs"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.model_news_follower",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새 모델 소식을 챙겨 봄",
+    "en": "Follows news of new models closely"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.approved_tools_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "회사가 허용한 도구만 사용",
+    "en": "Uses only tools approved at work"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.with_guardian_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보호자와 함께일 때만 사용",
+    "en": "Uses it only with a guardian"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 14
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.conversation_partner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말동무 삼아 이야기를 나눔",
+    "en": "Chats with it for company"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.trip_planner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여행·일정 계획에 사용",
+    "en": "Uses it to plan trips and schedules"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.household_questions",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요리·살림 질문에 사용",
+    "en": "Asks it about cooking and housework"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.teaches_others",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주변에 사용법을 알려 줌",
+    "en": "Teaches others how to use it"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.prompt_tinkerer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "질문 문장을 이리저리 바꿔 봄",
+    "en": "Experiments with how questions are worded"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.unaware_built_in",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "앱에 들어간 기능인 줄 모르고 사용",
+    "en": "Uses built-in smart features without noticing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.cautious_returner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "엉뚱한 답을 겪은 뒤 조심스럽게 다시 씀",
+    "en": "Returned to it cautiously after a bad answer"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.reading_listening_aid",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "읽기·듣기 보조로 사용",
+    "en": "Uses it as a reading and listening aid"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "option_id": "ai_familiarity.idea_sparring",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "창작 아이디어 상대로 사용",
+    "en": "Uses it as a creative sparring partner"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

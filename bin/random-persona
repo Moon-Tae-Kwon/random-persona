@@ -1,0 +1,19 @@
+#!/bin/sh
+# Launcher used by the Claude Code plugin (hook, MCP server, /persona commands) and handy from a source checkout:
+# runs the Python package that sits next to this directory. Needs Python 3.9+, nothing else.
+case "$0" in
+  */*) here="${0%/*}" ;;
+  *) here="." ;;
+esac
+root="$here/.."
+for py in python3 python; do
+  if command -v "$py" >/dev/null 2>&1 && "$py" -c 'import sys; sys.exit(0 if sys.version_info >= (3, 9) else 1)' 2>/dev/null; then
+    PYTHONPATH="$root${PYTHONPATH:+:$PYTHONPATH}" PYTHONDONTWRITEBYTECODE=1 exec "$py" -m random_persona "$@"
+  fi
+done
+# No usable Python. A session-start hook must stay silent and succeed; everything else explains itself.
+if [ "${1:-}" = "hook" ]; then
+  exit 0
+fi
+echo "random-persona: Python 3.9 or newer was not found on PATH (tried python3, python)" >&2
+exit 127

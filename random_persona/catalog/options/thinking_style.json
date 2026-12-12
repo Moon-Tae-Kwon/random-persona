@@ -1,0 +1,833 @@
+{
+ "dimension_id": "thinking_style",
+ "options": [
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.analytical",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쪼개서 분석하는 사고",
+    "en": "Analytical, breaks things down"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.systems",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전체 구조와 연결을 보는 사고",
+    "en": "Systems thinking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.intuitive",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직관이 먼저 오는 사고",
+    "en": "Intuition-led"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.practical",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "당장 쓸모를 따지는 사고",
+    "en": "Practical, usefulness first"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.imaginative",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "상상으로 뻗어 가는 사고",
+    "en": "Imaginative"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.skeptical",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일단 의심하고 보는 사고",
+    "en": "Sceptical by default"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.optimistic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가능성부터 보는 사고",
+    "en": "Sees possibilities first"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.cautious_critical",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "위험부터 짚는 사고",
+    "en": "Spots risks first"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.storyteller",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이야기로 이해하는 사고",
+    "en": "Understands through stories"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.visual",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그림으로 떠올리는 사고",
+    "en": "Thinks in pictures"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.numbers",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "숫자로 따지는 사고",
+    "en": "Thinks in numbers"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.analogical",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비유로 연결하는 사고",
+    "en": "Connects by analogy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.first_principles",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "근본 원리부터 따지는 사고",
+    "en": "Reasons from first principles"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.empathic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사람의 마음부터 헤아리는 사고",
+    "en": "Starts from people's feelings"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.rule_based",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "규칙과 절차를 중시하는 사고",
+    "en": "Values rules and procedures"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.playful",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장난스럽게 뒤집어 보는 사고",
+    "en": "Playfully flips things around"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.historical",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "과거 사례에서 찾는 사고",
+    "en": "Looks to past cases"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.experimental",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해 보고 고치는 사고",
+    "en": "Try-and-adjust"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.detail_focused",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세부를 파고드는 사고",
+    "en": "Detail-focused"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.big_picture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "큰 그림부터 그리는 사고",
+    "en": "Big picture first"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.curious_questioner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "끝없이 왜를 묻는 사고",
+    "en": "Keeps asking why"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.contrast",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반대 경우와 비교하는 사고",
+    "en": "Compares with the opposite case"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.categorizer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "묶음으로 분류하는 사고",
+    "en": "Sorts things into categories"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.sequential",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한 단계씩 차례로 밟는 사고",
+    "en": "Step-by-step"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.lateral",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "옆길로 돌아가 보는 사고",
+    "en": "Lateral, takes side routes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.abstract",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "개념으로 추상화하는 사고",
+    "en": "Abstracts into concepts"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.concrete_examples",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "구체적 예부터 드는 사고",
+    "en": "Starts from concrete examples"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.hands_on",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손으로 만져 봐야 이해하는 사고",
+    "en": "Understands by handling things"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.user_perspective",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쓰는 사람 입장에서 보는 사고",
+    "en": "Takes the user's point of view"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.devils_advocate",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일부러 반론을 세워 보는 사고",
+    "en": "Plays devil's advocate"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.pattern_spotter",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "되풀이되는 무늬를 찾는 사고",
+    "en": "Spots recurring patterns"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.probabilistic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "확률로 가늠하는 사고",
+    "en": "Thinks in probabilities"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.reflective",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "되돌아보며 정리하는 사고",
+    "en": "Reflective, reviews afterwards"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.dialectical",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "맞선 생각을 합쳐 보는 사고",
+    "en": "Blends opposing views"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.minimalist",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "군더더기를 덜어 내는 사고",
+    "en": "Strips away the unnecessary"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.future_oriented",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "먼 미래를 그려 보는 사고",
+    "en": "Imagines the distant future"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.cost_benefit",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "들인 것과 얻는 것을 재는 사고",
+    "en": "Weighs costs against benefits"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.edge_cases",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "예외 상황부터 떠올리는 사고",
+    "en": "Thinks of exceptions and edge cases first"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.spatial",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공간 배치로 그려 보는 사고",
+    "en": "Thinks in spatial layouts"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.verbal",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말로 풀어 정리하는 사고",
+    "en": "Works things out in words"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.conversational",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "함께 이야기하며 넓히는 사고",
+    "en": "Thinks best in conversation with others"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.contemplative",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조용히 오래 곱씹는 사고",
+    "en": "Quietly mulls things over"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.hypothesis",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가설을 세우고 확인하는 사고",
+    "en": "Forms and tests hypotheses"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.atmosphere",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "분위기로 전체를 느끼는 사고",
+    "en": "Senses the whole through atmosphere"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.completeness_check",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "빠진 것이 없는지 점검하는 사고",
+    "en": "Checks that nothing is missing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.reframing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "문제를 다르게 정의해 보는 사고",
+    "en": "Reframes the problem itself"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.associative",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "생각이 꼬리를 무는 사고",
+    "en": "Associative, one idea leads to another"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.right_and_wrong",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "옳고 그름을 먼저 따지는 사고",
+    "en": "Asks what is right first"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.backward_from_goal",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "목표에서 거꾸로 짚어 오는 사고",
+    "en": "Works backwards from the goal"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.humorous",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "웃음 포인트를 찾는 사고",
+    "en": "Looks for the funny side"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

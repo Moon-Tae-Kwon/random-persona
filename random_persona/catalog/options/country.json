@@ -1,0 +1,3926 @@
+{
+ "dimension_id": "country",
+ "options": [
+  {
+   "dimension_id": "country",
+   "option_id": "country.KR",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대한민국",
+    "en": "South Korea"
+   },
+   "tags": [
+    "asia_east",
+    "lang:ko"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.JP",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일본",
+    "en": "Japan"
+   },
+   "tags": [
+    "asia_east",
+    "lang:ja"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CN",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중국",
+    "en": "China"
+   },
+   "tags": [
+    "asia_east",
+    "lang:zh"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.TW",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대만",
+    "en": "Taiwan"
+   },
+   "tags": [
+    "asia_east",
+    "lang:zh"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MN",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몽골",
+    "en": "Mongolia"
+   },
+   "tags": [
+    "asia_east",
+    "lang:mn"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.VN",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "베트남",
+    "en": "Vietnam"
+   },
+   "tags": [
+    "asia_se",
+    "lang:vi"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.TH",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "태국",
+    "en": "Thailand"
+   },
+   "tags": [
+    "asia_se",
+    "lang:th"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.ID",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인도네시아",
+    "en": "Indonesia"
+   },
+   "tags": [
+    "asia_se",
+    "lang:id"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MY",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말레이시아",
+    "en": "Malaysia"
+   },
+   "tags": [
+    "asia_se",
+    "lang:ms",
+    "lang:en",
+    "lang:zh"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SG",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "싱가포르",
+    "en": "Singapore"
+   },
+   "tags": [
+    "asia_se",
+    "lang:en",
+    "lang:zh",
+    "lang:ms",
+    "lang:ta"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.PH",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "필리핀",
+    "en": "Philippines"
+   },
+   "tags": [
+    "asia_se",
+    "lang:tl",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.KH",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "캄보디아",
+    "en": "Cambodia"
+   },
+   "tags": [
+    "asia_se",
+    "lang:km"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MM",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미얀마",
+    "en": "Myanmar"
+   },
+   "tags": [
+    "asia_se",
+    "lang:my"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.LA",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "라오스",
+    "en": "Laos"
+   },
+   "tags": [
+    "asia_se",
+    "lang:lo"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.IN",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인도",
+    "en": "India"
+   },
+   "tags": [
+    "asia_south",
+    "lang:hi",
+    "lang:en",
+    "lang:bn",
+    "lang:ta",
+    "lang:te",
+    "lang:mr",
+    "lang:ur"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.PK",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "파키스탄",
+    "en": "Pakistan"
+   },
+   "tags": [
+    "asia_south",
+    "lang:ur",
+    "lang:pa",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BD",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "방글라데시",
+    "en": "Bangladesh"
+   },
+   "tags": [
+    "asia_south",
+    "lang:bn"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.LK",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스리랑카",
+    "en": "Sri Lanka"
+   },
+   "tags": [
+    "asia_south",
+    "lang:si",
+    "lang:ta"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.NP",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "네팔",
+    "en": "Nepal"
+   },
+   "tags": [
+    "asia_south",
+    "lang:ne"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.KZ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카자흐스탄",
+    "en": "Kazakhstan"
+   },
+   "tags": [
+    "asia_central",
+    "lang:kk",
+    "lang:ru"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.UZ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우즈베키스탄",
+    "en": "Uzbekistan"
+   },
+   "tags": [
+    "asia_central",
+    "lang:uz",
+    "lang:ru"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.TR",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "튀르키예",
+    "en": "Türkiye"
+   },
+   "tags": [
+    "asia_west",
+    "lang:tr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SA",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사우디아라비아",
+    "en": "Saudi Arabia"
+   },
+   "tags": [
+    "asia_west",
+    "lang:ar"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.AE",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아랍에미리트",
+    "en": "United Arab Emirates"
+   },
+   "tags": [
+    "asia_west",
+    "lang:ar",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.IL",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이스라엘",
+    "en": "Israel"
+   },
+   "tags": [
+    "asia_west",
+    "lang:he",
+    "lang:ar"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.IR",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이란",
+    "en": "Iran"
+   },
+   "tags": [
+    "asia_west",
+    "lang:fa"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.IQ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이라크",
+    "en": "Iraq"
+   },
+   "tags": [
+    "asia_west",
+    "lang:ar",
+    "lang:ku"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.JO",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요르단",
+    "en": "Jordan"
+   },
+   "tags": [
+    "asia_west",
+    "lang:ar"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.QA",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카타르",
+    "en": "Qatar"
+   },
+   "tags": [
+    "asia_west",
+    "lang:ar",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.GE",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조지아",
+    "en": "Georgia"
+   },
+   "tags": [
+    "asia_west",
+    "lang:ka"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.AM",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아르메니아",
+    "en": "Armenia"
+   },
+   "tags": [
+    "asia_west",
+    "lang:hy"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.GB",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영국",
+    "en": "United Kingdom"
+   },
+   "tags": [
+    "europe_w",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.IE",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아일랜드",
+    "en": "Ireland"
+   },
+   "tags": [
+    "europe_w",
+    "lang:en",
+    "lang:ga"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.FR",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "프랑스",
+    "en": "France"
+   },
+   "tags": [
+    "europe_w",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.DE",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "독일",
+    "en": "Germany"
+   },
+   "tags": [
+    "europe_w",
+    "lang:de"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.NL",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "네덜란드",
+    "en": "Netherlands"
+   },
+   "tags": [
+    "europe_w",
+    "lang:nl"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BE",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "벨기에",
+    "en": "Belgium"
+   },
+   "tags": [
+    "europe_w",
+    "lang:nl",
+    "lang:fr",
+    "lang:de"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CH",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스위스",
+    "en": "Switzerland"
+   },
+   "tags": [
+    "europe_w",
+    "lang:de",
+    "lang:fr",
+    "lang:it"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.AT",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오스트리아",
+    "en": "Austria"
+   },
+   "tags": [
+    "europe_w",
+    "lang:de"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SE",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스웨덴",
+    "en": "Sweden"
+   },
+   "tags": [
+    "europe_n",
+    "lang:sv"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.NO",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "노르웨이",
+    "en": "Norway"
+   },
+   "tags": [
+    "europe_n",
+    "lang:no"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.DK",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "덴마크",
+    "en": "Denmark"
+   },
+   "tags": [
+    "europe_n",
+    "lang:da"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.FI",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "핀란드",
+    "en": "Finland"
+   },
+   "tags": [
+    "europe_n",
+    "lang:fi",
+    "lang:sv"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.IS",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아이슬란드",
+    "en": "Iceland"
+   },
+   "tags": [
+    "europe_n",
+    "lang:is"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.EE",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "에스토니아",
+    "en": "Estonia"
+   },
+   "tags": [
+    "europe_n",
+    "lang:et",
+    "lang:ru"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.LV",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "라트비아",
+    "en": "Latvia"
+   },
+   "tags": [
+    "europe_n",
+    "lang:lv",
+    "lang:ru"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.LT",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "리투아니아",
+    "en": "Lithuania"
+   },
+   "tags": [
+    "europe_n",
+    "lang:lt"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.ES",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스페인",
+    "en": "Spain"
+   },
+   "tags": [
+    "europe_s",
+    "lang:es",
+    "lang:ca"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.PT",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "포르투갈",
+    "en": "Portugal"
+   },
+   "tags": [
+    "europe_s",
+    "lang:pt"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.IT",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이탈리아",
+    "en": "Italy"
+   },
+   "tags": [
+    "europe_s",
+    "lang:it"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.GR",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그리스",
+    "en": "Greece"
+   },
+   "tags": [
+    "europe_s",
+    "lang:el"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.HR",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "크로아티아",
+    "en": "Croatia"
+   },
+   "tags": [
+    "europe_s",
+    "lang:hr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.RS",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세르비아",
+    "en": "Serbia"
+   },
+   "tags": [
+    "europe_s",
+    "lang:sr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.PL",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "폴란드",
+    "en": "Poland"
+   },
+   "tags": [
+    "europe_e",
+    "lang:pl"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CZ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "체코",
+    "en": "Czechia"
+   },
+   "tags": [
+    "europe_e",
+    "lang:cs"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.HU",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "헝가리",
+    "en": "Hungary"
+   },
+   "tags": [
+    "europe_e",
+    "lang:hu"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.RO",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "루마니아",
+    "en": "Romania"
+   },
+   "tags": [
+    "europe_e",
+    "lang:ro"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BG",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "불가리아",
+    "en": "Bulgaria"
+   },
+   "tags": [
+    "europe_e",
+    "lang:bg"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.UA",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우크라이나",
+    "en": "Ukraine"
+   },
+   "tags": [
+    "europe_e",
+    "lang:uk",
+    "lang:ru"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SK",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "슬로바키아",
+    "en": "Slovakia"
+   },
+   "tags": [
+    "europe_e",
+    "lang:sk"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.EG",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이집트",
+    "en": "Egypt"
+   },
+   "tags": [
+    "africa_n",
+    "lang:ar"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MA",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모로코",
+    "en": "Morocco"
+   },
+   "tags": [
+    "africa_n",
+    "lang:ar",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.TN",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "튀니지",
+    "en": "Tunisia"
+   },
+   "tags": [
+    "africa_n",
+    "lang:ar",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.DZ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "알제리",
+    "en": "Algeria"
+   },
+   "tags": [
+    "africa_n",
+    "lang:ar",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.NG",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "나이지리아",
+    "en": "Nigeria"
+   },
+   "tags": [
+    "africa_w",
+    "lang:en",
+    "lang:ha",
+    "lang:yo",
+    "lang:ig"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.GH",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가나",
+    "en": "Ghana"
+   },
+   "tags": [
+    "africa_w",
+    "lang:en",
+    "lang:ak"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SN",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세네갈",
+    "en": "Senegal"
+   },
+   "tags": [
+    "africa_w",
+    "lang:fr",
+    "lang:wo"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CI",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "코트디부아르",
+    "en": "Côte d'Ivoire"
+   },
+   "tags": [
+    "africa_w",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.KE",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "케냐",
+    "en": "Kenya"
+   },
+   "tags": [
+    "africa_e",
+    "lang:sw",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.ET",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "에티오피아",
+    "en": "Ethiopia"
+   },
+   "tags": [
+    "africa_e",
+    "lang:am",
+    "lang:om"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.TZ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "탄자니아",
+    "en": "Tanzania"
+   },
+   "tags": [
+    "africa_e",
+    "lang:sw",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.UG",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우간다",
+    "en": "Uganda"
+   },
+   "tags": [
+    "africa_e",
+    "lang:en",
+    "lang:sw"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.RW",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "르완다",
+    "en": "Rwanda"
+   },
+   "tags": [
+    "africa_e",
+    "lang:rw",
+    "lang:en",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.ZA",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남아프리카공화국",
+    "en": "South Africa"
+   },
+   "tags": [
+    "africa_s",
+    "lang:en",
+    "lang:zu",
+    "lang:xh",
+    "lang:af"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BW",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보츠와나",
+    "en": "Botswana"
+   },
+   "tags": [
+    "africa_s",
+    "lang:en",
+    "lang:tn"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.ZM",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "잠비아",
+    "en": "Zambia"
+   },
+   "tags": [
+    "africa_s",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CM",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카메룬",
+    "en": "Cameroon"
+   },
+   "tags": [
+    "africa_c",
+    "lang:fr",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CD",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "콩고민주공화국",
+    "en": "DR Congo"
+   },
+   "tags": [
+    "africa_c",
+    "lang:fr",
+    "lang:sw",
+    "lang:ln"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.US",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미국",
+    "en": "United States"
+   },
+   "tags": [
+    "america_n",
+    "lang:en",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CA",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "캐나다",
+    "en": "Canada"
+   },
+   "tags": [
+    "america_n",
+    "lang:en",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MX",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "멕시코",
+    "en": "Mexico"
+   },
+   "tags": [
+    "america_n",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.GT",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "과테말라",
+    "en": "Guatemala"
+   },
+   "tags": [
+    "america_c",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CR",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "코스타리카",
+    "en": "Costa Rica"
+   },
+   "tags": [
+    "america_c",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.PA",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "파나마",
+    "en": "Panama"
+   },
+   "tags": [
+    "america_c",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CU",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쿠바",
+    "en": "Cuba"
+   },
+   "tags": [
+    "caribbean",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.DO",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도미니카공화국",
+    "en": "Dominican Republic"
+   },
+   "tags": [
+    "caribbean",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.JM",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자메이카",
+    "en": "Jamaica"
+   },
+   "tags": [
+    "caribbean",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BR",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "브라질",
+    "en": "Brazil"
+   },
+   "tags": [
+    "america_s",
+    "lang:pt"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.AR",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아르헨티나",
+    "en": "Argentina"
+   },
+   "tags": [
+    "america_s",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CL",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "칠레",
+    "en": "Chile"
+   },
+   "tags": [
+    "america_s",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CO",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "콜롬비아",
+    "en": "Colombia"
+   },
+   "tags": [
+    "america_s",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.PE",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "페루",
+    "en": "Peru"
+   },
+   "tags": [
+    "america_s",
+    "lang:es",
+    "lang:qu"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.EC",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "에콰도르",
+    "en": "Ecuador"
+   },
+   "tags": [
+    "america_s",
+    "lang:es",
+    "lang:qu"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.UY",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우루과이",
+    "en": "Uruguay"
+   },
+   "tags": [
+    "america_s",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BO",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "볼리비아",
+    "en": "Bolivia"
+   },
+   "tags": [
+    "america_s",
+    "lang:es",
+    "lang:qu",
+    "lang:ay"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.AU",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "호주",
+    "en": "Australia"
+   },
+   "tags": [
+    "oceania",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.NZ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "뉴질랜드",
+    "en": "New Zealand"
+   },
+   "tags": [
+    "oceania",
+    "lang:en",
+    "lang:mi"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.FJ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "피지",
+    "en": "Fiji"
+   },
+   "tags": [
+    "oceania",
+    "lang:en",
+    "lang:fj",
+    "lang:hi"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.PG",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "파푸아뉴기니",
+    "en": "Papua New Guinea"
+   },
+   "tags": [
+    "oceania",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BT",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부탄",
+    "en": "Bhutan"
+   },
+   "tags": [
+    "asia_south",
+    "lang:dz",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MV",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몰디브",
+    "en": "Maldives"
+   },
+   "tags": [
+    "asia_south",
+    "lang:dv",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.AF",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아프가니스탄",
+    "en": "Afghanistan"
+   },
+   "tags": [
+    "asia_south",
+    "lang:ps",
+    "lang:fa"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BN",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "브루나이",
+    "en": "Brunei"
+   },
+   "tags": [
+    "asia_se",
+    "lang:ms",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.TL",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동티모르",
+    "en": "Timor-Leste"
+   },
+   "tags": [
+    "asia_se",
+    "lang:pt",
+    "lang:id"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.HK",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "홍콩",
+    "en": "Hong Kong"
+   },
+   "tags": [
+    "asia_east",
+    "lang:zh",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MO",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마카오",
+    "en": "Macao"
+   },
+   "tags": [
+    "asia_east",
+    "lang:zh",
+    "lang:pt"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.KG",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "키르기스스탄",
+    "en": "Kyrgyzstan"
+   },
+   "tags": [
+    "asia_central",
+    "lang:ky",
+    "lang:ru"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.TJ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "타지키스탄",
+    "en": "Tajikistan"
+   },
+   "tags": [
+    "asia_central",
+    "lang:tg",
+    "lang:ru"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.TM",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "투르크메니스탄",
+    "en": "Turkmenistan"
+   },
+   "tags": [
+    "asia_central",
+    "lang:tk",
+    "lang:ru"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.AZ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아제르바이잔",
+    "en": "Azerbaijan"
+   },
+   "tags": [
+    "asia_west",
+    "lang:az",
+    "lang:ru"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.KW",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쿠웨이트",
+    "en": "Kuwait"
+   },
+   "tags": [
+    "asia_west",
+    "lang:ar",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BH",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바레인",
+    "en": "Bahrain"
+   },
+   "tags": [
+    "asia_west",
+    "lang:ar",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.OM",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오만",
+    "en": "Oman"
+   },
+   "tags": [
+    "asia_west",
+    "lang:ar",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.LB",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "레바논",
+    "en": "Lebanon"
+   },
+   "tags": [
+    "asia_west",
+    "lang:ar",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SY",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시리아",
+    "en": "Syria"
+   },
+   "tags": [
+    "asia_west",
+    "lang:ar",
+    "lang:ku"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.YE",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "예멘",
+    "en": "Yemen"
+   },
+   "tags": [
+    "asia_west",
+    "lang:ar"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CY",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "키프로스",
+    "en": "Cyprus"
+   },
+   "tags": [
+    "europe_s",
+    "lang:el",
+    "lang:tr",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.LU",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "룩셈부르크",
+    "en": "Luxembourg"
+   },
+   "tags": [
+    "europe_w",
+    "lang:lb",
+    "lang:fr",
+    "lang:de"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MC",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모나코",
+    "en": "Monaco"
+   },
+   "tags": [
+    "europe_w",
+    "lang:fr",
+    "lang:it"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.LI",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "리히텐슈타인",
+    "en": "Liechtenstein"
+   },
+   "tags": [
+    "europe_w",
+    "lang:de"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.AD",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "안도라",
+    "en": "Andorra"
+   },
+   "tags": [
+    "europe_s",
+    "lang:ca",
+    "lang:es",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SM",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "산마리노",
+    "en": "San Marino"
+   },
+   "tags": [
+    "europe_s",
+    "lang:it"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MT",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몰타",
+    "en": "Malta"
+   },
+   "tags": [
+    "europe_s",
+    "lang:mt",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SI",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "슬로베니아",
+    "en": "Slovenia"
+   },
+   "tags": [
+    "europe_s",
+    "lang:sl"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BA",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보스니아 헤르체고비나",
+    "en": "Bosnia and Herzegovina"
+   },
+   "tags": [
+    "europe_s",
+    "lang:bs",
+    "lang:hr",
+    "lang:sr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.ME",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몬테네그로",
+    "en": "Montenegro"
+   },
+   "tags": [
+    "europe_s",
+    "lang:sr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MK",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "북마케도니아",
+    "en": "North Macedonia"
+   },
+   "tags": [
+    "europe_s",
+    "lang:mk",
+    "lang:sq"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.AL",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "알바니아",
+    "en": "Albania"
+   },
+   "tags": [
+    "europe_s",
+    "lang:sq"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MD",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몰도바",
+    "en": "Moldova"
+   },
+   "tags": [
+    "europe_e",
+    "lang:ro",
+    "lang:ru"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BY",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "벨라루스",
+    "en": "Belarus"
+   },
+   "tags": [
+    "europe_e",
+    "lang:be",
+    "lang:ru"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.LY",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "리비아",
+    "en": "Libya"
+   },
+   "tags": [
+    "africa_n",
+    "lang:ar"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SD",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수단",
+    "en": "Sudan"
+   },
+   "tags": [
+    "africa_n",
+    "lang:ar",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MR",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모리타니",
+    "en": "Mauritania"
+   },
+   "tags": [
+    "africa_w",
+    "lang:ar",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SS",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남수단",
+    "en": "South Sudan"
+   },
+   "tags": [
+    "africa_e",
+    "lang:en",
+    "lang:ar"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.ER",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "에리트레아",
+    "en": "Eritrea"
+   },
+   "tags": [
+    "africa_e",
+    "lang:ti",
+    "lang:ar"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.DJ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지부티",
+    "en": "Djibouti"
+   },
+   "tags": [
+    "africa_e",
+    "lang:fr",
+    "lang:ar",
+    "lang:so"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SO",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소말리아",
+    "en": "Somalia"
+   },
+   "tags": [
+    "africa_e",
+    "lang:so",
+    "lang:ar"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BI",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부룬디",
+    "en": "Burundi"
+   },
+   "tags": [
+    "africa_e",
+    "lang:rn",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MU",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모리셔스",
+    "en": "Mauritius"
+   },
+   "tags": [
+    "africa_e",
+    "lang:en",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SC",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세이셸",
+    "en": "Seychelles"
+   },
+   "tags": [
+    "africa_e",
+    "lang:en",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.KM",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "코모로",
+    "en": "Comoros"
+   },
+   "tags": [
+    "africa_e",
+    "lang:ar",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MG",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마다가스카르",
+    "en": "Madagascar"
+   },
+   "tags": [
+    "africa_e",
+    "lang:mg",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.RE",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "레위니옹",
+    "en": "Reunion"
+   },
+   "tags": [
+    "africa_e",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MZ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모잠비크",
+    "en": "Mozambique"
+   },
+   "tags": [
+    "africa_s",
+    "lang:pt"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MW",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말라위",
+    "en": "Malawi"
+   },
+   "tags": [
+    "africa_s",
+    "lang:ny",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.ZW",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "짐바브웨",
+    "en": "Zimbabwe"
+   },
+   "tags": [
+    "africa_s",
+    "lang:sn",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.NA",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "나미비아",
+    "en": "Namibia"
+   },
+   "tags": [
+    "africa_s",
+    "lang:en",
+    "lang:af"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.LS",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "레소토",
+    "en": "Lesotho"
+   },
+   "tags": [
+    "africa_s",
+    "lang:st",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SZ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "에스와티니",
+    "en": "Eswatini"
+   },
+   "tags": [
+    "africa_s",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.AO",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "앙골라",
+    "en": "Angola"
+   },
+   "tags": [
+    "africa_c",
+    "lang:pt"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CG",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "콩고 공화국",
+    "en": "Republic of the Congo"
+   },
+   "tags": [
+    "africa_c",
+    "lang:fr",
+    "lang:ln"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.GA",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가봉",
+    "en": "Gabon"
+   },
+   "tags": [
+    "africa_c",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.GQ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "적도 기니",
+    "en": "Equatorial Guinea"
+   },
+   "tags": [
+    "africa_c",
+    "lang:es",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CF",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중앙아프리카 공화국",
+    "en": "Central African Republic"
+   },
+   "tags": [
+    "africa_c",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.TD",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "차드",
+    "en": "Chad"
+   },
+   "tags": [
+    "africa_c",
+    "lang:fr",
+    "lang:ar"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.ST",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "상투메 프린시페",
+    "en": "Sao Tome and Principe"
+   },
+   "tags": [
+    "africa_c",
+    "lang:pt"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.NE",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "니제르",
+    "en": "Niger"
+   },
+   "tags": [
+    "africa_w",
+    "lang:fr",
+    "lang:ha"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.ML",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말리",
+    "en": "Mali"
+   },
+   "tags": [
+    "africa_w",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BF",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부르키나파소",
+    "en": "Burkina Faso"
+   },
+   "tags": [
+    "africa_w",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.GN",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기니",
+    "en": "Guinea"
+   },
+   "tags": [
+    "africa_w",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.GW",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기니비사우",
+    "en": "Guinea-Bissau"
+   },
+   "tags": [
+    "africa_w",
+    "lang:pt"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SL",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시에라리온",
+    "en": "Sierra Leone"
+   },
+   "tags": [
+    "africa_w",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.LR",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "라이베리아",
+    "en": "Liberia"
+   },
+   "tags": [
+    "africa_w",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.TG",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "토고",
+    "en": "Togo"
+   },
+   "tags": [
+    "africa_w",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BJ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "베냉",
+    "en": "Benin"
+   },
+   "tags": [
+    "africa_w",
+    "lang:fr",
+    "lang:yo"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.GM",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "감비아",
+    "en": "Gambia"
+   },
+   "tags": [
+    "africa_w",
+    "lang:en",
+    "lang:wo"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.CV",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카보베르데",
+    "en": "Cabo Verde"
+   },
+   "tags": [
+    "africa_w",
+    "lang:pt"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BZ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "벨리즈",
+    "en": "Belize"
+   },
+   "tags": [
+    "america_c",
+    "lang:en",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.HN",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온두라스",
+    "en": "Honduras"
+   },
+   "tags": [
+    "america_c",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SV",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "엘살바도르",
+    "en": "El Salvador"
+   },
+   "tags": [
+    "america_c",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.NI",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "니카라과",
+    "en": "Nicaragua"
+   },
+   "tags": [
+    "america_c",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.HT",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아이티",
+    "en": "Haiti"
+   },
+   "tags": [
+    "caribbean",
+    "lang:ht",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BS",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바하마",
+    "en": "Bahamas"
+   },
+   "tags": [
+    "caribbean",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.BB",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바베이도스",
+    "en": "Barbados"
+   },
+   "tags": [
+    "caribbean",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.TT",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "트리니다드 토바고",
+    "en": "Trinidad and Tobago"
+   },
+   "tags": [
+    "caribbean",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.GD",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그레나다",
+    "en": "Grenada"
+   },
+   "tags": [
+    "caribbean",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.LC",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세인트루시아",
+    "en": "Saint Lucia"
+   },
+   "tags": [
+    "caribbean",
+    "lang:en",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.VC",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세인트빈센트 그레나딘",
+    "en": "Saint Vincent and the Grenadines"
+   },
+   "tags": [
+    "caribbean",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.AG",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "앤티가 바부다",
+    "en": "Antigua and Barbuda"
+   },
+   "tags": [
+    "caribbean",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.KN",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세인트키츠 네비스",
+    "en": "Saint Kitts and Nevis"
+   },
+   "tags": [
+    "caribbean",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.DM",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도미니카 연방",
+    "en": "Dominica"
+   },
+   "tags": [
+    "caribbean",
+    "lang:en",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.PR",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "푸에르토리코",
+    "en": "Puerto Rico"
+   },
+   "tags": [
+    "caribbean",
+    "lang:es",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.AW",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아루바",
+    "en": "Aruba"
+   },
+   "tags": [
+    "caribbean",
+    "lang:nl",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.VE",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "베네수엘라",
+    "en": "Venezuela"
+   },
+   "tags": [
+    "america_s",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.PY",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "파라과이",
+    "en": "Paraguay"
+   },
+   "tags": [
+    "america_s",
+    "lang:es"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.GY",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가이아나",
+    "en": "Guyana"
+   },
+   "tags": [
+    "america_s",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SR",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수리남",
+    "en": "Suriname"
+   },
+   "tags": [
+    "america_s",
+    "lang:nl"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.WS",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사모아",
+    "en": "Samoa"
+   },
+   "tags": [
+    "oceania",
+    "lang:sm",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.TO",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "통가",
+    "en": "Tonga"
+   },
+   "tags": [
+    "oceania",
+    "lang:to",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.VU",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바누아투",
+    "en": "Vanuatu"
+   },
+   "tags": [
+    "oceania",
+    "lang:en",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.SB",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "솔로몬 제도",
+    "en": "Solomon Islands"
+   },
+   "tags": [
+    "oceania",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.KI",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "키리바시",
+    "en": "Kiribati"
+   },
+   "tags": [
+    "oceania",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.FM",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미크로네시아 연방",
+    "en": "Micronesia"
+   },
+   "tags": [
+    "oceania",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.MH",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마셜 제도",
+    "en": "Marshall Islands"
+   },
+   "tags": [
+    "oceania",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.PW",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "팔라우",
+    "en": "Palau"
+   },
+   "tags": [
+    "oceania",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.NR",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "나우루",
+    "en": "Nauru"
+   },
+   "tags": [
+    "oceania",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.TV",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "투발루",
+    "en": "Tuvalu"
+   },
+   "tags": [
+    "oceania",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.GU",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "괌",
+    "en": "Guam"
+   },
+   "tags": [
+    "oceania",
+    "lang:en"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.NC",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "뉴칼레도니아",
+    "en": "New Caledonia"
+   },
+   "tags": [
+    "oceania",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "country",
+   "option_id": "country.PF",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "프랑스령 폴리네시아",
+    "en": "French Polynesia"
+   },
+   "tags": [
+    "oceania",
+    "lang:fr"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://www.iso.org/iso-3166-country-codes.html",
+   "license": "Identifier is the ISO 3166-1 alpha-2 code (identifier only) - see DATA-SOURCES.md / labels and tags are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  }
+ ]
+}

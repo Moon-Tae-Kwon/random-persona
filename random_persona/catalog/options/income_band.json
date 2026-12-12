@@ -1,0 +1,608 @@
+{
+ "dimension_id": "income_band",
+ "options": [
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.dependent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "본인 소득 없음(보호자 부양)",
+    "en": "No own income, supported by guardians"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_max": 24
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.no_income",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현재 소득 없음",
+    "en": "Currently no income"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.allowance_side",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "용돈·아르바이트 수준",
+    "en": "Allowance or side-job level"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 16,
+    "age_max": 29
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.lower",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "거주 지역 기준 하위 구간",
+    "en": "Lower band for their area"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.lower_middle",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "거주 지역 기준 중하위 구간",
+    "en": "Lower-middle band for their area"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.middle",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "거주 지역 기준 중간 구간",
+    "en": "Middle band for their area"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.upper_middle",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "거주 지역 기준 중상위 구간",
+    "en": "Upper-middle band for their area"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.upper",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "거주 지역 기준 상위 구간",
+    "en": "Upper band for their area"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.irregular",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "들쭉날쭉한 불규칙 소득",
+    "en": "Irregular income"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.pension_based",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연금 중심 소득",
+    "en": "Pension-based income"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 60
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.support_based",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족·공적 지원 중심 소득",
+    "en": "Income mainly from family or public support"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.student_stipend",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장학금·연구 수당 중심 소득",
+    "en": "Income mainly from scholarships or stipends"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.minimum_level",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최저 수준 임금 근처",
+    "en": "Around the minimum wage level"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.seasonal_peak",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성수기에 몰리는 계절 소득",
+    "en": "Seasonal income concentrated in peak months"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.commission_based",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성과 수수료 중심 소득",
+    "en": "Commission-based income"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.dual_income_middle",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "맞벌이로 중간 구간",
+    "en": "Middle band from two earners"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.single_earner_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "외벌이로 가족을 부양",
+    "en": "Single earner supporting a family"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.rental_income",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "임대 수입이 주된 소득",
+    "en": "Rental income as the main source"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.investment_income",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "투자 수익이 섞인 소득",
+    "en": "Income partly from investments"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.gig_patchwork",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 플랫폼 일을 모은 소득",
+    "en": "Income pieced together from platform gigs"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.farm_harvest",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수확기에 한꺼번에 들어오는 농가 소득",
+    "en": "Farm income arriving at harvest time"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.business_profit_variable",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사업 이익에 따라 달라지는 소득",
+    "en": "Income that varies with business profit"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.recent_drop",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 크게 줄어든 소득",
+    "en": "Income has recently dropped sharply"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.recent_rise",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 승진·이직으로 늘어난 소득",
+    "en": "Higher pay after a recent promotion or job move"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.pension_plus_work",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연금과 소일거리 소득",
+    "en": "Pension topped up by small jobs"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 60
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.savings_drawdown",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모아 둔 돈을 헐어 쓰는 중",
+    "en": "Living off savings"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.top_band",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주변보다 훨씬 넉넉한 고소득",
+    "en": "Earns far more than most people nearby"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.parental_support_adult",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성인이지만 부모 지원을 일부 받음",
+    "en": "Adult receiving partial support from parents"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.remittance_receiving",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해외 가족이 보내 주는 돈에 기댐",
+    "en": "Relies on money sent by family abroad"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "income_band",
+   "option_id": "income_band.unpaid_family_work",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족 일을 돕지만 따로 받는 돈은 없음",
+    "en": "Helps in the family trade without separate pay"
+   },
+   "tags": [
+    "relative"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

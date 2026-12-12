@@ -1,0 +1,185 @@
+{
+ "dimension_id": "digital_access",
+ "options": [
+  {
+   "dimension_id": "digital_access",
+   "option_id": "digital_access.always_connected",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "항상 연결(가정 광대역과 모바일 데이터)",
+    "en": "Always connected (home broadband and mobile data)"
+   },
+   "tags": [
+    "full"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_access",
+   "option_id": "digital_access.home_broadband_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집 인터넷은 있으나 이동 중에는 연결 없음",
+    "en": "Home internet but no connection on the move"
+   },
+   "tags": [
+    "partial"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_access",
+   "option_id": "digital_access.mobile_data_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모바일 데이터만 사용",
+    "en": "Mobile data only"
+   },
+   "tags": [
+    "partial"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_access",
+   "option_id": "digital_access.limited_prepaid_data",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "선불·소량 데이터를 아껴 씀",
+    "en": "Careful use of a small prepaid data allowance"
+   },
+   "tags": [
+    "partial"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_access",
+   "option_id": "digital_access.shared_device",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족과 기기를 함께 씀",
+    "en": "Shares a device with family"
+   },
+   "tags": [
+    "shared"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_access",
+   "option_id": "digital_access.public_access",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도서관·학교 등 공용 기기와 와이파이에 의존",
+    "en": "Relies on public devices and wifi such as libraries or schools"
+   },
+   "tags": [
+    "shared"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_access",
+   "option_id": "digital_access.work_or_school_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직장·학교에서만 연결",
+    "en": "Connected only at work or school"
+   },
+   "tags": [
+    "shared"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_access",
+   "option_id": "digital_access.intermittent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연결이 자주 끊김",
+    "en": "Connection drops often"
+   },
+   "tags": [
+    "unstable"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_access",
+   "option_id": "digital_access.remote_link",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "외딴 지역의 위성·장거리 무선 연결",
+    "en": "Satellite or long-range wireless link in a remote area"
+   },
+   "tags": [
+    "unstable"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_access",
+   "option_id": "digital_access.offline_mostly",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오프라인 위주",
+    "en": "Mostly offline"
+   },
+   "tags": [
+    "offline"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

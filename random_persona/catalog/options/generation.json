@@ -1,0 +1,131 @@
+{
+ "dimension_id": "generation",
+ "options": [
+  {
+   "dimension_id": "generation",
+   "option_id": "generation.alpha",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "알파 세대(2013년 이후 출생)",
+    "en": "Generation Alpha (born 2013 or later)"
+   },
+   "tags": [
+    "alpha"
+   ],
+   "applicability_rules": {
+    "age_min": 7,
+    "age_max": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "generation",
+   "option_id": "generation.gen_z",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "Z세대(1997~2012년 출생)",
+    "en": "Generation Z (born 1997-2012)"
+   },
+   "tags": [
+    "gen_z"
+   ],
+   "applicability_rules": {
+    "age_min": 14,
+    "age_max": 29
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "generation",
+   "option_id": "generation.millennial",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "밀레니얼 세대(1981~1996년 출생)",
+    "en": "Millennial generation (born 1981-1996)"
+   },
+   "tags": [
+    "millennial"
+   ],
+   "applicability_rules": {
+    "age_min": 30,
+    "age_max": 45
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "generation",
+   "option_id": "generation.gen_x",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "X세대(1965~1980년 출생)",
+    "en": "Generation X (born 1965-1980)"
+   },
+   "tags": [
+    "gen_x"
+   ],
+   "applicability_rules": {
+    "age_min": 46,
+    "age_max": 61
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "generation",
+   "option_id": "generation.baby_boom",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "베이비붐 세대(1946~1964년 출생)",
+    "en": "Baby boom generation (born 1946-1964)"
+   },
+   "tags": [
+    "baby_boom"
+   ],
+   "applicability_rules": {
+    "age_min": 62,
+    "age_max": 80
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "generation",
+   "option_id": "generation.pre_1946",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전쟁 전후 세대(1945년 이전 출생)",
+    "en": "Wartime and post-war generation (born 1945 or earlier)"
+   },
+   "tags": [
+    "pre_1946"
+   ],
+   "applicability_rules": {
+    "age_min": 81,
+    "age_max": 90
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

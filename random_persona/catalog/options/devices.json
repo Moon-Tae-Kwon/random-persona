@@ -1,0 +1,693 @@
+{
+ "dimension_id": "devices",
+ "options": [
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.smartphone_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스마트폰 하나로 해결",
+    "en": "Smartphone only"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.feature_phone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "피처폰 사용",
+    "en": "Feature phone"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.shared_family_device",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족 공용 기기 사용",
+    "en": "Shared family device"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.kids_tablet",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "어린이용 태블릿",
+    "en": "Kids' tablet"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 12
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.tablet_main",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "태블릿 중심",
+    "en": "Tablet as main device"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.laptop_main",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "노트북 중심",
+    "en": "Laptop as main device"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.desktop_main",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "데스크톱 중심",
+    "en": "Desktop as main device"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.work_issued_devices",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "회사 지급 기기 위주",
+    "en": "Mostly employer-issued devices"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.multi_device",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 기기를 오가며 사용",
+    "en": "Switches across many devices"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.wearable_user",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스마트워치 등 웨어러블 활용",
+    "en": "Uses a smartwatch or wearables"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.game_console",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "게임 콘솔 중심 여가",
+    "en": "Game-console-centred leisure"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.smart_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스마트홈 기기 활용",
+    "en": "Uses smart home devices"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.e_reader",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전자책 단말기 애용",
+    "en": "Frequent e-reader user"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.voice_assistant",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "음성 비서 위주 사용",
+    "en": "Relies on voice assistants"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.old_hand_me_down",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물려받은 구형 기기 사용",
+    "en": "Uses an old hand-me-down device"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.public_computer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도서관·공용 컴퓨터 이용",
+    "en": "Uses library or public computers"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.rugged_phone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "튼튼한 작업용 휴대폰",
+    "en": "Rugged phone built for tough work"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.large_screen_phone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "큰 화면 휴대폰을 선호",
+    "en": "Prefers a large-screen phone"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.simple_mode_phone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "단순 화면 모드로 쓰는 휴대폰",
+    "en": "Phone set to a simplified screen mode"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.separate_work_phone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "업무용·개인용 휴대폰 두 대",
+    "en": "Carries separate work and personal phones"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.refurbished",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중고·리퍼 기기를 사서 씀",
+    "en": "Buys refurbished devices"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.smart_tv",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스마트 TV로 대부분 시청",
+    "en": "Watches mostly on a smart television"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.car_screen",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "차량 화면으로 길 찾기·음악",
+    "en": "Uses the car dashboard screen for maps and music"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.self_built_pc",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직접 조립한 컴퓨터",
+    "en": "Self-built desktop computer"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.handheld_console",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "휴대용 게임기",
+    "en": "Handheld game console"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.pen_tablet",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "펜 태블릿으로 그림 작업",
+    "en": "Pen tablet for drawing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.fitness_band",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운동 기록용 밴드",
+    "en": "Fitness band for workout tracking"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.kids_location_watch",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "어린이용 위치 알림 시계",
+    "en": "Location-sharing watch for children"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 12
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.digital_camera",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "디지털카메라를 따로 사용",
+    "en": "Uses a separate digital camera"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.vr_headset",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가상현실 헤드셋",
+    "en": "Virtual reality headset"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.smart_speaker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "거실의 스마트 스피커",
+    "en": "Smart speaker in the living room"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.printer_scanner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집에 프린터·스캐너를 둠",
+    "en": "Keeps a printer and scanner at home"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.tablet_keyboard",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "키보드를 단 태블릿",
+    "en": "Tablet with an attached keyboard"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.dual_monitor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모니터 두 대를 이어 씀",
+    "en": "Works with two monitors"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.power_bank",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보조 배터리를 늘 챙김",
+    "en": "Always carries a power bank"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.music_player",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "음악 전용 재생기",
+    "en": "Dedicated music player"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.home_landline",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집 유선 전화를 계속 씀",
+    "en": "Still uses a landline at home"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.leased_device",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대여한 기기 사용",
+    "en": "Uses a rented or leased device"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.school_lent_device",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교에서 빌려준 기기",
+    "en": "Device lent by school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "devices",
+   "option_id": "devices.e_ink_notepad",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전자 잉크 메모장",
+    "en": "E-ink notepad"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

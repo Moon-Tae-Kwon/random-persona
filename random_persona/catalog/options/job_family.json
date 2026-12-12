@@ -1,0 +1,3241 @@
+{
+ "dimension_id": "job_family",
+ "options": [
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.agriculture.farming",
+   "parent_id": "industry.agriculture",
+   "labels_by_locale": {
+    "ko": "농업 생산",
+    "en": "Farming"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.agriculture.livestock",
+   "parent_id": "industry.agriculture",
+   "labels_by_locale": {
+    "ko": "축산",
+    "en": "Livestock"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.agriculture.fishing",
+   "parent_id": "industry.agriculture",
+   "labels_by_locale": {
+    "ko": "어업",
+    "en": "Fishing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.manufacturing.production",
+   "parent_id": "industry.manufacturing",
+   "labels_by_locale": {
+    "ko": "생산",
+    "en": "Production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.manufacturing.quality",
+   "parent_id": "industry.manufacturing",
+   "labels_by_locale": {
+    "ko": "품질 관리",
+    "en": "Quality control"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.manufacturing.maintenance",
+   "parent_id": "industry.manufacturing",
+   "labels_by_locale": {
+    "ko": "설비 보전",
+    "en": "Maintenance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.construction.site_work",
+   "parent_id": "industry.construction",
+   "labels_by_locale": {
+    "ko": "현장 시공",
+    "en": "Site work"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.construction.site_management",
+   "parent_id": "industry.construction",
+   "labels_by_locale": {
+    "ko": "현장 관리",
+    "en": "Site management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.construction.design_engineering",
+   "parent_id": "industry.construction",
+   "labels_by_locale": {
+    "ko": "설계·엔지니어링",
+    "en": "Design and engineering"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.retail.store_operations",
+   "parent_id": "industry.retail",
+   "labels_by_locale": {
+    "ko": "매장 운영",
+    "en": "Store operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.retail.merchandising",
+   "parent_id": "industry.retail",
+   "labels_by_locale": {
+    "ko": "상품 기획",
+    "en": "Merchandising"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.retail.online_commerce",
+   "parent_id": "industry.retail",
+   "labels_by_locale": {
+    "ko": "온라인 판매",
+    "en": "Online commerce"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.logistics.driving",
+   "parent_id": "industry.logistics",
+   "labels_by_locale": {
+    "ko": "운송",
+    "en": "Driving and delivery"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.logistics.warehouse",
+   "parent_id": "industry.logistics",
+   "labels_by_locale": {
+    "ko": "창고·물류센터",
+    "en": "Warehousing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.logistics.dispatch",
+   "parent_id": "industry.logistics",
+   "labels_by_locale": {
+    "ko": "운영·배차",
+    "en": "Operations and dispatch"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.hospitality.kitchen",
+   "parent_id": "industry.hospitality",
+   "labels_by_locale": {
+    "ko": "주방",
+    "en": "Kitchen"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.hospitality.service",
+   "parent_id": "industry.hospitality",
+   "labels_by_locale": {
+    "ko": "홀·서비스",
+    "en": "Front of house"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.hospitality.lodging",
+   "parent_id": "industry.hospitality",
+   "labels_by_locale": {
+    "ko": "숙박 운영",
+    "en": "Lodging"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.ict.software",
+   "parent_id": "industry.ict",
+   "labels_by_locale": {
+    "ko": "소프트웨어 개발",
+    "en": "Software development"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.ict.data",
+   "parent_id": "industry.ict",
+   "labels_by_locale": {
+    "ko": "데이터",
+    "en": "Data"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.ict.product_design",
+   "parent_id": "industry.ict",
+   "labels_by_locale": {
+    "ko": "기획·디자인",
+    "en": "Product and design"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.finance.banking",
+   "parent_id": "industry.finance",
+   "labels_by_locale": {
+    "ko": "은행 업무",
+    "en": "Banking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.finance.insurance",
+   "parent_id": "industry.finance",
+   "labels_by_locale": {
+    "ko": "보험",
+    "en": "Insurance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.finance.investment",
+   "parent_id": "industry.finance",
+   "labels_by_locale": {
+    "ko": "투자·자산관리",
+    "en": "Investment"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.education_industry.school_teaching",
+   "parent_id": "industry.education_industry",
+   "labels_by_locale": {
+    "ko": "학교 교육",
+    "en": "School teaching"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.education_industry.private_tutoring",
+   "parent_id": "industry.education_industry",
+   "labels_by_locale": {
+    "ko": "사교육·학원",
+    "en": "Private tutoring"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.education_industry.adult_education",
+   "parent_id": "industry.education_industry",
+   "labels_by_locale": {
+    "ko": "성인·평생 교육",
+    "en": "Adult education"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.healthcare.clinical",
+   "parent_id": "industry.healthcare",
+   "labels_by_locale": {
+    "ko": "임상 진료",
+    "en": "Clinical care"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.healthcare.allied_health",
+   "parent_id": "industry.healthcare",
+   "labels_by_locale": {
+    "ko": "보건 전문직",
+    "en": "Allied health"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.healthcare.care_work",
+   "parent_id": "industry.healthcare",
+   "labels_by_locale": {
+    "ko": "돌봄",
+    "en": "Care work"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.public_sector.civil_service",
+   "parent_id": "industry.public_sector",
+   "labels_by_locale": {
+    "ko": "행정",
+    "en": "Civil service"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.public_sector.public_safety",
+   "parent_id": "industry.public_sector",
+   "labels_by_locale": {
+    "ko": "공공 안전",
+    "en": "Public safety"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.public_sector.public_facilities",
+   "parent_id": "industry.public_sector",
+   "labels_by_locale": {
+    "ko": "공공 시설 운영",
+    "en": "Public facilities"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.media_culture.content_creation",
+   "parent_id": "industry.media_culture",
+   "labels_by_locale": {
+    "ko": "콘텐츠 제작",
+    "en": "Content creation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.media_culture.publishing",
+   "parent_id": "industry.media_culture",
+   "labels_by_locale": {
+    "ko": "출판·언론",
+    "en": "Publishing and press"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.media_culture.performing_arts",
+   "parent_id": "industry.media_culture",
+   "labels_by_locale": {
+    "ko": "공연·예술",
+    "en": "Performing arts"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.professional_services.legal_accounting",
+   "parent_id": "industry.professional_services",
+   "labels_by_locale": {
+    "ko": "법률·회계",
+    "en": "Legal and accounting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.professional_services.consulting",
+   "parent_id": "industry.professional_services",
+   "labels_by_locale": {
+    "ko": "컨설팅",
+    "en": "Consulting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.professional_services.marketing_agency",
+   "parent_id": "industry.professional_services",
+   "labels_by_locale": {
+    "ko": "마케팅·광고",
+    "en": "Marketing and advertising"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.personal_services.beauty",
+   "parent_id": "industry.personal_services",
+   "labels_by_locale": {
+    "ko": "미용",
+    "en": "Beauty"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.personal_services.repair",
+   "parent_id": "industry.personal_services",
+   "labels_by_locale": {
+    "ko": "수리·정비",
+    "en": "Repair"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.personal_services.home_services",
+   "parent_id": "industry.personal_services",
+   "labels_by_locale": {
+    "ko": "가사·생활 지원",
+    "en": "Home services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.energy_environment.power",
+   "parent_id": "industry.energy_environment",
+   "labels_by_locale": {
+    "ko": "발전·전력",
+    "en": "Power"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.energy_environment.waste_recycling",
+   "parent_id": "industry.energy_environment",
+   "labels_by_locale": {
+    "ko": "폐기물·재활용",
+    "en": "Waste and recycling"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.energy_environment.environmental_management",
+   "parent_id": "industry.energy_environment",
+   "labels_by_locale": {
+    "ko": "환경 관리",
+    "en": "Environmental management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.real_estate.brokerage",
+   "parent_id": "industry.real_estate",
+   "labels_by_locale": {
+    "ko": "중개",
+    "en": "Brokerage"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.real_estate.property_management",
+   "parent_id": "industry.real_estate",
+   "labels_by_locale": {
+    "ko": "시설 관리",
+    "en": "Property management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.real_estate.rental_business",
+   "parent_id": "industry.real_estate",
+   "labels_by_locale": {
+    "ko": "임대 사업",
+    "en": "Rental business"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.mining.extraction",
+   "parent_id": "industry.mining",
+   "labels_by_locale": {
+    "ko": "채굴·채석",
+    "en": "Extraction and quarrying"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.mining.mine_safety",
+   "parent_id": "industry.mining",
+   "labels_by_locale": {
+    "ko": "광산 안전·측량",
+    "en": "Mine safety and surveying"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.food_manufacturing.food_production",
+   "parent_id": "industry.food_manufacturing",
+   "labels_by_locale": {
+    "ko": "식품 생산",
+    "en": "Food production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.food_manufacturing.food_safety",
+   "parent_id": "industry.food_manufacturing",
+   "labels_by_locale": {
+    "ko": "식품 위생·안전",
+    "en": "Food hygiene and safety"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.textile_apparel.garment_making",
+   "parent_id": "industry.textile_apparel",
+   "labels_by_locale": {
+    "ko": "봉제·의류 생산",
+    "en": "Sewing and garment production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.textile_apparel.fashion_design",
+   "parent_id": "industry.textile_apparel",
+   "labels_by_locale": {
+    "ko": "패션 디자인",
+    "en": "Fashion design"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.chemical_materials.process_operation",
+   "parent_id": "industry.chemical_materials",
+   "labels_by_locale": {
+    "ko": "공정 운전",
+    "en": "Process operation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.chemical_materials.materials_research",
+   "parent_id": "industry.chemical_materials",
+   "labels_by_locale": {
+    "ko": "소재 연구",
+    "en": "Materials research"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.pharma_bio.drug_research",
+   "parent_id": "industry.pharma_bio",
+   "labels_by_locale": {
+    "ko": "신약·바이오 연구",
+    "en": "Drug and biotech research"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "education_stage": [
+      "tertiary_completed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.pharma_bio.regulatory_quality",
+   "parent_id": "industry.pharma_bio",
+   "labels_by_locale": {
+    "ko": "인허가·품질 보증",
+    "en": "Regulatory affairs and quality assurance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.semiconductor_electronics.fab_process",
+   "parent_id": "industry.semiconductor_electronics",
+   "labels_by_locale": {
+    "ko": "반도체 공정",
+    "en": "Wafer fabrication process"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.semiconductor_electronics.circuit_design",
+   "parent_id": "industry.semiconductor_electronics",
+   "labels_by_locale": {
+    "ko": "회로 설계",
+    "en": "Circuit design"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.automotive.vehicle_assembly",
+   "parent_id": "industry.automotive",
+   "labels_by_locale": {
+    "ko": "차량 조립",
+    "en": "Vehicle assembly"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.automotive.vehicle_engineering",
+   "parent_id": "industry.automotive",
+   "labels_by_locale": {
+    "ko": "차량 설계·시험",
+    "en": "Vehicle design and testing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.shipbuilding.hull_outfitting",
+   "parent_id": "industry.shipbuilding",
+   "labels_by_locale": {
+    "ko": "선체·의장 생산",
+    "en": "Hull construction and outfitting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.shipbuilding.marine_design",
+   "parent_id": "industry.shipbuilding",
+   "labels_by_locale": {
+    "ko": "선박 설계",
+    "en": "Ship design"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.aerospace.aircraft_maintenance",
+   "parent_id": "industry.aerospace",
+   "labels_by_locale": {
+    "ko": "항공 정비",
+    "en": "Aircraft maintenance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.aerospace.aerospace_engineering",
+   "parent_id": "industry.aerospace",
+   "labels_by_locale": {
+    "ko": "항공우주 개발",
+    "en": "Aerospace engineering"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.machinery.machining",
+   "parent_id": "industry.machinery",
+   "labels_by_locale": {
+    "ko": "기계 가공",
+    "en": "Machining"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.machinery.equipment_design",
+   "parent_id": "industry.machinery",
+   "labels_by_locale": {
+    "ko": "장비 설계",
+    "en": "Equipment design"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.metal_steel.steelmaking_rolling",
+   "parent_id": "industry.metal_steel",
+   "labels_by_locale": {
+    "ko": "제강·압연",
+    "en": "Steelmaking and rolling"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.metal_steel.metal_fabrication",
+   "parent_id": "industry.metal_steel",
+   "labels_by_locale": {
+    "ko": "금속 가공·용접",
+    "en": "Metal fabrication and welding"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.furniture_wood.woodworking",
+   "parent_id": "industry.furniture_wood",
+   "labels_by_locale": {
+    "ko": "목공·가구 제작",
+    "en": "Woodworking and furniture making"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.furniture_wood.furniture_design",
+   "parent_id": "industry.furniture_wood",
+   "labels_by_locale": {
+    "ko": "가구 디자인",
+    "en": "Furniture design"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.printing_packaging.print_production",
+   "parent_id": "industry.printing_packaging",
+   "labels_by_locale": {
+    "ko": "인쇄 생산",
+    "en": "Print production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.printing_packaging.packaging_design",
+   "parent_id": "industry.printing_packaging",
+   "labels_by_locale": {
+    "ko": "포장 설계",
+    "en": "Packaging design"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.cosmetics_household.formulation",
+   "parent_id": "industry.cosmetics_household",
+   "labels_by_locale": {
+    "ko": "제형 개발",
+    "en": "Formulation development"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.cosmetics_household.brand_product_planning",
+   "parent_id": "industry.cosmetics_household",
+   "labels_by_locale": {
+    "ko": "브랜드·상품 기획",
+    "en": "Brand and product planning"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.medical_devices.device_development",
+   "parent_id": "industry.medical_devices",
+   "labels_by_locale": {
+    "ko": "의료기기 개발",
+    "en": "Medical device development"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.medical_devices.device_servicing",
+   "parent_id": "industry.medical_devices",
+   "labels_by_locale": {
+    "ko": "의료기기 설치·정비",
+    "en": "Device installation and servicing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.telecom.network_operations",
+   "parent_id": "industry.telecom",
+   "labels_by_locale": {
+    "ko": "통신망 구축·운영",
+    "en": "Network build-out and operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.telecom.subscriber_service",
+   "parent_id": "industry.telecom",
+   "labels_by_locale": {
+    "ko": "가입 상담·개통",
+    "en": "Subscriber support and activation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.game.game_development",
+   "parent_id": "industry.game",
+   "labels_by_locale": {
+    "ko": "게임 개발",
+    "en": "Game development"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.game.live_operations",
+   "parent_id": "industry.game",
+   "labels_by_locale": {
+    "ko": "게임 운영·서비스",
+    "en": "Live game operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.online_platform.platform_operations",
+   "parent_id": "industry.online_platform",
+   "labels_by_locale": {
+    "ko": "플랫폼 운영",
+    "en": "Platform operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.online_platform.seller_support",
+   "parent_id": "industry.online_platform",
+   "labels_by_locale": {
+    "ko": "입점사·판매자 지원",
+    "en": "Seller and partner support"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.cybersecurity.security_monitoring",
+   "parent_id": "industry.cybersecurity",
+   "labels_by_locale": {
+    "ko": "보안 관제",
+    "en": "Security monitoring"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.cybersecurity.security_assessment",
+   "parent_id": "industry.cybersecurity",
+   "labels_by_locale": {
+    "ko": "보안 진단·컨설팅",
+    "en": "Security assessment and consulting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.broadcasting.program_production",
+   "parent_id": "industry.broadcasting",
+   "labels_by_locale": {
+    "ko": "방송 제작",
+    "en": "Programme production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.broadcasting.broadcast_engineering",
+   "parent_id": "industry.broadcasting",
+   "labels_by_locale": {
+    "ko": "방송 기술",
+    "en": "Broadcast engineering"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.film_video.production_crew",
+   "parent_id": "industry.film_video",
+   "labels_by_locale": {
+    "ko": "촬영·제작 현장",
+    "en": "Filming and production crew"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.film_video.post_production",
+   "parent_id": "industry.film_video",
+   "labels_by_locale": {
+    "ko": "후반 작업",
+    "en": "Post-production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.music.music_production",
+   "parent_id": "industry.music",
+   "labels_by_locale": {
+    "ko": "음악 제작",
+    "en": "Music production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.music.concert_management",
+   "parent_id": "industry.music",
+   "labels_by_locale": {
+    "ko": "공연 기획·매니지먼트",
+    "en": "Concert planning and artist management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.design_services.visual_design",
+   "parent_id": "industry.design_services",
+   "labels_by_locale": {
+    "ko": "시각·브랜드 디자인",
+    "en": "Visual and brand design"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.design_services.product_spatial_design",
+   "parent_id": "industry.design_services",
+   "labels_by_locale": {
+    "ko": "제품·공간 디자인",
+    "en": "Product and spatial design"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.architecture_engineering.architectural_design",
+   "parent_id": "industry.architecture_engineering",
+   "labels_by_locale": {
+    "ko": "건축 설계",
+    "en": "Architectural design"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "education_stage": [
+      "tertiary_completed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.architecture_engineering.supervision_inspection",
+   "parent_id": "industry.architecture_engineering",
+   "labels_by_locale": {
+    "ko": "감리·안전 진단",
+    "en": "Construction supervision and safety inspection"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.research_development.scientific_research",
+   "parent_id": "industry.research_development",
+   "labels_by_locale": {
+    "ko": "기초·응용 연구",
+    "en": "Basic and applied research"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "education_stage": [
+      "tertiary_completed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.research_development.research_administration",
+   "parent_id": "industry.research_development",
+   "labels_by_locale": {
+    "ko": "연구 지원·관리",
+    "en": "Research administration and support"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.travel_tourism.tour_planning",
+   "parent_id": "industry.travel_tourism",
+   "labels_by_locale": {
+    "ko": "여행 상품 기획",
+    "en": "Tour product planning"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.travel_tourism.tour_guiding",
+   "parent_id": "industry.travel_tourism",
+   "labels_by_locale": {
+    "ko": "관광 안내",
+    "en": "Tour guiding"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.aviation.flight_operations",
+   "parent_id": "industry.aviation",
+   "labels_by_locale": {
+    "ko": "운항",
+    "en": "Flight operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.aviation.cabin_ground_service",
+   "parent_id": "industry.aviation",
+   "labels_by_locale": {
+    "ko": "객실·지상 서비스",
+    "en": "Cabin and ground services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.maritime_port.seafaring",
+   "parent_id": "industry.maritime_port",
+   "labels_by_locale": {
+    "ko": "승선·항해",
+    "en": "Seafaring and navigation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.maritime_port.port_operations",
+   "parent_id": "industry.maritime_port",
+   "labels_by_locale": {
+    "ko": "항만 하역·운영",
+    "en": "Port cargo handling and operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.rail_transit.vehicle_operation",
+   "parent_id": "industry.rail_transit",
+   "labels_by_locale": {
+    "ko": "열차·차량 운행",
+    "en": "Train and vehicle operation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.rail_transit.station_service",
+   "parent_id": "industry.rail_transit",
+   "labels_by_locale": {
+    "ko": "역무·승객 안내",
+    "en": "Station service and passenger assistance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.courier_delivery.last_mile_delivery",
+   "parent_id": "industry.courier_delivery",
+   "labels_by_locale": {
+    "ko": "배송·배달",
+    "en": "Last-mile delivery"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.courier_delivery.sorting_collection",
+   "parent_id": "industry.courier_delivery",
+   "labels_by_locale": {
+    "ko": "분류·집하",
+    "en": "Sorting and collection"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.sports_leisure.sports_instruction",
+   "parent_id": "industry.sports_leisure",
+   "labels_by_locale": {
+    "ko": "운동 지도",
+    "en": "Sports coaching and instruction"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.sports_leisure.leisure_facility_operations",
+   "parent_id": "industry.sports_leisure",
+   "labels_by_locale": {
+    "ko": "체육·레저 시설 운영",
+    "en": "Sports and leisure facility operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.childcare.early_childhood_teaching",
+   "parent_id": "industry.childcare",
+   "labels_by_locale": {
+    "ko": "보육·유아 교육",
+    "en": "Early childhood care and teaching"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.childcare.center_management",
+   "parent_id": "industry.childcare",
+   "labels_by_locale": {
+    "ko": "원 운영",
+    "en": "Childcare centre management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.higher_education.faculty_research",
+   "parent_id": "industry.higher_education",
+   "labels_by_locale": {
+    "ko": "교수·연구",
+    "en": "Faculty and research"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "education_stage": [
+      "tertiary_completed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.higher_education.academic_administration",
+   "parent_id": "industry.higher_education",
+   "labels_by_locale": {
+    "ko": "학사 행정",
+    "en": "Academic administration"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.edtech.learning_content",
+   "parent_id": "industry.edtech",
+   "labels_by_locale": {
+    "ko": "학습 콘텐츠 개발",
+    "en": "Learning content development"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.edtech.learning_operations",
+   "parent_id": "industry.edtech",
+   "labels_by_locale": {
+    "ko": "학습 운영·튜터링",
+    "en": "Learning operations and tutoring"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.social_welfare.social_work",
+   "parent_id": "industry.social_welfare",
+   "labels_by_locale": {
+    "ko": "사회복지 상담·사례 관리",
+    "en": "Social work counselling and case management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.social_welfare.welfare_facility_operations",
+   "parent_id": "industry.social_welfare",
+   "labels_by_locale": {
+    "ko": "복지 시설 운영",
+    "en": "Welfare facility operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.veterinary_pet.veterinary_care",
+   "parent_id": "industry.veterinary_pet",
+   "labels_by_locale": {
+    "ko": "동물 진료",
+    "en": "Veterinary care"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "education_stage": [
+      "tertiary_completed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.veterinary_pet.pet_grooming_care",
+   "parent_id": "industry.veterinary_pet",
+   "labels_by_locale": {
+    "ko": "반려동물 미용·돌봄",
+    "en": "Pet grooming and care"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.pharmacy.dispensing",
+   "parent_id": "industry.pharmacy",
+   "labels_by_locale": {
+    "ko": "조제·복약 지도",
+    "en": "Dispensing and medication counselling"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "education_stage": [
+      "tertiary_completed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.pharmacy.medicine_distribution",
+   "parent_id": "industry.pharmacy",
+   "labels_by_locale": {
+    "ko": "의약품 유통·영업",
+    "en": "Medicine distribution and sales"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.nonprofit.program_management",
+   "parent_id": "industry.nonprofit",
+   "labels_by_locale": {
+    "ko": "사업 기획·운영",
+    "en": "Programme planning and operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.nonprofit.fundraising_outreach",
+   "parent_id": "industry.nonprofit",
+   "labels_by_locale": {
+    "ko": "모금·대외 협력",
+    "en": "Fundraising and outreach"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.defense.uniformed_service",
+   "parent_id": "industry.defense",
+   "labels_by_locale": {
+    "ko": "직업 군인",
+    "en": "Career military service"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.defense.defense_administration",
+   "parent_id": "industry.defense",
+   "labels_by_locale": {
+    "ko": "군무·국방 행정",
+    "en": "Defence civilian administration"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.security_services.guarding",
+   "parent_id": "industry.security_services",
+   "labels_by_locale": {
+    "ko": "시설 경비",
+    "en": "Facility guarding"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.security_services.security_systems",
+   "parent_id": "industry.security_services",
+   "labels_by_locale": {
+    "ko": "보안 시스템 설치·관제",
+    "en": "Security system installation and monitoring"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.cleaning_sanitation.building_cleaning",
+   "parent_id": "industry.cleaning_sanitation",
+   "labels_by_locale": {
+    "ko": "건물 청소",
+    "en": "Building cleaning"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.cleaning_sanitation.pest_control",
+   "parent_id": "industry.cleaning_sanitation",
+   "labels_by_locale": {
+    "ko": "소독·방역",
+    "en": "Disinfection and pest control"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.staffing.recruitment",
+   "parent_id": "industry.staffing",
+   "labels_by_locale": {
+    "ko": "채용 알선·헤드헌팅",
+    "en": "Recruitment and placement"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.staffing.dispatch_management",
+   "parent_id": "industry.staffing",
+   "labels_by_locale": {
+    "ko": "파견 인력 관리",
+    "en": "Dispatched staff management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.contact_center.customer_support",
+   "parent_id": "industry.contact_center",
+   "labels_by_locale": {
+    "ko": "고객 상담",
+    "en": "Customer support"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.contact_center.support_quality",
+   "parent_id": "industry.contact_center",
+   "labels_by_locale": {
+    "ko": "상담 품질·운영 관리",
+    "en": "Support quality and operations management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.events_exhibitions.event_planning",
+   "parent_id": "industry.events_exhibitions",
+   "labels_by_locale": {
+    "ko": "행사 기획",
+    "en": "Event planning"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.events_exhibitions.venue_operations",
+   "parent_id": "industry.events_exhibitions",
+   "labels_by_locale": {
+    "ko": "행사장 운영·연출",
+    "en": "Venue operations and staging"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.produce_distribution.wholesale_auction",
+   "parent_id": "industry.produce_distribution",
+   "labels_by_locale": {
+    "ko": "도매·경매",
+    "en": "Wholesale and auction"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.produce_distribution.sourcing_grading",
+   "parent_id": "industry.produce_distribution",
+   "labels_by_locale": {
+    "ko": "산지 수집·선별",
+    "en": "Sourcing and grading at origin"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.landscaping_forestry.landscaping",
+   "parent_id": "industry.landscaping_forestry",
+   "labels_by_locale": {
+    "ko": "조경 시공·관리",
+    "en": "Landscape construction and maintenance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.landscaping_forestry.forest_management",
+   "parent_id": "industry.landscaping_forestry",
+   "labels_by_locale": {
+    "ko": "산림 관리",
+    "en": "Forest management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.water_utilities.water_treatment",
+   "parent_id": "industry.water_utilities",
+   "labels_by_locale": {
+    "ko": "정수·하수 처리 운영",
+    "en": "Water and sewage treatment operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.water_utilities.pipe_network",
+   "parent_id": "industry.water_utilities",
+   "labels_by_locale": {
+    "ko": "관로 유지관리",
+    "en": "Pipe network maintenance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.renewable_energy.project_development",
+   "parent_id": "industry.renewable_energy",
+   "labels_by_locale": {
+    "ko": "발전소 개발·시공",
+    "en": "Project development and construction"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.renewable_energy.plant_operations",
+   "parent_id": "industry.renewable_energy",
+   "labels_by_locale": {
+    "ko": "발전 설비 운영·정비",
+    "en": "Plant operations and maintenance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.gas_oil_supply.supply_safety",
+   "parent_id": "industry.gas_oil_supply",
+   "labels_by_locale": {
+    "ko": "공급 설비 안전 관리",
+    "en": "Supply facility safety management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.gas_oil_supply.fuel_station_operations",
+   "parent_id": "industry.gas_oil_supply",
+   "labels_by_locale": {
+    "ko": "충전소·주유소 운영",
+    "en": "Fuel and charging station operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.fintech.payment_services",
+   "parent_id": "industry.fintech",
+   "labels_by_locale": {
+    "ko": "결제·송금 서비스 운영",
+    "en": "Payment and transfer service operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.fintech.risk_compliance",
+   "parent_id": "industry.fintech",
+   "labels_by_locale": {
+    "ko": "리스크·준법 관리",
+    "en": "Risk and compliance management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.translation_interpreting.translation",
+   "parent_id": "industry.translation_interpreting",
+   "labels_by_locale": {
+    "ko": "번역",
+    "en": "Translation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.translation_interpreting.interpreting",
+   "parent_id": "industry.translation_interpreting",
+   "labels_by_locale": {
+    "ko": "통역",
+    "en": "Interpreting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.craft.craft_making",
+   "parent_id": "industry.craft",
+   "labels_by_locale": {
+    "ko": "공예품 제작",
+    "en": "Craft making"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.craft.studio_sales",
+   "parent_id": "industry.craft",
+   "labels_by_locale": {
+    "ko": "공방 운영·판매",
+    "en": "Studio operation and sales"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.cafe_bakery.baking",
+   "parent_id": "industry.cafe_bakery",
+   "labels_by_locale": {
+    "ko": "제과·제빵",
+    "en": "Baking and pastry"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.cafe_bakery.cafe_operations",
+   "parent_id": "industry.cafe_bakery",
+   "labels_by_locale": {
+    "ko": "카페 운영·바리스타",
+    "en": "Cafe operations and barista work"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.car_sales_service.vehicle_sales",
+   "parent_id": "industry.car_sales_service",
+   "labels_by_locale": {
+    "ko": "차량 판매",
+    "en": "Vehicle sales"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.car_sales_service.vehicle_repair",
+   "parent_id": "industry.car_sales_service",
+   "labels_by_locale": {
+    "ko": "차량 정비",
+    "en": "Vehicle repair"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.legal_services.litigation_support",
+   "parent_id": "industry.legal_services",
+   "labels_by_locale": {
+    "ko": "소송 실무",
+    "en": "Litigation practice"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.legal_services.contract_advisory",
+   "parent_id": "industry.legal_services",
+   "labels_by_locale": {
+    "ko": "계약 자문",
+    "en": "Contract advisory"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.accounting_tax.bookkeeping",
+   "parent_id": "industry.accounting_tax",
+   "labels_by_locale": {
+    "ko": "기장 대행",
+    "en": "Bookkeeping services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.accounting_tax.audit_assurance",
+   "parent_id": "industry.accounting_tax",
+   "labels_by_locale": {
+    "ko": "회계 감사",
+    "en": "Audit and assurance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.advertising_marketing.ad_planning",
+   "parent_id": "industry.advertising_marketing",
+   "labels_by_locale": {
+    "ko": "광고 기획",
+    "en": "Advertising planning"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.advertising_marketing.performance_marketing",
+   "parent_id": "industry.advertising_marketing",
+   "labels_by_locale": {
+    "ko": "성과형 마케팅",
+    "en": "Performance marketing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.publishing.book_editing",
+   "parent_id": "industry.publishing",
+   "labels_by_locale": {
+    "ko": "도서 편집",
+    "en": "Book editing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.publishing.periodicals",
+   "parent_id": "industry.publishing",
+   "labels_by_locale": {
+    "ko": "잡지·정기 간행물",
+    "en": "Magazines and periodicals"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.beauty_salon.hair_salon",
+   "parent_id": "industry.beauty_salon",
+   "labels_by_locale": {
+    "ko": "헤어 미용",
+    "en": "Hairdressing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.beauty_salon.skin_nail_care",
+   "parent_id": "industry.beauty_salon",
+   "labels_by_locale": {
+    "ko": "피부·네일 관리",
+    "en": "Skin and nail care"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.funeral_services.funeral_direction",
+   "parent_id": "industry.funeral_services",
+   "labels_by_locale": {
+    "ko": "장례 진행",
+    "en": "Funeral direction"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.funeral_services.memorial_facilities",
+   "parent_id": "industry.funeral_services",
+   "labels_by_locale": {
+    "ko": "추모 시설 관리",
+    "en": "Memorial facility management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.waste_recycling.waste_collection",
+   "parent_id": "industry.waste_recycling",
+   "labels_by_locale": {
+    "ko": "폐기물 수집",
+    "en": "Waste collection"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.waste_recycling.material_recovery",
+   "parent_id": "industry.waste_recycling",
+   "labels_by_locale": {
+    "ko": "재활용 선별",
+    "en": "Material recovery"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.warehousing.warehouse_operations",
+   "parent_id": "industry.warehousing",
+   "labels_by_locale": {
+    "ko": "창고 운영",
+    "en": "Warehouse operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.warehousing.cold_storage",
+   "parent_id": "industry.warehousing",
+   "labels_by_locale": {
+    "ko": "냉장·냉동 보관",
+    "en": "Cold storage"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.data_center_cloud.facility_operations_dc",
+   "parent_id": "industry.data_center_cloud",
+   "labels_by_locale": {
+    "ko": "데이터센터 설비 운영",
+    "en": "Data centre facility operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.data_center_cloud.cloud_operations",
+   "parent_id": "industry.data_center_cloud",
+   "labels_by_locale": {
+    "ko": "클라우드 운영",
+    "en": "Cloud operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.ai_data_services.data_labeling",
+   "parent_id": "industry.ai_data_services",
+   "labels_by_locale": {
+    "ko": "데이터 라벨링",
+    "en": "Data labelling"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.ai_data_services.ml_engineering",
+   "parent_id": "industry.ai_data_services",
+   "labels_by_locale": {
+    "ko": "머신러닝 개발",
+    "en": "Machine learning engineering"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.robotics.robot_assembly",
+   "parent_id": "industry.robotics",
+   "labels_by_locale": {
+    "ko": "로봇 조립",
+    "en": "Robot assembly"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.robotics.robot_integration",
+   "parent_id": "industry.robotics",
+   "labels_by_locale": {
+    "ko": "로봇 시스템 통합",
+    "en": "Robot system integration"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.battery.cell_production",
+   "parent_id": "industry.battery",
+   "labels_by_locale": {
+    "ko": "전지 셀 생산",
+    "en": "Battery cell production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.battery.battery_pack",
+   "parent_id": "industry.battery",
+   "labels_by_locale": {
+    "ko": "배터리 팩 조립",
+    "en": "Battery pack assembly"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.glass_ceramics.glass_production",
+   "parent_id": "industry.glass_ceramics",
+   "labels_by_locale": {
+    "ko": "유리 생산",
+    "en": "Glass production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.glass_ceramics.ceramics_tiles",
+   "parent_id": "industry.glass_ceramics",
+   "labels_by_locale": {
+    "ko": "도자기·타일 생산",
+    "en": "Ceramics and tile production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.plastics_rubber.injection_molding",
+   "parent_id": "industry.plastics_rubber",
+   "labels_by_locale": {
+    "ko": "사출 성형",
+    "en": "Injection moulding"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.plastics_rubber.rubber_products",
+   "parent_id": "industry.plastics_rubber",
+   "labels_by_locale": {
+    "ko": "고무 제품 생산",
+    "en": "Rubber products"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.paper_pulp.paper_mill",
+   "parent_id": "industry.paper_pulp",
+   "labels_by_locale": {
+    "ko": "제지 공정",
+    "en": "Paper mill operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.jewelry_watch.jewelry_crafting",
+   "parent_id": "industry.jewelry_watch",
+   "labels_by_locale": {
+    "ko": "귀금속 세공",
+    "en": "Jewellery crafting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.toys_stationery.toy_production",
+   "parent_id": "industry.toys_stationery",
+   "labels_by_locale": {
+    "ko": "완구 생산",
+    "en": "Toy production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.sporting_goods.sports_equipment",
+   "parent_id": "industry.sporting_goods",
+   "labels_by_locale": {
+    "ko": "운동 기구 생산",
+    "en": "Sports equipment production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.aquaculture.fish_farming",
+   "parent_id": "industry.aquaculture",
+   "labels_by_locale": {
+    "ko": "어류 양식",
+    "en": "Fish farming"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.livestock.livestock_rearing",
+   "parent_id": "industry.livestock",
+   "labels_by_locale": {
+    "ko": "가축 사육",
+    "en": "Livestock rearing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.horticulture.flower_growing",
+   "parent_id": "industry.horticulture",
+   "labels_by_locale": {
+    "ko": "화훼 재배",
+    "en": "Flower growing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.interior_remodeling.interior_construction",
+   "parent_id": "industry.interior_remodeling",
+   "labels_by_locale": {
+    "ko": "실내 시공",
+    "en": "Interior construction"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.facility_management.building_maintenance",
+   "parent_id": "industry.facility_management",
+   "labels_by_locale": {
+    "ko": "건물 유지 관리",
+    "en": "Building maintenance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.rental_leasing.rental_operations",
+   "parent_id": "industry.rental_leasing",
+   "labels_by_locale": {
+    "ko": "렌털 운영",
+    "en": "Rental operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.museum_library.collections_service",
+   "parent_id": "industry.museum_library",
+   "labels_by_locale": {
+    "ko": "소장품·장서 관리",
+    "en": "Collections and holdings"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.performing_arts.stage_production",
+   "parent_id": "industry.performing_arts",
+   "labels_by_locale": {
+    "ko": "무대 제작",
+    "en": "Stage production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.market_research.survey_research",
+   "parent_id": "industry.market_research",
+   "labels_by_locale": {
+    "ko": "설문 조사",
+    "en": "Survey research"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.postal_services.mail_operations",
+   "parent_id": "industry.postal_services",
+   "labels_by_locale": {
+    "ko": "우편 업무",
+    "en": "Mail operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.electric_power.grid_operations",
+   "parent_id": "industry.electric_power",
+   "labels_by_locale": {
+    "ko": "송배전 운영",
+    "en": "Grid operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.laundry.laundry_operations",
+   "parent_id": "industry.laundry",
+   "labels_by_locale": {
+    "ko": "세탁 운영",
+    "en": "Laundry operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

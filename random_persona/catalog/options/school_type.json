@@ -1,0 +1,687 @@
+{
+ "dimension_id": "school_type",
+ "options": [
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.public_general",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공립 일반 학교",
+    "en": "Public general school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.private_general",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사립 일반 학교",
+    "en": "Private general school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.vocational_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직업계 학교",
+    "en": "Vocational school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.arts_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "예술 계열 학교",
+    "en": "Arts-focused school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.sports_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "체육 계열 학교",
+    "en": "Sports-focused school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.science_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "과학·수학 특성화 학교",
+    "en": "Science-focused school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.language_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "외국어 특성화 학교",
+    "en": "Foreign-language-focused school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.international_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "국제학교",
+    "en": "International school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.alternative_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대안학교",
+    "en": "Alternative school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.religious_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "종교 재단 학교",
+    "en": "Faith-based school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.boarding_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기숙학교",
+    "en": "Boarding school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.small_rural_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농어촌 소규모 학교",
+    "en": "Small rural school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.single_gender_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남학교·여학교",
+    "en": "Single-gender school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.home_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "홈스쿨링",
+    "en": "Home schooling"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.online_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인·원격 학교",
+    "en": "Online or distance school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.night_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "야간 학교·방송통신 과정",
+    "en": "Evening or correspondence school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.special_education_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "특수교육 학교",
+    "en": "Special education school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.autonomous_private",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자율형 사립 학교",
+    "en": "Autonomous private school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.innovation_public",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "혁신 모델 공립 학교",
+    "en": "Innovation-model public school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.master_craft_vocational",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "산업 맞춤형 기술 명장 양성 학교",
+    "en": "Industry-linked master-craft school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.agricultural_high",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농업 계열 고등학교",
+    "en": "Agricultural high school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.maritime_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해양·수산 계열 학교",
+    "en": "Maritime and fisheries school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.commerce_high",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "상업·회계 실무 고등학교",
+    "en": "High school for commerce and bookkeeping"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.technical_high",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기계·전기 기술 고등학교",
+    "en": "High school for machinery and electrical trades"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.software_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소프트웨어 특성화 학교",
+    "en": "School specialising in software"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.broadcast_media_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "방송·영상 특성화 학교",
+    "en": "Broadcasting and media school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.culinary_high",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조리·제과 특성화 고등학교",
+    "en": "Culinary-focused high school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.tourism_high",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "관광 특성화 고등학교",
+    "en": "Tourism-focused high school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.forest_ecology_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "숲·생태 교육 학교",
+    "en": "Forest and ecology school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.village_community_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마을 공동체가 운영하는 학교",
+    "en": "Community-run village school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.small_inner_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도심 소규모 학교",
+    "en": "Small inner-city school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.integrated_k12",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "초중고 통합 운영 학교",
+    "en": "Combined primary-to-secondary school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.island_branch",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "섬 분교",
+    "en": "Island branch school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.bilingual_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이중 언어 교육 학교",
+    "en": "Bilingual school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.adult_literacy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성인 문해 학교",
+    "en": "Adult literacy school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.overseas_home_curriculum",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해외에서 본국 교육과정을 따르는 학교",
+    "en": "Overseas school following the home curriculum"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.hospital_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "병원 안 학교",
+    "en": "Hospital-based school"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.coeducational",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남녀공학 학교",
+    "en": "Mixed-sex school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.multi_grade_classes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 학년이 한 반인 복식 학급 학교",
+    "en": "School with multi-grade classrooms"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "school_type",
+   "option_id": "school_type.polytechnic_college",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직업 전문 교육 기관",
+    "en": "Polytechnic training institute"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

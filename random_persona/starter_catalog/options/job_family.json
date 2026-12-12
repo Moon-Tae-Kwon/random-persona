@@ -1,0 +1,133 @@
+{
+ "dimension_id": "job_family",
+ "options": [
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.healthcare",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보건·의료",
+    "en": "Healthcare"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.education",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "교육",
+    "en": "Education"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.software",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소프트웨어 개발",
+    "en": "Software development"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.farming",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농업",
+    "en": "Farming"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.logistics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물류·운송",
+    "en": "Logistics & transport"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.arts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "예술·창작",
+    "en": "Arts & creative work"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.retail",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "판매·서비스",
+    "en": "Retail & service"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "job_family",
+   "option_id": "job_family.public_service",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공공 서비스",
+    "en": "Public service"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

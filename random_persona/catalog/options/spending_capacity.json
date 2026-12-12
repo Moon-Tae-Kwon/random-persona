@@ -1,0 +1,545 @@
+{
+ "dimension_id": "spending_capacity",
+ "options": [
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.allowance_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "용돈 범위 안에서만 소비",
+    "en": "Spends only within an allowance"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.very_tight",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "필수 지출도 빠듯함",
+    "en": "Struggles even with essentials"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.tight",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "필수 지출 후 여유가 거의 없음",
+    "en": "Little left after essentials"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.moderate",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가끔 작은 사치가 가능",
+    "en": "Occasional small treats possible"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.comfortable",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "계획적 여가 지출이 가능",
+    "en": "Can plan leisure spending"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.ample",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가격을 크게 따지지 않음",
+    "en": "Rarely price-sensitive"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.saving_focused",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여유는 있으나 저축을 우선",
+    "en": "Could spend but prioritises saving"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.debt_repaying",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "빚 상환이 소비를 제한",
+    "en": "Debt repayment limits spending"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.fluctuating",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "달마다 여력이 크게 달라짐",
+    "en": "Capacity fluctuates month to month"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.shared_budget",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족 공동 예산으로 소비",
+    "en": "Spends from a shared family budget"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.student_part_time_budget",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아르바이트 수입 안에서 빠듯하게 씀",
+    "en": "Gets by on part-time job earnings"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "age_max": 29
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.coupon_hunter",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "할인과 쿠폰이 있어야 지갑을 엶",
+    "en": "Spends only when there is a discount"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.big_purchase_planner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "큰 지출은 몇 달 모아서 함",
+    "en": "Saves for months before big purchases"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.experience_spender",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물건보다 경험에 돈을 씀",
+    "en": "Spends on experiences rather than things"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.hobby_heavy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "취미에는 아낌없이 씀",
+    "en": "Spends freely on hobbies"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.children_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자녀 관련 지출이 최우선",
+    "en": "Child-related costs come first"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25,
+    "age_max": 59
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.care_cost_burden",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족 돌봄 비용 때문에 여유가 적음",
+    "en": "Family care costs leave little room"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.housing_cost_heavy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주거비가 지출의 대부분을 차지",
+    "en": "Housing takes most of the budget"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.installment_buyer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "할부로 나눠 사는 일이 잦음",
+    "en": "Often buys in instalments"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.cash_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현금으로만 쓰고 카드는 피함",
+    "en": "Prefers to pay cash and avoids cards"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.minimalist",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "꼭 필요한 것만 사는 편",
+    "en": "Buys only what is truly needed"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.impulse_prone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "즉흥적으로 쓰고 나서 후회함",
+    "en": "Tends to spend on impulse and regret it"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.seasonal_squeeze",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "명절·학기 초마다 지출이 몰림",
+    "en": "Spending spikes around holidays and term starts"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.emergency_buffer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비상금을 따로 떼어 두고 씀",
+    "en": "Keeps an emergency buffer before spending"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.gift_heavy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "경조사비 부담이 큼",
+    "en": "Heavy spending on gifts for family events"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.quality_over_price",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오래 쓸 물건엔 비싸도 투자함",
+    "en": "Pays more for durable goods"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.health_cost_priority",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "건강 관련 지출을 아끼지 않음",
+    "en": "Prioritises spending on health"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.pocket_money_saver",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "받은 용돈을 모아서 씀",
+    "en": "Saves pocket money to spend later"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.retired_fixed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정해진 연금 안에서 계획적으로 씀",
+    "en": "Plans spending within a fixed pension"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 60
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "option_id": "spending_capacity.windfall_occasional",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가끔 들어오는 목돈으로 한 번에 씀",
+    "en": "Spends in bursts after occasional windfalls"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

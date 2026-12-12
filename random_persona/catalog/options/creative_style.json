@@ -1,0 +1,829 @@
+{
+ "dimension_id": "creative_style",
+ "options": [
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.doodler",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "낙서하며 떠올림",
+    "en": "Doodles to think"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.writer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "글로 풀어냄",
+    "en": "Works ideas out in writing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.talker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말하면서 정리함",
+    "en": "Thinks out loud"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.builder",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손으로 만들어 봄",
+    "en": "Builds physical things"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.remixer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "있는 것을 섞어 새로 만듦",
+    "en": "Remixes existing things"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.collector_curator",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모으고 골라서 엮음",
+    "en": "Collects and curates"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.solo_incubator",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "혼자 오래 품었다가 내놓음",
+    "en": "Incubates alone for a long time"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.collaborator",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여럿이 주고받으며 만듦",
+    "en": "Creates through collaboration"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.constraint_lover",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "제약이 있을 때 잘 떠올림",
+    "en": "Thrives under constraints"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.improviser",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "즉흥으로 만들어 냄",
+    "en": "Improvises"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.planner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "설계부터 꼼꼼히 함",
+    "en": "Plans the design carefully first"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.iterator",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조금씩 고쳐 가며 완성함",
+    "en": "Iterates in small steps"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.imitator_learner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "따라 만들며 자기 것을 찾음",
+    "en": "Copies to find own voice"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.digital_creator",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "디지털 도구로 만듦",
+    "en": "Creates with digital tools"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.performer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몸과 목소리로 표현함",
+    "en": "Expresses through body and voice"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.not_a_creator",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스스로 창작과 거리가 멀다고 여김",
+    "en": "Does not see themselves as creative"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.morning_notes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아침마다 떠오른 것을 적음",
+    "en": "Jots down ideas every morning"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.walking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "걸으면서 떠올림",
+    "en": "Gets ideas while walking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.idle_moments",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쉬는 틈에 문득 떠올림",
+    "en": "Ideas pop up during breaks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.mood_board",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이미지를 모아 분위기 판을 만듦",
+    "en": "Makes mood boards from images"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.rough_prototype",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "거친 시제품부터 만듦",
+    "en": "Makes rough prototypes first"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.deadline_burst",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마감 직전에 몰아서 만듦",
+    "en": "Creates in a burst right before deadlines"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.daily_practice",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "매일 꾸준히 조금씩 만듦",
+    "en": "Creates a little every day"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.sound_and_music",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소리와 음으로 표현함",
+    "en": "Makes music and soundscapes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.photography",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사진으로 담아냄",
+    "en": "Captures ideas in photos"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.kitchen_inventor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요리로 새로운 맛을 만듦",
+    "en": "Invents new flavours in the kitchen"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.upcycler",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "버려진 것을 고쳐 새로 씀",
+    "en": "Upcycles discarded things"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.mind_mapper",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "생각 지도로 펼침",
+    "en": "Spreads ideas out in mind maps"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.question_starter",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "질문을 던지며 시작함",
+    "en": "Starts by asking questions"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.storyboarder",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장면을 나눠 그려 봄",
+    "en": "Storyboards scenes"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.early_feedback",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일찍 보여 주고 의견을 받음",
+    "en": "Shows work early for feedback"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.final_polish",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마지막 손질에 공을 들임",
+    "en": "Pours effort into the final polish"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.cross_domain",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 분야에서 빌려 옴",
+    "en": "Borrows ideas from other fields"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.nature_inspired",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자연에서 영감을 얻음",
+    "en": "Draws inspiration from nature"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.annoyance_driven",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "불편함을 고치려다 만듦",
+    "en": "Creates to fix an annoyance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.game_inventor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "놀이·규칙을 만들어 냄",
+    "en": "Invents games and rules"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.needlework",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바느질·뜨개로 만듦",
+    "en": "Makes things with sewing or knitting"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.space_arranger",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공간을 꾸미고 배치를 바꿈",
+    "en": "Rearranges and decorates spaces"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.code_creator",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "코드로 작품을 만듦",
+    "en": "Creates through code"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.short_lines",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "짧은 글귀로 압축함",
+    "en": "Distils ideas into short lines"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.late_night",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "밤늦게 집중해서 만듦",
+    "en": "Works creatively late at night"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.start_ritual",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정해진 의식처럼 작업을 시작함",
+    "en": "Starts work with a fixed ritual"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.random_prompt",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무작위 단어에서 출발함",
+    "en": "Starts from random words or prompts"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.teaching_others",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가르치며 새로 정리함",
+    "en": "Creates by teaching others"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.quantity_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일단 많이 내고 고름",
+    "en": "Generates lots, then chooses"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.editor_of_others",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남의 작품을 고쳐 주며 빛남",
+    "en": "Shines at editing others' work"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.keeps_private",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남에게 보이지 않고 혼자 간직함",
+    "en": "Keeps creations private"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.event_organizer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동네·모임 행사를 꾸밈",
+    "en": "Organises local events and gatherings"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.handmade_gifts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "선물하려고 손수 만듦",
+    "en": "Makes things by hand as gifts"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "creative_style",
+   "option_id": "creative_style.mixed_media",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 재료를 섞어 표현함",
+    "en": "Mixes media and materials"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

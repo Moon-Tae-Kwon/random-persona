@@ -1,0 +1,501 @@
+{
+ "dimension_id": "disability_status",
+ "options": [
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.none",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해당 없음",
+    "en": "None"
+   },
+   "tags": [
+    "none"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "accessibility_need": [
+      "none"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.not_identified",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스스로 장애가 있다고 여기지 않음",
+    "en": "Does not identify as having a disability"
+   },
+   "tags": [
+    "none"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.not_stated",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "밝히지 않음",
+    "en": "Prefer not to say"
+   },
+   "tags": [
+    "unstated"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.low_vision",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "저시력이 있음",
+    "en": "Has low vision"
+   },
+   "tags": [
+    "vision"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.blind",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시각장애가 있음(전맹)",
+    "en": "Is blind"
+   },
+   "tags": [
+    "vision"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.hard_of_hearing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "난청이 있음",
+    "en": "Is hard of hearing"
+   },
+   "tags": [
+    "hearing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.deaf",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농인(수어를 주로 사용)",
+    "en": "Is Deaf (mainly uses sign language)"
+   },
+   "tags": [
+    "hearing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.deafblind",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시청각장애가 있음",
+    "en": "Is deafblind"
+   },
+   "tags": [
+    "sensory_multiple"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.wheelchair_user",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지체장애가 있음(휠체어 이용)",
+    "en": "Has a physical disability (wheelchair user)"
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.walking_difficulty",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보행에 어려움이 있음",
+    "en": "Has difficulty walking"
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.upper_limb",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "팔·손 사용에 어려움이 있음",
+    "en": "Has difficulty using arms or hands"
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.limb_difference",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사지 일부가 없거나 형태가 다름",
+    "en": "Has a limb difference"
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.speech",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말하기에 어려움이 있음",
+    "en": "Has a speech difficulty"
+   },
+   "tags": [
+    "communication"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.autism",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자폐 스펙트럼",
+    "en": "On the autism spectrum"
+   },
+   "tags": [
+    "developmental"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.intellectual",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지적장애가 있음",
+    "en": "Has an intellectual disability"
+   },
+   "tags": [
+    "developmental"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.adhd",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주의력결핍 과잉행동(ADHD)이 있음",
+    "en": "Has ADHD"
+   },
+   "tags": [
+    "developmental"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.learning",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학습장애가 있음(난독 등)",
+    "en": "Has a learning disability (such as dyslexia)"
+   },
+   "tags": [
+    "developmental"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.mood_anxiety",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우울·불안 등 정신건강 상태를 관리 중",
+    "en": "Managing a mental health condition such as depression or anxiety"
+   },
+   "tags": [
+    "mental_health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.psychosocial",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정신장애가 있음(장기 치료·회복 중)",
+    "en": "Has a psychosocial disability (long-term treatment or recovery)"
+   },
+   "tags": [
+    "mental_health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.chronic_illness",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "만성질환을 관리 중(당뇨·심혈관 등)",
+    "en": "Managing a chronic illness (such as diabetes or heart disease)"
+   },
+   "tags": [
+    "chronic"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.chronic_pain",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "만성 통증이 있음",
+    "en": "Lives with chronic pain"
+   },
+   "tags": [
+    "chronic"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.internal_organ",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "신장·심장 등 내부기관 장애가 있음",
+    "en": "Has an internal organ impairment (kidney, heart and so on)"
+   },
+   "tags": [
+    "chronic"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.neurological",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "신경계 질환이 있음(뇌전증 등)",
+    "en": "Has a neurological condition (such as epilepsy)"
+   },
+   "tags": [
+    "chronic"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.temporary_injury",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일시적 부상에서 회복 중",
+    "en": "Recovering from a temporary injury"
+   },
+   "tags": [
+    "temporary"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.age_related",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "나이 들며 시력·청력·거동이 달라짐",
+    "en": "Changes in sight, hearing or mobility with age"
+   },
+   "tags": [
+    "ageing"
+   ],
+   "applicability_rules": {
+    "age_min": 60
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.memory_change",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기억력·인지 기능에 변화가 있음",
+    "en": "Experiencing changes in memory or cognition"
+   },
+   "tags": [
+    "ageing"
+   ],
+   "applicability_rules": {
+    "age_min": 60
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "disability_status",
+   "option_id": "disability_status.multiple",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 장애·건강 상태가 함께 있음",
+    "en": "Has several disabilities or health conditions"
+   },
+   "tags": [
+    "multiple"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

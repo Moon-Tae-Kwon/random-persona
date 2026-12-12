@@ -1,0 +1,203 @@
+{
+ "dimension_id": "hobby",
+ "options": [
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.outdoor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "야외 활동",
+    "en": "Outdoor activities"
+   },
+   "tags": [
+    "group"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.outdoor.hiking",
+   "parent_id": "hobby.outdoor",
+   "labels_by_locale": {
+    "ko": "등산",
+    "en": "Hiking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.outdoor.cycling",
+   "parent_id": "hobby.outdoor",
+   "labels_by_locale": {
+    "ko": "자전거 타기",
+    "en": "Cycling"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.outdoor.fishing",
+   "parent_id": "hobby.outdoor",
+   "labels_by_locale": {
+    "ko": "낚시",
+    "en": "Fishing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.making",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "만들기",
+    "en": "Making things"
+   },
+   "tags": [
+    "group"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.making.cooking",
+   "parent_id": "hobby.making",
+   "labels_by_locale": {
+    "ko": "요리",
+    "en": "Cooking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.making.woodworking",
+   "parent_id": "hobby.making",
+   "labels_by_locale": {
+    "ko": "목공",
+    "en": "Woodworking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.making.knitting",
+   "parent_id": "hobby.making",
+   "labels_by_locale": {
+    "ko": "뜨개질",
+    "en": "Knitting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.culture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "문화 생활",
+    "en": "Culture"
+   },
+   "tags": [
+    "group"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.culture.reading",
+   "parent_id": "hobby.culture",
+   "labels_by_locale": {
+    "ko": "독서",
+    "en": "Reading"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.culture.board_games",
+   "parent_id": "hobby.culture",
+   "labels_by_locale": {
+    "ko": "보드게임",
+    "en": "Board games"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "hobby",
+   "option_id": "hobby.culture.music_listening",
+   "parent_id": "hobby.culture",
+   "labels_by_locale": {
+    "ko": "음악 감상",
+    "en": "Listening to music"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

@@ -1,0 +1,581 @@
+{
+ "dimension_id": "family_care",
+ "options": [
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.none",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돌봄 책임 없음",
+    "en": "No caregiving responsibilities"
+   },
+   "tags": [
+    "none"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.cared_for_by_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족의 돌봄을 받는 중",
+    "en": "Being cared for by family"
+   },
+   "tags": [
+    "receiving"
+   ],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.helps_younger_siblings",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동생 돌봄을 돕는 중",
+    "en": "Helps look after younger siblings"
+   },
+   "tags": [
+    "giving"
+   ],
+   "applicability_rules": {
+    "age_min": 10,
+    "age_max": 24
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.young_carer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아픈 가족을 돌보는 청소년",
+    "en": "Young carer for an ill family member"
+   },
+   "tags": [
+    "giving"
+   ],
+   "applicability_rules": {
+    "age_min": 13,
+    "age_max": 24
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.infant_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영유아 자녀 양육 중",
+    "en": "Caring for an infant or toddler"
+   },
+   "tags": [
+    "giving"
+   ],
+   "applicability_rules": {
+    "age_min": 22,
+    "age_max": 49
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.school_age_children",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학령기 자녀 양육 중",
+    "en": "Raising school-age children"
+   },
+   "tags": [
+    "giving"
+   ],
+   "applicability_rules": {
+    "age_min": 27,
+    "age_max": 59
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.teen_children",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "청소년 자녀 양육 중",
+    "en": "Raising teenagers"
+   },
+   "tags": [
+    "giving"
+   ],
+   "applicability_rules": {
+    "age_min": 33,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.elder_parent_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고령 부모 돌봄 중",
+    "en": "Caring for elderly parents"
+   },
+   "tags": [
+    "giving"
+   ],
+   "applicability_rules": {
+    "age_min": 30,
+    "age_max": 74
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.sandwich_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자녀와 부모를 함께 돌봄",
+    "en": "Caring for both children and parents"
+   },
+   "tags": [
+    "giving"
+   ],
+   "applicability_rules": {
+    "age_min": 35,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.spouse_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배우자 간병 중",
+    "en": "Caring for a spouse"
+   },
+   "tags": [
+    "giving"
+   ],
+   "applicability_rules": {
+    "age_min": 40
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.grandchild_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손주 돌봄 중",
+    "en": "Looking after grandchildren"
+   },
+   "tags": [
+    "giving"
+   ],
+   "applicability_rules": {
+    "age_min": 50
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.disabled_family_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장애가 있는 가족 돌봄 중",
+    "en": "Caring for a family member with a disability"
+   },
+   "tags": [
+    "giving"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.long_distance_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "멀리 사는 가족을 원격으로 챙김",
+    "en": "Supports family from a distance"
+   },
+   "tags": [
+    "giving"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.pet_care_heavy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손이 많이 가는 반려동물 돌봄",
+    "en": "Demanding pet care"
+   },
+   "tags": [
+    "giving"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.receiving_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "본인이 돌봄을 받는 중",
+    "en": "Receiving care themselves"
+   },
+   "tags": [
+    "receiving"
+   ],
+   "applicability_rules": {
+    "age_min": 60
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.expecting_baby",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "출산을 앞두고 준비 중",
+    "en": "Preparing for a new baby"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 20,
+    "age_max": 49
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.solo_parenting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "혼자서 자녀를 키움",
+    "en": "Raising children alone"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 20,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.after_school_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "방과 후 돌봄 교실에 다님",
+    "en": "Attends after-school care"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 12
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.adult_child_support",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성인 자녀를 계속 뒷바라지함",
+    "en": "Still supporting an adult child"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 45
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.adult_sibling_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성인 형제자매를 돌봄",
+    "en": "Caring for an adult sibling"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.shared_parenting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자녀 양육을 번갈아 맡음",
+    "en": "Shares parenting across two households"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.family_pet",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족과 함께 반려동물을 돌봄",
+    "en": "Helps the family look after a pet"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.checks_on_neighbour",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이웃 어른을 틈틈이 챙김",
+    "en": "Checks in on an older neighbour"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.raised_by_grandparents",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조부모 손에 자람",
+    "en": "Being raised by grandparents"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.sick_child",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아픈 자녀를 간병 중",
+    "en": "Caring for a sick child"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22,
+    "age_max": 70
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.post_surgery_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수술 후 회복 중인 가족 돌봄",
+    "en": "Caring for family recovering from surgery"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.dementia_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기억이 흐려진 가족을 돌봄",
+    "en": "Looks after a relative with dementia"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.shared_parent_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "형제들과 부모 돌봄을 나눠 맡음",
+    "en": "Shares parent care with siblings"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30,
+    "age_max": 74
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.helps_grandparents",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조부모를 곁에서 도움",
+    "en": "Helps out grandparents nearby"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "family_care",
+   "option_id": "family_care.grandchild_school_runs",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손주 등하원을 맡음",
+    "en": "Handles grandchildren's school runs"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 50
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

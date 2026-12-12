@@ -1,0 +1,716 @@
+{
+ "dimension_id": "time_constraint",
+ "options": [
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.plenty_of_time",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시간 여유가 많음",
+    "en": "Plenty of free time"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.school_and_homework",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교와 숙제로 빠듯함",
+    "en": "Busy with school and homework"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.exam_season",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시험 준비로 시간이 없음",
+    "en": "No time because of exam preparation"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13,
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.long_work_hours",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장시간 근무",
+    "en": "Long working hours"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.long_commute",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "통근·통학에 시간이 많이 듦",
+    "en": "Long commute eats the day"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.care_duties",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돌봄으로 자기 시간이 없음",
+    "en": "Care duties leave no personal time"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.fragmented",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자투리 시간만 남음",
+    "en": "Only fragmented spare moments"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.evenings_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "저녁에만 시간이 남",
+    "en": "Free only in the evenings"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.weekends_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주말에만 시간이 남",
+    "en": "Free only on weekends"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.seasonal_peak",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성수기에만 몰아서 바쁨",
+    "en": "Busy in seasonal peaks"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.on_call",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "언제 호출될지 모름",
+    "en": "On call unpredictably"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.multiple_jobs",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 일을 병행해 빠듯함",
+    "en": "Stretched across multiple jobs"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.health_limited",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "체력·건강 때문에 활동 시간이 짧음",
+    "en": "Active hours limited by health"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.guardian_scheduled",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보호자가 짠 일정에 따름",
+    "en": "Follows a schedule set by guardians"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 15
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.deadline_cycles",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마감 주기에 따라 몰림",
+    "en": "Crunches around deadlines"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.flexible_but_unstructured",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자유롭지만 흐트러지기 쉬움",
+    "en": "Flexible but unstructured"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.school_then_tutoring",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교 뒤 학원까지 빼곡함",
+    "en": "School then tutoring fills the day"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.study_and_part_time",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공부와 아르바이트를 병행",
+    "en": "Balancing study and a part-time job"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "age_max": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.unpredictable_interviews",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "면접 일정이 불규칙하게 잡힘",
+    "en": "Interviews pop up unpredictably"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.newborn_sleep",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "갓난아기 때문에 잠이 부족함",
+    "en": "Short on sleep with a newborn"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 20,
+    "age_max": 49
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.treatment_schedule",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "치료 일정에 하루가 묶임",
+    "en": "Days tied to treatment schedules"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.frequent_work_trips",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "잦은 출장으로 일정이 끊김",
+    "en": "Frequent work trips break up the week"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.unannounced_overtime",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "예고 없는 야근",
+    "en": "Unannounced overtime"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.early_shifts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새벽 출근이라 저녁이 짧음",
+    "en": "Early shifts cut evenings short"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.daytime_sleep",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "낮에 자야 해서 낮 시간이 없음",
+    "en": "Sleeps by day after night work"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.holiday_busy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "명절·휴일에 더 바쁨",
+    "en": "Busiest on public holidays"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.lunchtime_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "점심시간만 자유로움",
+    "en": "Free only at lunchtime"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.idle_waiting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기다리는 시간이 많지만 쓸 데가 없음",
+    "en": "Lots of waiting time with little to do in it"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.retired_spare_time",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "은퇴 후 시간이 남아돎",
+    "en": "Time to spare after retirement"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 55
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.meal_preparation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "식사 준비에 시간이 많이 듦",
+    "en": "Meal preparation takes much of the day"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.farming_season",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농번기에는 쉴 틈이 없음",
+    "en": "No break during farming season"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.sports_practice",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운동부 훈련으로 빠듯함",
+    "en": "Sports practice fills free hours"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "age_max": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.club_activities",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동아리 활동이 많음",
+    "en": "Lots of club activities"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13,
+    "age_max": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.volunteer_commitments",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "봉사 약속이 일정을 채움",
+    "en": "Volunteering commitments fill the calendar"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.time_zone_mismatch",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 시간대 사람들과 일해 늦게까지 깨어 있음",
+    "en": "Works across time zones and stays up late"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.paperwork_admin",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "서류·행정 처리에 시간을 뺏김",
+    "en": "Paperwork and admin eat up time"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.slower_pace",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무엇이든 천천히 해야 해서 시간이 더 듦",
+    "en": "Everything takes longer at a slower pace"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.household_chores",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집안일이 끝없이 이어짐",
+    "en": "Household chores never end"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.retake_exam_year",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "재시험·재수 준비로 1년이 묶임",
+    "en": "A year committed to a retake exam"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 18,
+    "age_max": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_constraint",
+   "option_id": "time_constraint.moving_house",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이사 준비로 정신없음",
+    "en": "Busy preparing to move house"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

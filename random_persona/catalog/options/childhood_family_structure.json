@@ -1,0 +1,347 @@
+{
+ "dimension_id": "childhood_family_structure",
+ "options": [
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.two_parents",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "양부모 가정",
+    "en": "Two-parent household"
+   },
+   "tags": [
+    "parents"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.two_parents_only_child",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "외동으로 자란 양부모 가정",
+    "en": "Two-parent household, only child"
+   },
+   "tags": [
+    "parents"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.two_parents_many_siblings",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "형제자매가 많은 양부모 가정",
+    "en": "Two-parent household with many siblings"
+   },
+   "tags": [
+    "parents"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.single_parent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한부모 가정",
+    "en": "Single-parent household"
+   },
+   "tags": [
+    "single_parent"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.single_parent_with_relatives",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한부모와 친척이 함께 돌본 가정",
+    "en": "Single parent with help from relatives"
+   },
+   "tags": [
+    "single_parent"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.blended_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "재혼으로 이룬 가정",
+    "en": "Blended family"
+   },
+   "tags": [
+    "parents"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.dual_household",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "따로 사는 부모의 두 집을 오가는 생활",
+    "en": "Moving between two parental homes"
+   },
+   "tags": [
+    "parents"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.parent_working_away",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부모 한쪽이 타지에서 일하는 가정",
+    "en": "One parent working away from home"
+   },
+   "tags": [
+    "parents"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.three_generation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "3세대가 함께 사는 가정",
+    "en": "Three-generation household"
+   },
+   "tags": [
+    "extended"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.extended_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 친척이 함께 사는 대가족",
+    "en": "Large extended-family household"
+   },
+   "tags": [
+    "extended"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.grandparents_raised",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조부모가 주로 양육",
+    "en": "Raised mainly by grandparents"
+   },
+   "tags": [
+    "kin_care"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.relatives_raised",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "친척 집에서 성장",
+    "en": "Raised in a relative's home"
+   },
+   "tags": [
+    "kin_care"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.siblings_raised",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손위 형제자매가 주로 돌봄",
+    "en": "Looked after mainly by older siblings"
+   },
+   "tags": [
+    "kin_care"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.adoptive_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "입양 가정",
+    "en": "Adoptive family"
+   },
+   "tags": [
+    "parents"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.foster_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "위탁 가정",
+    "en": "Foster family"
+   },
+   "tags": [
+    "out_of_home"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.residential_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아동 양육 시설에서 성장",
+    "en": "Grew up in residential care"
+   },
+   "tags": [
+    "out_of_home"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.guardian",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "후견인·보호자와 성장",
+    "en": "Raised by a guardian"
+   },
+   "tags": [
+    "out_of_home"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.boarding",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기숙사·기숙학교 생활 위주",
+    "en": "Mostly boarding or dormitory life"
+   },
+   "tags": [
+    "out_of_home"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "option_id": "childhood_family_structure.community_raised",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마을·공동체가 함께 돌봄",
+    "en": "Raised with shared care from the community"
+   },
+   "tags": [
+    "extended"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

@@ -1,0 +1,3605 @@
+{
+ "dimension_id": "major",
+ "options": [
+  {
+   "dimension_id": "major",
+   "option_id": "major.education",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "교육 계열",
+    "en": "Education (broad field)"
+   },
+   "tags": [
+    "broad_field"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.early_childhood_education",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "유아교육",
+    "en": "Early childhood education"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.teacher_training",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "교원 양성",
+    "en": "Teacher training"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.educational_technology",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "교육공학",
+    "en": "Educational technology"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인문·예술 계열",
+    "en": "Arts and humanities (broad field)"
+   },
+   "tags": [
+    "broad_field"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.history",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "역사학",
+    "en": "History"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.philosophy",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "철학",
+    "en": "Philosophy"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.literature",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "문학",
+    "en": "Literature"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.linguistics",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "언어학",
+    "en": "Linguistics"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.fine_arts",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "순수미술",
+    "en": "Fine arts"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.design",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "디자인",
+    "en": "Design"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.music",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "음악",
+    "en": "Music"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.film_media_arts",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "영화·영상",
+    "en": "Film and media arts"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.religious_studies",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "종교학",
+    "en": "Religious studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사회과학·언론 계열",
+    "en": "Social sciences, journalism and information (broad field)"
+   },
+   "tags": [
+    "broad_field"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.economics",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "경제학",
+    "en": "Economics"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.psychology",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "심리학",
+    "en": "Psychology"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.sociology",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "사회학",
+    "en": "Sociology"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.political_science",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "정치학",
+    "en": "Political science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.anthropology",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "인류학",
+    "en": "Anthropology"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.journalism",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "언론학",
+    "en": "Journalism"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.library_science",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "문헌정보학",
+    "en": "Library and information science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "경영·행정·법 계열",
+    "en": "Business, administration and law (broad field)"
+   },
+   "tags": [
+    "broad_field"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.business_administration",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "경영학",
+    "en": "Business administration"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.accounting",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "회계학",
+    "en": "Accounting"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.marketing",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "마케팅",
+    "en": "Marketing"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.finance",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "재무·금융",
+    "en": "Finance"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.law",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "법학",
+    "en": "Law"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.public_administration",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "행정학",
+    "en": "Public administration"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.logistics_management",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "물류 관리",
+    "en": "Logistics management"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자연과학·수학·통계 계열",
+    "en": "Natural sciences, mathematics and statistics (broad field)"
+   },
+   "tags": [
+    "broad_field"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.biology",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "생물학",
+    "en": "Biology"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.chemistry",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "화학",
+    "en": "Chemistry"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.physics",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "물리학",
+    "en": "Physics"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.earth_science",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "지구과학",
+    "en": "Earth science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.environmental_science",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "환경과학",
+    "en": "Environmental science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.mathematics",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "수학",
+    "en": "Mathematics"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.statistics",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "통계학",
+    "en": "Statistics"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정보통신기술 계열",
+    "en": "Information and communication technologies (broad field)"
+   },
+   "tags": [
+    "broad_field"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.computer_science",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "컴퓨터과학",
+    "en": "Computer science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.software_engineering",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "소프트웨어공학",
+    "en": "Software engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.data_science",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "데이터 과학",
+    "en": "Data science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.information_security",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "정보보안",
+    "en": "Information security"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.game_development",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "게임 개발",
+    "en": "Game development"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공학·제조·건설 계열",
+    "en": "Engineering, manufacturing and construction (broad field)"
+   },
+   "tags": [
+    "broad_field"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.mechanical_engineering",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "기계공학",
+    "en": "Mechanical engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.electrical_engineering",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "전기·전자공학",
+    "en": "Electrical engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.chemical_engineering",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "화학공학",
+    "en": "Chemical engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.civil_engineering",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "토목공학",
+    "en": "Civil engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.architecture",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "건축학",
+    "en": "Architecture"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.materials_engineering",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "재료공학",
+    "en": "Materials engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.industrial_engineering",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "산업공학",
+    "en": "Industrial engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.food_processing",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "식품가공",
+    "en": "Food processing"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.textile_engineering",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "섬유·의류 공학",
+    "en": "Textile engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농림·수산·수의 계열",
+    "en": "Agriculture, forestry, fisheries and veterinary (broad field)"
+   },
+   "tags": [
+    "broad_field"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.crop_science",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "작물학",
+    "en": "Crop science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.horticulture",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "원예학",
+    "en": "Horticulture"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.forestry",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "임학",
+    "en": "Forestry"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.fisheries",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "수산학",
+    "en": "Fisheries"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.veterinary",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "수의학",
+    "en": "Veterinary medicine"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보건·복지 계열",
+    "en": "Health and welfare (broad field)"
+   },
+   "tags": [
+    "broad_field"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.medicine",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "의학",
+    "en": "Medicine"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.nursing",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "간호학",
+    "en": "Nursing"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.pharmacy",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "약학",
+    "en": "Pharmacy"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.dentistry",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "치의학",
+    "en": "Dentistry"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.physical_therapy",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "물리치료",
+    "en": "Physical therapy"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.public_health",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "보건학",
+    "en": "Public health"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.social_work",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "사회복지학",
+    "en": "Social work"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.child_care",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "아동·보육",
+    "en": "Child care"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "서비스 계열",
+    "en": "Services (broad field)"
+   },
+   "tags": [
+    "broad_field"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.hospitality",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "호텔·관광",
+    "en": "Hospitality and tourism"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.culinary_arts",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "조리",
+    "en": "Culinary arts"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.sports_science",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "체육학",
+    "en": "Sports science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.beauty",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "미용",
+    "en": "Beauty and cosmetology"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.transport_services",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "운송 서비스",
+    "en": "Transport services"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.security_services",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "경호·안전",
+    "en": "Security services"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": "https://uis.unesco.org/en/topic/international-standard-classification-education-isced",
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.special_education",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "특수교육",
+    "en": "Special needs education"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.primary_education",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "초등교육",
+    "en": "Primary education"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.secondary_math_teaching",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "수학교육",
+    "en": "Mathematics teaching"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.language_teaching",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "국어교육",
+    "en": "First-language teaching"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.foreign_language_teaching",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "제2언어 교수법",
+    "en": "Second-language instruction"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.science_teaching",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "과학교육",
+    "en": "Science teaching"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.physical_education_teaching",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "체육교육",
+    "en": "Physical education teaching"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.music_teaching",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "음악교육",
+    "en": "Music teaching"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.art_teaching",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "미술교육",
+    "en": "Art teaching"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.counseling_education",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "교육상담",
+    "en": "Educational counselling"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.lifelong_education",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "평생교육",
+    "en": "Lifelong learning studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.education.educational_administration",
+   "parent_id": "major.education",
+   "labels_by_locale": {
+    "ko": "교육행정",
+    "en": "Educational administration"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.archaeology",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "고고학",
+    "en": "Archaeology"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.art_history_studies",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "미술사학",
+    "en": "History of art"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.translation_interpreting",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "통번역학",
+    "en": "Translation and interpreting"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.foreign_language_literature",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "외국어문학",
+    "en": "Foreign languages and literatures"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.classical_studies",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "고전학",
+    "en": "Classical studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.theatre",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "연극",
+    "en": "Theatre"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.dance",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "무용",
+    "en": "Dance"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.photography_arts",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "사진예술",
+    "en": "Photographic arts"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.crafts",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "공예",
+    "en": "Crafts"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.animation",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "애니메이션",
+    "en": "Animation"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.industrial_design",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "제품 디자인",
+    "en": "Product design"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.fashion_design",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "패션 디자인",
+    "en": "Fashion design"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.arts_humanities.creative_writing_major",
+   "parent_id": "major.arts_humanities",
+   "labels_by_locale": {
+    "ko": "문예창작",
+    "en": "Creative writing"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.geography",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "지리학",
+    "en": "Geography"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.international_relations",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "국제관계학",
+    "en": "International relations"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.communication_studies",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "커뮤니케이션학",
+    "en": "Communication studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.advertising_pr",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "광고홍보학",
+    "en": "Advertising and public relations"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.urban_planning",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "도시계획학",
+    "en": "Urban planning"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.consumer_studies",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "소비자학",
+    "en": "Consumer studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.family_studies",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "가족학",
+    "en": "Family studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.development_studies",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "개발학",
+    "en": "Development studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.archival_science",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "기록관리학",
+    "en": "Archival science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.cognitive_science_major",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "인지과학",
+    "en": "Cognitive science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.criminology",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "범죄학",
+    "en": "Criminology"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.social_sciences.area_studies",
+   "parent_id": "major.social_sciences",
+   "labels_by_locale": {
+    "ko": "지역학",
+    "en": "Area studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.international_trade",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "국제통상",
+    "en": "International trade"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.human_resources",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "인사관리",
+    "en": "Human resource management"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.real_estate",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "부동산학",
+    "en": "Real estate studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.insurance_actuarial",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "보험·계리",
+    "en": "Insurance and actuarial studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.tax_studies",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "세무학",
+    "en": "Taxation"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.management_information",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "경영정보학",
+    "en": "Management information systems"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.entrepreneurship_major",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "창업학",
+    "en": "Entrepreneurship"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.hospitality_management",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "외식 경영",
+    "en": "Food service management"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.secretarial",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "비서학",
+    "en": "Secretarial studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.police_administration",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "경찰행정",
+    "en": "Policing and law enforcement studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.fire_administration",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "소방행정",
+    "en": "Fire service administration"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.intellectual_property",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "지식재산학",
+    "en": "Intellectual property studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.business_law.supply_chain",
+   "parent_id": "major.business_law",
+   "labels_by_locale": {
+    "ko": "공급망 관리",
+    "en": "Supply chain management"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.astronomy",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "천체·우주과학",
+    "en": "Astronomy and space science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.oceanography",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "해양학",
+    "en": "Oceanography"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.atmospheric_science",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "대기과학",
+    "en": "Atmospheric science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.geology_major",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "지질학",
+    "en": "Geology"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.molecular_biology",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "분자생물학",
+    "en": "Molecular biology"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.microbiology",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "미생물·면역학",
+    "en": "Microbiology and immunology"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.biochemistry",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "생명 현상의 화학(생화학)",
+    "en": "Biochemistry and metabolism"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.ecology",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "생태학",
+    "en": "Ecology and conservation"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.applied_mathematics",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "응용수학",
+    "en": "Applied mathematics"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.neuroscience",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "뇌과학",
+    "en": "Neuroscience"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.nanoscience",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "나노과학",
+    "en": "Nanoscience"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.natural_sciences.food_science",
+   "parent_id": "major.natural_sciences",
+   "labels_by_locale": {
+    "ko": "식품영양학",
+    "en": "Food and nutrition science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.artificial_intelligence",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "인공지능",
+    "en": "Artificial intelligence"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.computer_engineering",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "컴퓨터 하드웨어 공학",
+    "en": "Computer hardware engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.information_systems",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "정보시스템",
+    "en": "Information systems"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.network_engineering",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "네트워크공학",
+    "en": "Network engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.multimedia",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "멀티미디어",
+    "en": "Multimedia"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.digital_content",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "디지털 콘텐츠",
+    "en": "Digital content production"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.web_development",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "웹 개발",
+    "en": "Web application development"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.mobile_software",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "모바일 소프트웨어",
+    "en": "Mobile software"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.cloud_computing",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "클라우드 컴퓨팅",
+    "en": "Cloud computing"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.human_computer_interaction",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "사람과 컴퓨터 상호작용",
+    "en": "Human-computer interaction"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.bioinformatics",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "생물정보학",
+    "en": "Bioinformatics"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.embedded_systems",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "임베디드 시스템",
+    "en": "Embedded systems"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.ict.computational_linguistics",
+   "parent_id": "major.ict",
+   "labels_by_locale": {
+    "ko": "전산언어학",
+    "en": "Computational linguistics"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.aerospace",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "항공우주공학",
+    "en": "Aerospace engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.automotive",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "자동차공학",
+    "en": "Automotive engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.naval_architecture",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "조선해양공학",
+    "en": "Naval architecture and ocean engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.nuclear",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "원자력공학",
+    "en": "Nuclear engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.energy_engineering",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "에너지공학",
+    "en": "Energy systems engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.environmental_engineering",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "환경공학",
+    "en": "Environmental engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.biomedical",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "의료기기·의공학",
+    "en": "Biomedical device engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.semiconductor",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "반도체공학",
+    "en": "Semiconductor engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.robotics_engineering",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "로봇공학",
+    "en": "Robotics engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.urban_engineering",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "도시공학",
+    "en": "Urban engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.fire_safety",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "소방방재공학",
+    "en": "Fire safety engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.mining",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "자원공학",
+    "en": "Mining and resource engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.printing_packaging",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "인쇄·포장공학",
+    "en": "Printing and packaging engineering"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.engineering.interior_architecture",
+   "parent_id": "major.engineering",
+   "labels_by_locale": {
+    "ko": "실내건축",
+    "en": "Interior architecture"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.animal_science",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "동물자원학",
+    "en": "Animal science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.agricultural_economics",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "농업경제학",
+    "en": "Agricultural economics"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.landscape_architecture",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "조경학",
+    "en": "Landscape architecture"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.agricultural_machinery",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "농기계·농업 자동화",
+    "en": "Farm machinery and automation"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.plant_protection",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "식물보호학",
+    "en": "Plant protection"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.soil_science",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "토양학",
+    "en": "Soil science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.aquaculture",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "양식학",
+    "en": "Aquaculture"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.wood_science",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "목재과학",
+    "en": "Wood science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.companion_animal",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "반려동물학",
+    "en": "Companion animal studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.smart_agriculture",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "스마트 농업",
+    "en": "Smart agriculture"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.agriculture.food_resources",
+   "parent_id": "major.agriculture",
+   "labels_by_locale": {
+    "ko": "식량자원학",
+    "en": "Food resource studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.oriental_medicine",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "전통 한방 의학",
+    "en": "Traditional herbal medicine"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.occupational_therapy",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "작업치료",
+    "en": "Occupational therapy"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.speech_therapy",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "언어치료",
+    "en": "Speech and language therapy"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.radiology",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "방사선학",
+    "en": "Radiography"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.clinical_pathology",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "임상병리",
+    "en": "Clinical laboratory science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.dental_hygiene",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "치위생",
+    "en": "Dental hygiene"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.emergency_medical",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "응급구조",
+    "en": "Emergency medical services"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.health_administration",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "보건행정",
+    "en": "Health administration"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.dietetics",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "임상영양",
+    "en": "Clinical dietetics"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.optometry",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "안경광학",
+    "en": "Optometry"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.gerontology",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "고령사회 복지",
+    "en": "Gerontology and ageing services"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.rehabilitation",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "재활학",
+    "en": "Rehabilitation science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.health_welfare.counseling_psychology",
+   "parent_id": "major.health_welfare",
+   "labels_by_locale": {
+    "ko": "상담심리",
+    "en": "Counselling psychology"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.aviation_services",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "항공 서비스",
+    "en": "Aviation services"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.event_management",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "행사 기획",
+    "en": "Event management"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.leisure_recreation",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "여가·레크리에이션",
+    "en": "Leisure and recreation"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.sports_management",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "스포츠 경영",
+    "en": "Sports management"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.baking_pastry",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "제과제빵",
+    "en": "Baking and pastry"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.funeral_services",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "장례 서비스",
+    "en": "Funeral services"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.hotel_operations",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "호텔 운영",
+    "en": "Hotel operations"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.military_studies",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "군사학",
+    "en": "Military studies"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.cosmetic_science",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "화장품 과학",
+    "en": "Cosmetic science"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.martial_arts",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "무도",
+    "en": "Martial arts"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "major",
+   "option_id": "major.services.environmental_services",
+   "parent_id": "major.services",
+   "labels_by_locale": {
+    "ko": "환경 위생 관리",
+    "en": "Environmental hygiene services"
+   },
+   "tags": [
+    "detailed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "The 10 top-level groups follow the UNESCO ISCED-F 2013 broad fields (structure reference) - see DATA-SOURCES.md / detailed majors and labels are project-authored, CC0-1.0",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

@@ -1,0 +1,523 @@
+{
+ "dimension_id": "risk_preference",
+ "options": [
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.very_cautious",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "매우 신중하고 안전 우선",
+    "en": "Very cautious, safety first"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.cautious",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "검증된 것만 선택",
+    "en": "Chooses only proven options"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.balanced",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "상황에 따라 위험을 감수",
+    "en": "Takes risks depending on the situation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.calculated",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "계산된 위험은 기꺼이 감수",
+    "en": "Willing to take calculated risks"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.adventurous",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새로운 시도를 즐김",
+    "en": "Enjoys trying new things"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.thrill_seeking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아슬아슬함 자체를 즐김",
+    "en": "Enjoys the thrill itself"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.loss_averse",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손해 보는 것을 특히 싫어함",
+    "en": "Especially dislikes losses"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.domain_specific",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돈에는 보수적, 경험에는 과감",
+    "en": "Conservative with money, bold with experiences"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.recovering",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "큰 실패 후 조심스러워짐",
+    "en": "More careful after a big failure"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.protective",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족을 위해 위험을 피함",
+    "en": "Avoids risk for the family's sake"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.safety_net_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "안전장치를 마련한 뒤 도전",
+    "en": "Takes chances only with a safety net"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.small_bets",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "작은 위험을 여러 번 나눠 짐",
+    "en": "Spreads risk across many small bets"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.health_cautious",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "건강 문제에는 특히 신중",
+    "en": "Especially careful about health matters"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.socially_bold",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사람 앞에 나서는 일은 과감",
+    "en": "Bold about speaking up in public"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.avoids_physical_danger",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몸 다칠 일은 피함",
+    "en": "Avoids anything physically dangerous"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.follows_the_rush",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남들이 하면 따라 뛰어듦",
+    "en": "Jumps in when others do"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.backup_plans",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보험·대비책을 꼼꼼히 챙김",
+    "en": "Keeps insurance and backup plans in order"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.status_quo",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지금 상태 유지를 선호",
+    "en": "Prefers to keep things as they are"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.bolder_over_time",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "나이 들며 더 과감해짐",
+    "en": "Has grown bolder over the years"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 35
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.others_money_careful",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남의 돈일수록 더 조심",
+    "en": "Extra careful with other people's money"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.never_leaves_to_luck",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운에 맡기는 일은 하지 않음",
+    "en": "Never leaves things to luck"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.bolder_when_informed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "충분히 알면 과감해짐",
+    "en": "Gets bolder once well informed"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.bolder_under_pressure",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "급할수록 과감해짐",
+    "en": "Gets bolder under time pressure"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.reputation_guard",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "평판이 걸리면 몸을 사림",
+    "en": "Holds back when reputation is at stake"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.exit_planner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "빠져나갈 길을 먼저 정함",
+    "en": "Plans the way out first"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.dared_by_friends",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "친구들이 부추기면 해 봄",
+    "en": "Tries things when friends dare them"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.long_shot_dreams",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가능성이 낮아도 꿈에 걸어 봄",
+    "en": "Bets on long-shot dreams"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.waits_on_new_things",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "처음 나온 것은 한동안 지켜봄",
+    "en": "Waits a while before trying anything new"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.gadget_bold_life_careful",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기술 도구는 과감, 생활은 신중",
+    "en": "Bold with new gadgets, careful in daily life"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "risk_preference",
+   "option_id": "risk_preference.bounces_back",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "실패해도 금방 다시 도전",
+    "en": "Bounces back and tries again quickly"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

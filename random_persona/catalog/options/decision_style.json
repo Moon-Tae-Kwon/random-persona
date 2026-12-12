@@ -1,0 +1,863 @@
+{
+ "dimension_id": "decision_style",
+ "options": [
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.quick_intuitive",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직감으로 빠르게 결정",
+    "en": "Decides quickly by intuition"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.slow_deliberate",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오래 숙고한 뒤 결정",
+    "en": "Decides after long deliberation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.list_maker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장단점 목록을 적어 결정",
+    "en": "Writes pros and cons lists"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.data_driven",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "숫자와 근거를 모아 결정",
+    "en": "Collects numbers and evidence"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.consults_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족과 상의해 결정",
+    "en": "Decides with family"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.follows_guardian",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보호자의 결정을 따름",
+    "en": "Follows a guardian's decision"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.consults_expert",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전문가 조언을 구해 결정",
+    "en": "Seeks expert advice"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.follows_majority",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다수의 선택을 따름",
+    "en": "Goes with the majority"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.contrarian",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남들과 반대로 가 봄",
+    "en": "Deliberately goes against the crowd"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.satisficer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "충분히 괜찮으면 바로 결정",
+    "en": "Settles once it is good enough"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.maximizer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최선의 선택을 끝까지 찾음",
+    "en": "Keeps searching for the best option"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.trial_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "작게 시험해 보고 결정",
+    "en": "Tests small before deciding"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.deadline_driven",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마감이 닥쳐야 결정",
+    "en": "Decides only at the deadline"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.values_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "원칙에 맞는지부터 따짐",
+    "en": "Checks against principles first"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.budget_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가격부터 따짐",
+    "en": "Checks the price first"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.avoids_deciding",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "결정을 미루는 편",
+    "en": "Tends to postpone decisions"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.sleeps_on_it",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "하룻밤 자고 나서 결정",
+    "en": "Sleeps on it before deciding"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.coin_flip_feelings",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동전을 던져 속마음을 확인",
+    "en": "Flips a coin to test own feelings"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.gut_then_facts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직감으로 정하고 근거로 확인",
+    "en": "Goes with the gut, then checks the facts"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.fast_if_reversible",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "되돌릴 수 있으면 빨리 결정",
+    "en": "Decides fast when it can be undone"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.worst_case_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최악의 경우부터 따져 봄",
+    "en": "Weighs the worst case first"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.with_partner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배우자·연인과 상의해 결정",
+    "en": "Decides together with a partner"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.delegates",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "믿는 사람에게 맡김",
+    "en": "Leaves it to someone trusted"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.habitual_pick",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "늘 하던 대로 고름",
+    "en": "Picks what they always pick"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.scoring_table",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "점수표를 만들어 비교",
+    "en": "Builds a scoring table to compare"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.mood_of_the_day",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그날 기분에 따라 결정",
+    "en": "Decides by the mood of the day"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.ten_year_view",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "10년 뒤를 기준으로 결정",
+    "en": "Judges by how it looks in ten years"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.regret_minimizer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "후회가 적을 쪽을 고름",
+    "en": "Picks the option likely to be least regretted"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.elimination",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아닌 것부터 지워 나감",
+    "en": "Rules out options one by one"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.first_that_fits",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "먼저 눈에 띈 것을 고름",
+    "en": "Takes the first option that comes along"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.trusted_sellers_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "믿는 가게·판매처만 이용",
+    "en": "Buys only from sellers they trust"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.group_vote",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "함께 투표해 정함",
+    "en": "Settles it by group vote"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.consensus_seeker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모두가 동의할 때까지 이야기함",
+    "en": "Talks until everyone agrees"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.by_the_rules",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "규정이 정한 대로 따름",
+    "en": "Follows what the rules say"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.reads_fine_print",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "약관·세부 조건을 끝까지 읽음",
+    "en": "Reads the fine print to the end"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.waits_for_discount",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "할인할 때까지 기다림",
+    "en": "Waits for a discount"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.impulse",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "충동적으로 바로 고름",
+    "en": "Chooses on impulse"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.online_poll",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인에 의견을 묻고 결정",
+    "en": "Polls people online before deciding"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.scenario_sketching",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 시나리오를 그려 봄",
+    "en": "Sketches several scenarios"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.harm_check",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남에게 피해가 없는지 먼저 봄",
+    "en": "Checks first that no one gets hurt"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.time_boxed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정해 둔 시간 안에 결정",
+    "en": "Decides within a set time limit"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.second_opinion",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 의견을 한 번 더 들음",
+    "en": "Always gets a second opinion"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.splits_into_steps",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "큰 결정을 작은 단계로 나눔",
+    "en": "Splits big decisions into small steps"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.top_recommendation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "추천 목록 맨 위를 고름",
+    "en": "Picks the top recommendation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.changes_mind_often",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "결정 뒤에도 자주 바꿈",
+    "en": "Often changes mind after deciding"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.personal_criteria",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자기만의 기준표를 따름",
+    "en": "Follows a personal checklist of criteria"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.energy_check",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "감당할 힘이 있는지 따져 봄",
+    "en": "Weighs whether they have the energy for it"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.opportunity_cost",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "놓치는 것과 비교해 결정",
+    "en": "Compares against what would be given up"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.mentor_reference",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "존경하는 선배의 선택을 참고",
+    "en": "Looks to a respected mentor's choice"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "decision_style",
+   "option_id": "decision_style.lived_experience",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직접 겪어 본 것만 믿고 결정",
+    "en": "Trusts only first-hand experience"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.5",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

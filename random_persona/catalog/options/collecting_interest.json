@@ -1,0 +1,1679 @@
+{
+ "dimension_id": "collecting_interest",
+ "options": [
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.stickers",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스티커",
+    "en": "Stickers"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.trading_cards",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "트레이딩 카드",
+    "en": "Trading cards"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.toys_figures",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "피규어·장난감",
+    "en": "Figures and toys"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.plush",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인형",
+    "en": "Plush toys"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.stamps",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우표",
+    "en": "Stamps"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.coins",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동전·화폐",
+    "en": "Coins and banknotes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.postcards",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "엽서",
+    "en": "Postcards"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.books",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "책",
+    "en": "Books"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.comics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "만화책",
+    "en": "Comic books"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.vinyl_records",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "LP 음반",
+    "en": "Vinyl records"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.cassettes_cds",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카세트·CD",
+    "en": "Cassettes and CDs"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.film_cameras",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "필름 카메라",
+    "en": "Film cameras"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.watches",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시계",
+    "en": "Watches"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.sneakers",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운동화",
+    "en": "Sneakers"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.vintage_clothes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "빈티지 의류",
+    "en": "Vintage clothing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.stationery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "문구류",
+    "en": "Stationery"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.fountain_pens",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "만년필",
+    "en": "Fountain pens"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.mugs_cups",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "머그·찻잔",
+    "en": "Mugs and teacups"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.ceramics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도자기",
+    "en": "Ceramics"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.plants",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "식물",
+    "en": "Plants"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.rocks_minerals",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돌·광물",
+    "en": "Rocks and minerals"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.seashells",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조개껍데기",
+    "en": "Seashells"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.maps",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지도",
+    "en": "Maps"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.tickets",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "입장권·티켓",
+    "en": "Tickets and stubs"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.keychains",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "열쇠고리",
+    "en": "Keychains"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.magnets",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여행지 자석",
+    "en": "Travel magnets"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.board_games",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보드게임",
+    "en": "Board games"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.retro_consoles",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "레트로 게임기",
+    "en": "Retro game consoles"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.tools",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공구",
+    "en": "Tools"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.recipes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "레시피",
+    "en": "Recipes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.bottle_caps",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "병뚜껑",
+    "en": "Bottle caps"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.badges_pins",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배지·핀",
+    "en": "Badges and pins"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.embroidered_patches",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자수 패치",
+    "en": "Embroidered patches"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.erasers",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지우개",
+    "en": "Erasers"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.marbles",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "구슬",
+    "en": "Marbles"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.model_trains",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "철도 모형",
+    "en": "Model trains"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.model_cars",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자동차 모형",
+    "en": "Model cars"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.model_ships",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배 모형",
+    "en": "Model ships"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.dollhouse_miniatures",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인형의 집 미니어처",
+    "en": "Dollhouse miniatures"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.miniature_food",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미니어처 음식 모형",
+    "en": "Miniature food models"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.snow_globes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스노볼",
+    "en": "Snow globes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.perfume_bottles",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "향수병",
+    "en": "Perfume bottles"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.tea_varieties",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "차 잎 종류",
+    "en": "Tea leaf varieties"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.world_sauces",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세계의 소스",
+    "en": "Sauces from around the world"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.spices",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "향신료",
+    "en": "Spices"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.plant_seeds",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "식물 씨앗",
+    "en": "Plant seeds"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.succulents",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다육식물",
+    "en": "Succulents"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.fossils",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화석",
+    "en": "Fossils"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.insect_specimens",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "곤충 표본",
+    "en": "Insect specimens"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.feathers",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새 깃털",
+    "en": "Feathers"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.pressed_flowers",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "압화·말린 꽃",
+    "en": "Pressed flowers"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.autumn_leaves",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "낙엽·나뭇잎",
+    "en": "Autumn leaves"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.sand_samples",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여행지 모래",
+    "en": "Sand from places visited"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.coasters",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "컵 받침",
+    "en": "Coasters"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.calendars",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "달력",
+    "en": "Calendars"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.printed_film_photos",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인화한 필름 사진",
+    "en": "Printed film photos"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.film_flyers",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영화 전단지",
+    "en": "Film flyers"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.live_show_goods",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공연 굿즈",
+    "en": "Live show goods"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.character_goods",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "캐릭터 굿즈",
+    "en": "Character goods"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.capsule_toys",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "캡슐 뽑기 장난감",
+    "en": "Capsule toys"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.blind_box_figures",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "랜덤 박스 피규어",
+    "en": "Blind-box figures"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.building_bricks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조립 블록 세트",
+    "en": "Building brick sets"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.jigsaw_puzzles",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직소 퍼즐",
+    "en": "Jigsaw puzzles"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.boxed_video_games",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "게임 패키지",
+    "en": "Boxed video games"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.illustration_albums",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화집·아트북",
+    "en": "Illustration albums"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.magazines",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "잡지",
+    "en": "Magazines"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.old_newspapers",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "옛 신문",
+    "en": "Old newspapers"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.antique_furniture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "옛 가구",
+    "en": "Antique furniture"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.vintage_lamps",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "빈티지 조명",
+    "en": "Vintage lamps"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.radios",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "라디오",
+    "en": "Radios"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.typewriters",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "타자기",
+    "en": "Typewriters"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.camera_lenses",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카메라 렌즈",
+    "en": "Camera lenses"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.kitchen_knives",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주방 칼",
+    "en": "Kitchen knives"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.cast_iron_cookware",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무쇠 조리 도구",
+    "en": "Cast-iron cookware"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.teapots",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "찻주전자",
+    "en": "Teapots"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.glass_art",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "유리 공예품",
+    "en": "Glass art pieces"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.traditional_textiles",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전통 직물",
+    "en": "Traditional textiles"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.buttons",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "단추",
+    "en": "Buttons"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.yarn",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "털실",
+    "en": "Yarn"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.hats",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모자",
+    "en": "Hats"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.bags",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가방",
+    "en": "Bags"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.novelty_socks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "특이한 양말",
+    "en": "Novelty socks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.handmade_jewellery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손으로 만든 장신구",
+    "en": "Handmade jewellery"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.masks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "탈·가면",
+    "en": "Masks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.kites",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연",
+    "en": "Kites"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.spinning_tops",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "팽이",
+    "en": "Spinning tops"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.bookmarks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "책갈피",
+    "en": "Bookmarks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.notebooks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공책·노트",
+    "en": "Notebooks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.rubber_stamps",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고무 도장",
+    "en": "Rubber stamps"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.bottled_inks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "잉크",
+    "en": "Bottled inks"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.masking_tape",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마스킹 테이프",
+    "en": "Decorative masking tape"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.sports_jerseys",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운동 경기 유니폼",
+    "en": "Sports jerseys"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.event_medals",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대회 메달",
+    "en": "Event medals"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.bottle_labels",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "술병 라벨",
+    "en": "Bottle labels"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.drink_cans",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "음료 캔",
+    "en": "Drink cans"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.animal_figurines",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동물 조각상",
+    "en": "Animal figurines"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.bonsai",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "분재",
+    "en": "Bonsai"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.ornamental_fish",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "관상어",
+    "en": "Ornamental fish"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.globes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지구본",
+    "en": "Globes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "option_id": "collecting_interest.desk_clocks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "탁상시계",
+    "en": "Desk clocks"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

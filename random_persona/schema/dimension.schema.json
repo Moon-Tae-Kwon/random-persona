@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "random_persona/schema/dimension.schema.json",
+  "title": "Persona dictionary dimension definition",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "dimension_id",
+    "group_id",
+    "labels_by_locale",
+    "value_type",
+    "parent_dimension",
+    "nullable",
+    "sampling_order",
+    "prompt_priority",
+    "applicability_rules",
+    "version",
+    "active"
+  ],
+  "properties": {
+    "dimension_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "group_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "labels_by_locale": {
+      "type": "object",
+      "required": [
+        "ko",
+        "en"
+      ],
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "properties": {
+        "ko": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "value_type": {
+      "type": "string",
+      "enum": [
+        "categorical",
+        "range"
+      ]
+    },
+    "range": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min",
+        "max"
+      ],
+      "properties": {
+        "min": {
+          "type": "integer"
+        },
+        "max": {
+          "type": "integer"
+        }
+      }
+    },
+    "value_format_by_locale": {
+      "type": "object",
+      "required": [
+        "ko",
+        "en"
+      ],
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "\\{value\\}"
+      }
+    },
+    "target_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "parent_dimension": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "nullable": {
+      "type": "boolean"
+    },
+    "null_weight": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "sampling_order": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "prompt_priority": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3
+    },
+    "applicability_rules": {
+      "$ref": "#/$defs/rules"
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "active": {
+      "type": "boolean"
+    }
+  },
+  "$defs": {
+    "rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "age_min": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "age_max": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "requires_tags": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "excludes_tags": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

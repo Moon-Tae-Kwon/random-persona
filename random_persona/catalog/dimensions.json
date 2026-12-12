@@ -1,0 +1,1309 @@
+{
+ "groups": [
+  {
+   "group_id": "demographics",
+   "labels_by_locale": {
+    "ko": "인구·환경",
+    "en": "Demographics & environment"
+   }
+  },
+  {
+   "group_id": "education",
+   "labels_by_locale": {
+    "ko": "교육",
+    "en": "Education"
+   }
+  },
+  {
+   "group_id": "economy",
+   "labels_by_locale": {
+    "ko": "경제·직업",
+    "en": "Economy & occupation"
+   }
+  },
+  {
+   "group_id": "lifestyle",
+   "labels_by_locale": {
+    "ko": "생활",
+    "en": "Lifestyle"
+   }
+  },
+  {
+   "group_id": "tech_cognition",
+   "labels_by_locale": {
+    "ko": "기술·인지",
+    "en": "Technology & cognition"
+   }
+  },
+  {
+   "group_id": "values_context",
+   "labels_by_locale": {
+    "ko": "가치·상황",
+    "en": "Values & context"
+   }
+  },
+  {
+   "group_id": "upbringing",
+   "labels_by_locale": {
+    "ko": "살아온 환경",
+    "en": "Upbringing & background"
+   }
+  },
+  {
+   "group_id": "identity_region",
+   "labels_by_locale": {
+    "ko": "문화권·지역",
+    "en": "Cultural background & region"
+   }
+  },
+  {
+   "group_id": "occupation_class",
+   "labels_by_locale": {
+    "ko": "직업 분류(ISCO-08)",
+    "en": "Occupation classification (ISCO-08)"
+   }
+  },
+  {
+   "group_id": "generation_digital",
+   "labels_by_locale": {
+    "ko": "세대·디지털",
+    "en": "Generation & digital"
+   }
+  }
+ ],
+ "dimensions": [
+  {
+   "dimension_id": "age",
+   "group_id": "demographics",
+   "labels_by_locale": {
+    "ko": "나이",
+    "en": "Age"
+   },
+   "value_type": "range",
+   "target_count": 84,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 0,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true,
+   "range": {
+    "min": 7,
+    "max": 90
+   }
+  },
+  {
+   "dimension_id": "country",
+   "group_id": "demographics",
+   "labels_by_locale": {
+    "ko": "국가·지역",
+    "en": "Country / region"
+   },
+   "value_type": "categorical",
+   "target_count": 200,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 1,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "residence_city",
+   "group_id": "demographics",
+   "labels_by_locale": {
+    "ko": "거주 도시",
+    "en": "City of residence"
+   },
+   "value_type": "categorical",
+   "target_count": 500,
+   "parent_dimension": "country",
+   "nullable": true,
+   "null_weight": 0.0,
+   "sampling_order": 2,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "origin_region",
+   "group_id": "demographics",
+   "labels_by_locale": {
+    "ko": "성장 지역",
+    "en": "Region grown up in"
+   },
+   "value_type": "categorical",
+   "target_count": 100,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 3,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "living_environment",
+   "group_id": "demographics",
+   "labels_by_locale": {
+    "ko": "거주 환경",
+    "en": "Living environment"
+   },
+   "value_type": "categorical",
+   "target_count": 40,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 4,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "language",
+   "group_id": "demographics",
+   "labels_by_locale": {
+    "ko": "언어",
+    "en": "Language"
+   },
+   "value_type": "categorical",
+   "target_count": 100,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 5,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "migration_experience",
+   "group_id": "demographics",
+   "labels_by_locale": {
+    "ko": "이주 경험",
+    "en": "Migration experience"
+   },
+   "value_type": "categorical",
+   "target_count": 30,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 6,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "household_composition",
+   "group_id": "demographics",
+   "labels_by_locale": {
+    "ko": "가구 구성",
+    "en": "Household composition"
+   },
+   "value_type": "categorical",
+   "target_count": 30,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 7,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "education_stage",
+   "group_id": "education",
+   "labels_by_locale": {
+    "ko": "교육 단계",
+    "en": "Education stage"
+   },
+   "value_type": "categorical",
+   "target_count": 30,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 10,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "school_type",
+   "group_id": "education",
+   "labels_by_locale": {
+    "ko": "학교 유형",
+    "en": "School type"
+   },
+   "value_type": "categorical",
+   "target_count": 40,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 11,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "university",
+   "group_id": "education",
+   "labels_by_locale": {
+    "ko": "대학",
+    "en": "University (category level)"
+   },
+   "value_type": "categorical",
+   "target_count": 500,
+   "parent_dimension": null,
+   "nullable": true,
+   "null_weight": 0.0,
+   "sampling_order": 12,
+   "prompt_priority": 3,
+   "applicability_rules": {
+    "requires_tags": {
+     "education_stage": [
+      "tertiary"
+     ]
+    }
+   },
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "major",
+   "group_id": "education",
+   "labels_by_locale": {
+    "ko": "전공",
+    "en": "Major"
+   },
+   "value_type": "categorical",
+   "target_count": 200,
+   "parent_dimension": null,
+   "nullable": true,
+   "null_weight": 0.0,
+   "sampling_order": 13,
+   "prompt_priority": 2,
+   "applicability_rules": {
+    "requires_tags": {
+     "education_stage": [
+      "tertiary"
+     ]
+    }
+   },
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "minor",
+   "group_id": "education",
+   "labels_by_locale": {
+    "ko": "부전공",
+    "en": "Minor"
+   },
+   "value_type": "categorical",
+   "target_count": 100,
+   "parent_dimension": null,
+   "nullable": true,
+   "null_weight": 0.5,
+   "sampling_order": 14,
+   "prompt_priority": 3,
+   "applicability_rules": {
+    "requires_tags": {
+     "education_stage": [
+      "tertiary"
+     ]
+    }
+   },
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "vocational_training",
+   "group_id": "education",
+   "labels_by_locale": {
+    "ko": "직업 교육",
+    "en": "Vocational training"
+   },
+   "value_type": "categorical",
+   "target_count": 100,
+   "parent_dimension": null,
+   "nullable": true,
+   "null_weight": 0.5,
+   "sampling_order": 15,
+   "prompt_priority": 3,
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "learning_style",
+   "group_id": "education",
+   "labels_by_locale": {
+    "ko": "학습 방식",
+    "en": "Learning style"
+   },
+   "value_type": "categorical",
+   "target_count": 40,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 16,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "learning_interest",
+   "group_id": "education",
+   "labels_by_locale": {
+    "ko": "학습 관심사",
+    "en": "Learning interest"
+   },
+   "value_type": "categorical",
+   "target_count": 100,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 17,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "employment_type",
+   "group_id": "economy",
+   "labels_by_locale": {
+    "ko": "고용 형태",
+    "en": "Employment type"
+   },
+   "value_type": "categorical",
+   "target_count": 30,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 20,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "career_stage",
+   "group_id": "economy",
+   "labels_by_locale": {
+    "ko": "경력 단계",
+    "en": "Career stage"
+   },
+   "value_type": "categorical",
+   "target_count": 30,
+   "parent_dimension": null,
+   "nullable": true,
+   "null_weight": 0.0,
+   "sampling_order": 21,
+   "prompt_priority": 2,
+   "applicability_rules": {
+    "age_min": 16,
+    "requires_tags": {
+     "employment_type": [
+      "has_career"
+     ]
+    }
+   },
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "industry",
+   "group_id": "economy",
+   "labels_by_locale": {
+    "ko": "산업",
+    "en": "Industry"
+   },
+   "value_type": "categorical",
+   "target_count": 100,
+   "parent_dimension": null,
+   "nullable": true,
+   "null_weight": 0.0,
+   "sampling_order": 22,
+   "prompt_priority": 1,
+   "applicability_rules": {
+    "age_min": 16,
+    "requires_tags": {
+     "employment_type": [
+      "has_career"
+     ]
+    }
+   },
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "job_family",
+   "group_id": "economy",
+   "labels_by_locale": {
+    "ko": "직군",
+    "en": "Job family"
+   },
+   "value_type": "categorical",
+   "target_count": 200,
+   "parent_dimension": "industry",
+   "nullable": true,
+   "null_weight": 0.0,
+   "sampling_order": 23,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "job_role",
+   "group_id": "economy",
+   "labels_by_locale": {
+    "ko": "세부 직무",
+    "en": "Job role"
+   },
+   "value_type": "categorical",
+   "target_count": 300,
+   "parent_dimension": "job_family",
+   "nullable": true,
+   "null_weight": 0.0,
+   "sampling_order": 24,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "income_band",
+   "group_id": "economy",
+   "labels_by_locale": {
+    "ko": "소득 구간",
+    "en": "Income band (relative)"
+   },
+   "value_type": "categorical",
+   "target_count": 30,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 25,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "spending_capacity",
+   "group_id": "economy",
+   "labels_by_locale": {
+    "ko": "소비 여력",
+    "en": "Spending capacity"
+   },
+   "value_type": "categorical",
+   "target_count": 30,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 26,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "business_experience",
+   "group_id": "economy",
+   "labels_by_locale": {
+    "ko": "사업 경험",
+    "en": "Business experience"
+   },
+   "value_type": "categorical",
+   "target_count": 40,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 27,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "housing_type",
+   "group_id": "lifestyle",
+   "labels_by_locale": {
+    "ko": "주거 형태",
+    "en": "Housing type"
+   },
+   "value_type": "categorical",
+   "target_count": 40,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 30,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "transport_mode",
+   "group_id": "lifestyle",
+   "labels_by_locale": {
+    "ko": "이동 수단",
+    "en": "Main transport mode"
+   },
+   "value_type": "categorical",
+   "target_count": 40,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 31,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "group_id": "lifestyle",
+   "labels_by_locale": {
+    "ko": "일과 패턴",
+    "en": "Daily routine pattern"
+   },
+   "value_type": "categorical",
+   "target_count": 50,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 32,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "family_care",
+   "group_id": "lifestyle",
+   "labels_by_locale": {
+    "ko": "가족 돌봄 상황",
+    "en": "Family care situation"
+   },
+   "value_type": "categorical",
+   "target_count": 30,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 33,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "travel_style",
+   "group_id": "lifestyle",
+   "labels_by_locale": {
+    "ko": "여행 성향",
+    "en": "Travel style"
+   },
+   "value_type": "categorical",
+   "target_count": 50,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 34,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "hobby",
+   "group_id": "lifestyle",
+   "labels_by_locale": {
+    "ko": "취미",
+    "en": "Hobby"
+   },
+   "value_type": "categorical",
+   "target_count": 200,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 35,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "collecting_interest",
+   "group_id": "lifestyle",
+   "labels_by_locale": {
+    "ko": "수집 관심",
+    "en": "Collecting interest"
+   },
+   "value_type": "categorical",
+   "target_count": 100,
+   "parent_dimension": null,
+   "nullable": true,
+   "null_weight": 0.3,
+   "sampling_order": 36,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "purchase_channel",
+   "group_id": "lifestyle",
+   "labels_by_locale": {
+    "ko": "구매 채널",
+    "en": "Purchase channel"
+   },
+   "value_type": "categorical",
+   "target_count": 40,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 37,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "group_id": "tech_cognition",
+   "labels_by_locale": {
+    "ko": "디지털 숙련도",
+    "en": "Digital proficiency"
+   },
+   "value_type": "categorical",
+   "target_count": 30,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 40,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "devices",
+   "group_id": "tech_cognition",
+   "labels_by_locale": {
+    "ko": "사용 기기",
+    "en": "Primary device"
+   },
+   "value_type": "categorical",
+   "target_count": 40,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 41,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "ai_familiarity",
+   "group_id": "tech_cognition",
+   "labels_by_locale": {
+    "ko": "AI 친숙도",
+    "en": "AI familiarity"
+   },
+   "value_type": "categorical",
+   "target_count": 30,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 42,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "info_seeking",
+   "group_id": "tech_cognition",
+   "labels_by_locale": {
+    "ko": "정보 탐색 방식",
+    "en": "Information seeking style"
+   },
+   "value_type": "categorical",
+   "target_count": 50,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 43,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "decision_style",
+   "group_id": "tech_cognition",
+   "labels_by_locale": {
+    "ko": "의사결정 방식",
+    "en": "Decision style"
+   },
+   "value_type": "categorical",
+   "target_count": 50,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 44,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "risk_preference",
+   "group_id": "tech_cognition",
+   "labels_by_locale": {
+    "ko": "위험 선호",
+    "en": "Risk preference"
+   },
+   "value_type": "categorical",
+   "target_count": 30,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 45,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "thinking_style",
+   "group_id": "tech_cognition",
+   "labels_by_locale": {
+    "ko": "사고 스타일",
+    "en": "Thinking style"
+   },
+   "value_type": "categorical",
+   "target_count": 50,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 46,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "creative_style",
+   "group_id": "tech_cognition",
+   "labels_by_locale": {
+    "ko": "창작 방식",
+    "en": "Creative style"
+   },
+   "value_type": "categorical",
+   "target_count": 50,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 47,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "value_priority",
+   "group_id": "values_context",
+   "labels_by_locale": {
+    "ko": "가치 우선순위",
+    "en": "Value priority"
+   },
+   "value_type": "categorical",
+   "target_count": 80,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 50,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "time_constraint",
+   "group_id": "values_context",
+   "labels_by_locale": {
+    "ko": "시간 제약",
+    "en": "Time constraint"
+   },
+   "value_type": "categorical",
+   "target_count": 40,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 51,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "group_id": "values_context",
+   "labels_by_locale": {
+    "ko": "접근성 요구",
+    "en": "Accessibility need"
+   },
+   "value_type": "categorical",
+   "target_count": 50,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 52,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "life_goal",
+   "group_id": "values_context",
+   "labels_by_locale": {
+    "ko": "생활 목표",
+    "en": "Life goal"
+   },
+   "value_type": "categorical",
+   "target_count": 100,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 53,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "pain_point",
+   "group_id": "values_context",
+   "labels_by_locale": {
+    "ko": "불편 상황",
+    "en": "Everyday pain point"
+   },
+   "value_type": "categorical",
+   "target_count": 200,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 54,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "social_environment",
+   "group_id": "values_context",
+   "labels_by_locale": {
+    "ko": "사회적 관계 환경",
+    "en": "Social environment"
+   },
+   "value_type": "categorical",
+   "target_count": 40,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 55,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "era_perspective",
+   "group_id": "values_context",
+   "labels_by_locale": {
+    "ko": "시대적 관점",
+    "en": "Era perspective"
+   },
+   "value_type": "categorical",
+   "target_count": 30,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 56,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "group_id": "values_context",
+   "labels_by_locale": {
+    "ko": "자원 제약",
+    "en": "Resource constraint"
+   },
+   "value_type": "categorical",
+   "target_count": 50,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 57,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "upbringing_settlement",
+   "group_id": "upbringing",
+   "labels_by_locale": {
+    "ko": "성장기 거주 환경",
+    "en": "Settlement type while growing up"
+   },
+   "value_type": "categorical",
+   "target_count": 22,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 60,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "childhood_economic_status",
+   "group_id": "upbringing",
+   "labels_by_locale": {
+    "ko": "성장기 가계 형편",
+    "en": "Household finances while growing up"
+   },
+   "value_type": "categorical",
+   "target_count": 13,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 61,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "childhood_family_structure",
+   "group_id": "upbringing",
+   "labels_by_locale": {
+    "ko": "성장기 가족 형태",
+    "en": "Family structure while growing up"
+   },
+   "value_type": "categorical",
+   "target_count": 19,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 62,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "parental_education",
+   "group_id": "upbringing",
+   "labels_by_locale": {
+    "ko": "부모(주 양육자) 최종 학력",
+    "en": "Highest education of parents or main caregivers"
+   },
+   "value_type": "categorical",
+   "target_count": 11,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 63,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "parental_occupation_group",
+   "group_id": "upbringing",
+   "labels_by_locale": {
+    "ko": "부모(주 양육자)의 주된 직업군",
+    "en": "Main occupation group of parents or main caregivers"
+   },
+   "value_type": "categorical",
+   "target_count": 14,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 64,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "migration_generation",
+   "group_id": "upbringing",
+   "labels_by_locale": {
+    "ko": "이민 세대",
+    "en": "Migration generation"
+   },
+   "value_type": "categorical",
+   "target_count": 14,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 65,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "disability_status",
+   "group_id": "upbringing",
+   "labels_by_locale": {
+    "ko": "장애·건강 상태",
+    "en": "Disability and health status"
+   },
+   "value_type": "categorical",
+   "target_count": 27,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 66,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "continent",
+   "group_id": "identity_region",
+   "labels_by_locale": {
+    "ko": "대륙",
+    "en": "Continent"
+   },
+   "value_type": "categorical",
+   "target_count": 6,
+   "parent_dimension": null,
+   "nullable": true,
+   "null_weight": 0.0,
+   "sampling_order": 70,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "world_region",
+   "group_id": "identity_region",
+   "labels_by_locale": {
+    "ko": "세계 권역",
+    "en": "World region"
+   },
+   "value_type": "categorical",
+   "target_count": 19,
+   "parent_dimension": null,
+   "nullable": true,
+   "null_weight": 0.0,
+   "sampling_order": 71,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "city_size",
+   "group_id": "identity_region",
+   "labels_by_locale": {
+    "ko": "거주 도시 규모",
+    "en": "Size of the place of residence"
+   },
+   "value_type": "categorical",
+   "target_count": 9,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 72,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "group_id": "identity_region",
+   "labels_by_locale": {
+    "ko": "민족·문화권 배경(자기 서술)",
+    "en": "Ethnocultural background (self-described)"
+   },
+   "value_type": "categorical",
+   "target_count": 66,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 73,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "multilingualism",
+   "group_id": "identity_region",
+   "labels_by_locale": {
+    "ko": "언어 사용 범위",
+    "en": "Range of languages used"
+   },
+   "value_type": "categorical",
+   "target_count": 11,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 74,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "main_occupation_group",
+   "group_id": "occupation_class",
+   "labels_by_locale": {
+    "ko": "생애 주된 직업 대분류",
+    "en": "Main lifetime occupation: major group"
+   },
+   "value_type": "categorical",
+   "target_count": 10,
+   "parent_dimension": null,
+   "nullable": true,
+   "null_weight": 0.0,
+   "sampling_order": 80,
+   "prompt_priority": 2,
+   "applicability_rules": {
+    "age_min": 20,
+    "requires_tags": {
+     "employment_type": [
+      "has_career"
+     ]
+    }
+   },
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "main_occupation_subgroup",
+   "group_id": "occupation_class",
+   "labels_by_locale": {
+    "ko": "생애 주된 직업 중분류",
+    "en": "Main lifetime occupation: sub-major group"
+   },
+   "value_type": "categorical",
+   "target_count": 43,
+   "parent_dimension": "main_occupation_group",
+   "nullable": true,
+   "null_weight": 0.0,
+   "sampling_order": 81,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "main_occupation_minor",
+   "group_id": "occupation_class",
+   "labels_by_locale": {
+    "ko": "생애 주된 직업 소분류",
+    "en": "Main lifetime occupation: minor group"
+   },
+   "value_type": "categorical",
+   "target_count": 130,
+   "parent_dimension": "main_occupation_subgroup",
+   "nullable": true,
+   "null_weight": 0.0,
+   "sampling_order": 82,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "generation",
+   "group_id": "generation_digital",
+   "labels_by_locale": {
+    "ko": "세대(2026년 기준)",
+    "en": "Generation (as of 2026)"
+   },
+   "value_type": "categorical",
+   "target_count": 6,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 90,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "digital_onboarding",
+   "group_id": "generation_digital",
+   "labels_by_locale": {
+    "ko": "디지털 입문 시기",
+    "en": "When digital use began"
+   },
+   "value_type": "categorical",
+   "target_count": 10,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 91,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "digital_access",
+   "group_id": "generation_digital",
+   "labels_by_locale": {
+    "ko": "디지털 접근 환경",
+    "en": "Digital access conditions"
+   },
+   "value_type": "categorical",
+   "target_count": 10,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 92,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.2.0",
+   "active": true
+  }
+ ]
+}

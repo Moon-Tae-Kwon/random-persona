@@ -1,0 +1,9 @@
+{
+ "dictionary_version": "0.1.0",
+ "schema_version": "1",
+ "locales": [
+  "ko",
+  "en"
+ ],
+ "notice": "Small starter dictionary to copy and edit. For assembling fictional personas; it does not model real population distributions and contains no real people or real personal profiles."
+}

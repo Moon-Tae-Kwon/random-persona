@@ -1,0 +1,338 @@
+{
+ "dimension_id": "migration_generation",
+ "options": [
+  {
+   "dimension_id": "migration_generation",
+   "option_id": "migration_generation.non_migrant",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이주 배경 없음(나고 자란 지역에 거주)",
+    "en": "No migration background (living where they grew up)"
+   },
+   "tags": [
+    "none"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "migration_experience": [
+      "none"
+     ]
+    },
+    "excludes_tags": {
+     "origin_region": [
+      "abroad"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_generation",
+   "option_id": "migration_generation.internal_migrant",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "국내 이주(다른 지역에서 옮겨 옴)",
+    "en": "Internal migrant (moved from another region)"
+   },
+   "tags": [
+    "internal"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "migration_experience": [
+      "domestic"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_generation",
+   "option_id": "migration_generation.internal_returnee",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "타지 생활 뒤 고향으로 돌아옴",
+    "en": "Returned to the home region after living elsewhere"
+   },
+   "tags": [
+    "internal"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "requires_tags": {
+     "migration_experience": [
+      "domestic"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_generation",
+   "option_id": "migration_generation.first_gen",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이민 1세대(성인이 되어 이주)",
+    "en": "First generation (migrated as an adult)"
+   },
+   "tags": [
+    "international"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "requires_tags": {
+     "migration_experience": [
+      "abroad"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_generation",
+   "option_id": "migration_generation.one_and_half_gen",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이민 1.5세대(어릴 때 가족과 이주)",
+    "en": "1.5 generation (migrated with family as a child)"
+   },
+   "tags": [
+    "international"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "migration_experience": [
+      "abroad"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_generation",
+   "option_id": "migration_generation.second_gen",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이민 2세대(부모가 이주, 본인은 현지 출생)",
+    "en": "Second generation (parents migrated, born locally)"
+   },
+   "tags": [
+    "descendant"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "origin_region": [
+      "abroad"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_generation",
+   "option_id": "migration_generation.third_plus_gen",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이민 3세대 이상(조부모 이전 세대가 이주)",
+    "en": "Third generation or later (grandparents or earlier migrated)"
+   },
+   "tags": [
+    "descendant"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "origin_region": [
+      "abroad"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_generation",
+   "option_id": "migration_generation.one_parent_migrated",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부모 한쪽이 이주 배경",
+    "en": "One parent with a migration background"
+   },
+   "tags": [
+    "descendant"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_generation",
+   "option_id": "migration_generation.return_migrant",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해외 거주 뒤 귀환 이주",
+    "en": "Return migrant after living abroad"
+   },
+   "tags": [
+    "international"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "migration_experience": [
+      "abroad"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_generation",
+   "option_id": "migration_generation.temporary_resident",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "유학·취업으로 일시 체류 중",
+    "en": "Staying temporarily for study or work"
+   },
+   "tags": [
+    "international"
+   ],
+   "applicability_rules": {
+    "age_min": 16,
+    "requires_tags": {
+     "migration_experience": [
+      "abroad"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_generation",
+   "option_id": "migration_generation.transnational",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "두 나라를 오가며 생활",
+    "en": "Living between two countries"
+   },
+   "tags": [
+    "international"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "migration_experience": [
+      "abroad"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_generation",
+   "option_id": "migration_generation.forced_displacement",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "분쟁·재난으로 삶터를 옮긴 경험",
+    "en": "Displaced by conflict or disaster"
+   },
+   "tags": [
+    "displaced"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "migration_experience": [
+      "domestic",
+      "abroad"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_generation",
+   "option_id": "migration_generation.refugee_background",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "난민·비호 신청 배경",
+    "en": "Refugee or asylum-seeking background"
+   },
+   "tags": [
+    "displaced"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "migration_experience": [
+      "abroad"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "migration_generation",
+   "option_id": "migration_generation.not_stated",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "밝히지 않음",
+    "en": "Prefer not to say"
+   },
+   "tags": [
+    "unstated"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

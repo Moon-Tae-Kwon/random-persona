@@ -1,0 +1,162 @@
+{
+ "dimension_id": "continent",
+ "options": [
+  {
+   "dimension_id": "continent",
+   "option_id": "continent.asia",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아시아",
+    "en": "Asia"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "country": [
+      "asia_east",
+      "asia_se",
+      "asia_south",
+      "asia_west",
+      "asia_central"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "continent",
+   "option_id": "continent.europe",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "유럽",
+    "en": "Europe"
+   },
+   "tags": [
+    "europe"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "country": [
+      "europe_w",
+      "europe_n",
+      "europe_e",
+      "europe_s"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "continent",
+   "option_id": "continent.africa",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아프리카",
+    "en": "Africa"
+   },
+   "tags": [
+    "africa"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "country": [
+      "africa_n",
+      "africa_w",
+      "africa_e",
+      "africa_c",
+      "africa_s"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "continent",
+   "option_id": "continent.north_america",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "북미",
+    "en": "North America"
+   },
+   "tags": [
+    "north_america"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "country": [
+      "america_n"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "continent",
+   "option_id": "continent.latin_america",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중남미",
+    "en": "Latin America and the Caribbean"
+   },
+   "tags": [
+    "latin_america"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "country": [
+      "america_c",
+      "america_s",
+      "caribbean"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "continent",
+   "option_id": "continent.oceania",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오세아니아",
+    "en": "Oceania"
+   },
+   "tags": [
+    "oceania"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "country": [
+      "oceania"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

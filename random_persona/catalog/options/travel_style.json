@@ -1,0 +1,861 @@
+{
+ "dimension_id": "travel_style",
+ "options": [
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.rarely_travels",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여행을 거의 가지 않음",
+    "en": "Rarely travels"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.family_trips",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족 여행 위주",
+    "en": "Mostly family trips"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.school_trips",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교 단체 여행 위주",
+    "en": "Mostly school trips"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.day_tripper",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "당일치기 근교 나들이",
+    "en": "Day trips nearby"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.planner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일정을 꼼꼼히 짜는 여행",
+    "en": "Carefully planned trips"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.spontaneous",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "즉흥적으로 떠나는 여행",
+    "en": "Spontaneous trips"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.backpacker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배낭여행",
+    "en": "Backpacking"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.package_tour",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "패키지 여행",
+    "en": "Package tours"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.resort_rest",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "휴양지에서 쉬는 여행",
+    "en": "Resort relaxation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.food_trip",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "먹거리 중심 여행",
+    "en": "Food-focused trips"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.nature_trip",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자연·트레킹 여행",
+    "en": "Nature and trekking trips"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.city_culture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도시·박물관 여행",
+    "en": "City and museum trips"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.camping",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "캠핑",
+    "en": "Camping"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.road_trip",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자동차 여행",
+    "en": "Road trips"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.solo_travel",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "혼자 떠나는 여행",
+    "en": "Solo travel"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.long_stay",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한 곳에 오래 머무는 여행",
+    "en": "Long stays in one place"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.pilgrimage",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "순례·종교 여행",
+    "en": "Pilgrimage or faith-based travel"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.fan_trip",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공연·경기 원정 여행",
+    "en": "Travels for concerts or matches"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.business_trip_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "출장이 여행의 전부",
+    "en": "Travels only for work"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.hometown_visits",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고향·친지 방문 위주",
+    "en": "Mostly visits hometown and relatives"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.work_from_anywhere",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일하며 떠도는 원격 근무 여행",
+    "en": "Remote work while travelling"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.volunteer_travel",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "봉사 활동 여행",
+    "en": "Volunteer travel"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.study_trip",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배우러 가는 연수 여행",
+    "en": "Study trips"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.cruise",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "크루즈 여행",
+    "en": "Cruises"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.train_journeys",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기차 여행",
+    "en": "Train journeys"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.cycling_tour",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자전거 여행",
+    "en": "Cycling tours"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.beach_holiday",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바닷가 휴가",
+    "en": "Beach holidays"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.ski_trip",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스키·겨울 스포츠 여행",
+    "en": "Ski and winter sports trips"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.wellness_retreat",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "휴식·명상 수련 여행",
+    "en": "Wellness retreats"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.local_festivals",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지역 축제 찾아가는 여행",
+    "en": "Travels to local festivals"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.historic_sites",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "역사 유적지 탐방",
+    "en": "Historic site visits"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.photo_trip",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사진 찍으러 가는 여행",
+    "en": "Photography trips"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.budget_travel",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "숙박비를 아끼는 저가 여행",
+    "en": "Budget travel"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.luxury_travel",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고급 숙소 위주 여행",
+    "en": "Luxury travel"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.three_generation_trip",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "3대가 함께 가는 여행",
+    "en": "Three-generation family trips"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.pet_travel",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반려동물 동반 여행",
+    "en": "Travels with a pet"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.friends_group",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "친구들과 단체 여행",
+    "en": "Group trips with friends"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.couple_trip",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연인·배우자와 둘이 여행",
+    "en": "Trips as a couple"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.island_hopping",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "섬 여행",
+    "en": "Island hopping"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.village_stay",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시골 마을 살아 보기",
+    "en": "Village stays"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.accessibility_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이동 편의를 먼저 따지는 여행",
+    "en": "Accessibility-first travel"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.mountain_climbing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "높은 산 등반 여행",
+    "en": "Mountain climbing trips"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.scuba_diving",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스쿠버다이빙 여행",
+    "en": "Scuba diving trips"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.shopping_trip",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쇼핑 여행",
+    "en": "Shopping trips"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.overnight_transport",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "야간 열차·버스로 이동하는 여행",
+    "en": "Overnight train or bus trips"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.loyalty_points",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마일리지·포인트로 다니는 여행",
+    "en": "Travels on loyalty points"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.work_trip_extension",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "출장에 휴가를 붙이는 여행",
+    "en": "Adds holiday days to work trips"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.virtual_travel",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영상으로 여행지를 구경함",
+    "en": "Explores places through videos"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.summer_camp",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여름 캠프",
+    "en": "Summer camps"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "travel_style",
+   "option_id": "travel_style.off_season",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비수기에만 떠나는 여행",
+    "en": "Off-season trips only"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

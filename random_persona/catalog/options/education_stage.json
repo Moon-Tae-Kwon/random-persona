@@ -1,0 +1,636 @@
+{
+ "dimension_id": "education_stage",
+ "options": [
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.elementary_in_progress",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "초등 과정 재학 중",
+    "en": "In primary education"
+   },
+   "tags": [
+    "in_progress",
+    "school_age"
+   ],
+   "applicability_rules": {
+    "age_min": 7,
+    "age_max": 12
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.lower_secondary_in_progress",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중학 과정 재학 중",
+    "en": "In lower secondary education"
+   },
+   "tags": [
+    "in_progress",
+    "school_age"
+   ],
+   "applicability_rules": {
+    "age_min": 13,
+    "age_max": 15
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.upper_secondary_in_progress",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고등학교 과정 재학 중",
+    "en": "In upper secondary education"
+   },
+   "tags": [
+    "in_progress",
+    "school_age"
+   ],
+   "applicability_rules": {
+    "age_min": 16,
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.vocational_secondary_in_progress",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직업계 고등학교 재학 중",
+    "en": "In vocational upper secondary education"
+   },
+   "tags": [
+    "in_progress",
+    "school_age"
+   ],
+   "applicability_rules": {
+    "age_min": 16,
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.home_schooling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "홈스쿨링 중",
+    "en": "Home-schooled"
+   },
+   "tags": [
+    "in_progress",
+    "school_age"
+   ],
+   "applicability_rules": {
+    "age_min": 7,
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.primary_completed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "초등 과정까지 이수",
+    "en": "Completed primary education"
+   },
+   "tags": [
+    "completed"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.lower_secondary_completed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중학 과정까지 이수",
+    "en": "Completed lower secondary education"
+   },
+   "tags": [
+    "completed"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.upper_secondary_completed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고등학교 졸업",
+    "en": "Completed upper secondary education"
+   },
+   "tags": [
+    "completed"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.vocational_secondary_completed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직업계 고등학교 졸업",
+    "en": "Completed vocational upper secondary education"
+   },
+   "tags": [
+    "completed"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.secondary_equivalency",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "검정고시 등 학력 인정",
+    "en": "Secondary equivalency qualification"
+   },
+   "tags": [
+    "completed"
+   ],
+   "applicability_rules": {
+    "age_min": 17
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.short_cycle_in_progress",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전문대 과정 재학 중",
+    "en": "In short-cycle tertiary education"
+   },
+   "tags": [
+    "in_progress",
+    "tertiary"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.short_cycle_completed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전문대 졸업",
+    "en": "Completed short-cycle tertiary education"
+   },
+   "tags": [
+    "completed",
+    "tertiary",
+    "tertiary_completed"
+   ],
+   "applicability_rules": {
+    "age_min": 21
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.bachelor_in_progress",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학사 과정 재학 중",
+    "en": "In a bachelor's programme"
+   },
+   "tags": [
+    "in_progress",
+    "tertiary"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.bachelor_leave",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학사 과정 휴학 중",
+    "en": "On leave from a bachelor's programme"
+   },
+   "tags": [
+    "in_progress",
+    "tertiary"
+   ],
+   "applicability_rules": {
+    "age_min": 20,
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.bachelor_dropout",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학사 과정 중퇴",
+    "en": "Left a bachelor's programme without graduating"
+   },
+   "tags": [
+    "tertiary"
+   ],
+   "applicability_rules": {
+    "age_min": 20
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.bachelor_completed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학사 졸업",
+    "en": "Completed a bachelor's degree"
+   },
+   "tags": [
+    "completed",
+    "tertiary",
+    "tertiary_completed"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.master_in_progress",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "석사 과정 재학 중",
+    "en": "In a master's programme"
+   },
+   "tags": [
+    "in_progress",
+    "tertiary",
+    "tertiary_completed"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.master_completed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "석사 졸업",
+    "en": "Completed a master's degree"
+   },
+   "tags": [
+    "completed",
+    "tertiary",
+    "tertiary_completed"
+   ],
+   "applicability_rules": {
+    "age_min": 24
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.doctorate_in_progress",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "박사 과정 재학 중",
+    "en": "In a doctoral programme"
+   },
+   "tags": [
+    "in_progress",
+    "tertiary",
+    "tertiary_completed"
+   ],
+   "applicability_rules": {
+    "age_min": 24
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.doctorate_completed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "박사 졸업",
+    "en": "Completed a doctorate"
+   },
+   "tags": [
+    "completed",
+    "tertiary",
+    "tertiary_completed"
+   ],
+   "applicability_rules": {
+    "age_min": 27
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.adult_returning_learner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성인이 되어 학업에 복귀한 만학도",
+    "en": "Adult returning learner in tertiary education"
+   },
+   "tags": [
+    "in_progress",
+    "tertiary"
+   ],
+   "applicability_rules": {
+    "age_min": 35
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.no_formal_schooling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정규 교육을 거의 받지 못함",
+    "en": "Little or no formal schooling"
+   },
+   "tags": [
+    "completed"
+   ],
+   "applicability_rules": {
+    "age_min": 40
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.upper_secondary_dropout",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고등학교 중퇴",
+    "en": "Left upper secondary school before finishing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 17
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.gap_after_secondary",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고등학교 졸업 후 진학 준비 중",
+    "en": "Preparing for further study after upper secondary school"
+   },
+   "tags": [
+    "completed"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.short_cycle_dropout",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전문대를 다니다 그만둠",
+    "en": "Left short-cycle tertiary education without finishing"
+   },
+   "tags": [
+    "tertiary"
+   ],
+   "applicability_rules": {
+    "age_min": 20
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.credit_bank_in_progress",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학점 인정 제도로 학위 취득 준비 중",
+    "en": "Earning a degree through a credit accumulation scheme"
+   },
+   "tags": [
+    "in_progress",
+    "tertiary"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.distance_university_in_progress",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "원격 대학 과정 재학 중",
+    "en": "Studying at a distance-learning university"
+   },
+   "tags": [
+    "in_progress",
+    "tertiary"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.transfer_in_progress",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 대학에서 편입해 학사 과정 재학 중",
+    "en": "In a bachelor's programme after transferring"
+   },
+   "tags": [
+    "in_progress",
+    "tertiary"
+   ],
+   "applicability_rules": {
+    "age_min": 21
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.master_coursework_done",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "석사 과정 수료(논문 준비 중)",
+    "en": "Finished master's coursework, thesis pending"
+   },
+   "tags": [
+    "tertiary",
+    "tertiary_completed"
+   ],
+   "applicability_rules": {
+    "age_min": 24
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "education_stage",
+   "option_id": "education_stage.doctorate_coursework_done",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "박사 수료 후 학위 논문 집필 중",
+    "en": "Writing a doctoral dissertation after coursework"
+   },
+   "tags": [
+    "tertiary",
+    "tertiary_completed"
+   ],
+   "applicability_rules": {
+    "age_min": 27
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

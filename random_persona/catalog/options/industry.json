@@ -1,0 +1,1605 @@
+{
+ "dimension_id": "industry",
+ "options": [
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.agriculture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농림어업",
+    "en": "Agriculture, forestry and fishing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.manufacturing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "제조업",
+    "en": "Manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.construction",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "건설업",
+    "en": "Construction"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.retail",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도소매업",
+    "en": "Wholesale and retail"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.logistics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운수·물류업",
+    "en": "Transport and logistics"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.hospitality",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "숙박·음식업",
+    "en": "Hospitality and food service"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.ict",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정보통신업",
+    "en": "Information and communication"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.finance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "금융·보험업",
+    "en": "Finance and insurance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.education_industry",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "교육 서비스업",
+    "en": "Education services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.healthcare",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보건·사회복지업",
+    "en": "Health and social work"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.public_sector",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공공 행정",
+    "en": "Public administration"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.media_culture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "문화·콘텐츠업",
+    "en": "Media, culture and content"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.professional_services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전문 서비스업",
+    "en": "Professional services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.personal_services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "생활·개인 서비스업",
+    "en": "Personal services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.energy_environment",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "에너지·환경업",
+    "en": "Energy and environment"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.real_estate",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부동산·임대업",
+    "en": "Real estate and rental"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.mining",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "광업·채석업",
+    "en": "Mining and quarrying"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.food_manufacturing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "식품·음료 제조업",
+    "en": "Food and beverage manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.textile_apparel",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "섬유·의류 제조업",
+    "en": "Textile and apparel manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.chemical_materials",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화학·소재 제조업",
+    "en": "Chemicals and materials manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.pharma_bio",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "제약·바이오업",
+    "en": "Pharmaceuticals and biotechnology"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.semiconductor_electronics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반도체·전자부품 제조업",
+    "en": "Semiconductor and electronic components manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.automotive",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자동차·모빌리티 제조업",
+    "en": "Automotive and mobility manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.shipbuilding",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조선·해양플랜트업",
+    "en": "Shipbuilding and offshore plants"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.aerospace",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "항공우주 산업",
+    "en": "Aerospace"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.machinery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기계·장비 제조업",
+    "en": "Machinery and equipment manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.metal_steel",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "철강·금속 제조업",
+    "en": "Steel and metals manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.furniture_wood",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가구·목재 제조업",
+    "en": "Furniture and wood products manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.printing_packaging",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인쇄·포장업",
+    "en": "Printing and packaging"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.cosmetics_household",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화장품·생활용품 제조업",
+    "en": "Cosmetics and household goods manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.medical_devices",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "의료기기 제조업",
+    "en": "Medical device manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.telecom",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "통신 서비스업",
+    "en": "Telecommunications services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.game",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "게임 산업",
+    "en": "Games"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.online_platform",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인 플랫폼업",
+    "en": "Online platforms"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.cybersecurity",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정보보안업",
+    "en": "Cybersecurity"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.broadcasting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "방송업",
+    "en": "Broadcasting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.film_video",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영화·영상 제작업",
+    "en": "Film and video production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.music",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "음악 산업",
+    "en": "Music"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.design_services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "디자인업",
+    "en": "Design services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.architecture_engineering",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "건축·엔지니어링 서비스업",
+    "en": "Architecture and engineering services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.research_development",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연구개발업",
+    "en": "Research and development"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.travel_tourism",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여행·관광업",
+    "en": "Travel and tourism"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.aviation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "항공 운송업",
+    "en": "Air transport"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.maritime_port",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해운·항만업",
+    "en": "Shipping and ports"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.rail_transit",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "철도·대중교통업",
+    "en": "Rail and public transit"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.courier_delivery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "택배·배달업",
+    "en": "Courier and delivery services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.sports_leisure",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스포츠·레저업",
+    "en": "Sports and leisure"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.childcare",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보육·유아교육업",
+    "en": "Childcare and early childhood education"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.higher_education",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대학·고등교육업",
+    "en": "Higher education"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.edtech",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "교육 기술·이러닝업",
+    "en": "Education technology and e-learning"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.social_welfare",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사회복지 서비스업",
+    "en": "Social welfare services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.veterinary_pet",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동물병원·반려동물 서비스업",
+    "en": "Veterinary and pet services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.pharmacy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "약국·의약품 유통업",
+    "en": "Pharmacy and medicine distribution"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.nonprofit",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비영리·시민사회 단체",
+    "en": "Non-profit and civil society organisations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.defense",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "국방",
+    "en": "National defence"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.security_services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "경비·보안 서비스업",
+    "en": "Guarding and security services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.cleaning_sanitation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "청소·방역업",
+    "en": "Cleaning and sanitation services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.staffing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인력 공급·채용 서비스업",
+    "en": "Staffing and recruitment services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.contact_center",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고객센터·업무 대행업",
+    "en": "Contact centres and business process outsourcing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.events_exhibitions",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "행사·전시·웨딩업",
+    "en": "Events, exhibitions and weddings"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.produce_distribution",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농수산물 유통업",
+    "en": "Agricultural and fishery produce distribution"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.landscaping_forestry",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조경·산림 관리업",
+    "en": "Landscaping and forest management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.water_utilities",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수도·하수 처리업",
+    "en": "Water supply and sewage treatment"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.renewable_energy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "신재생에너지업",
+    "en": "Renewable energy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.gas_oil_supply",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가스·석유 공급업",
+    "en": "Gas and oil supply"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.fintech",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "핀테크업",
+    "en": "Financial technology"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.translation_interpreting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "번역·통역업",
+    "en": "Translation and interpreting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.craft",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공예·수공예업",
+    "en": "Crafts"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.cafe_bakery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카페·제과업",
+    "en": "Cafes and bakeries"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.car_sales_service",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자동차 판매·정비업",
+    "en": "Vehicle sales and servicing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.2",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.legal_services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "법률 서비스업",
+    "en": "Legal services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.accounting_tax",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "회계·세무 서비스업",
+    "en": "Accounting and tax services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.advertising_marketing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "광고·마케팅업",
+    "en": "Advertising and marketing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.publishing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "출판업",
+    "en": "Publishing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.beauty_salon",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미용·피부관리업",
+    "en": "Hair and beauty care"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.funeral_services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장례 서비스업",
+    "en": "Funeral services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.waste_recycling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "폐기물 수집·재활용업",
+    "en": "Waste collection and recycling"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.warehousing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "창고·보관업",
+    "en": "Warehousing and storage"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.data_center_cloud",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "데이터센터·클라우드 운영업",
+    "en": "Data centre and cloud operations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.ai_data_services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인공지능·데이터 서비스업",
+    "en": "AI and data services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.robotics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "로봇 제조업",
+    "en": "Robot manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.battery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이차전지 제조업",
+    "en": "Rechargeable battery manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.glass_ceramics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "유리·요업 제조업",
+    "en": "Glass and ceramics manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.plastics_rubber",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "플라스틱·고무 제품 제조업",
+    "en": "Plastic and rubber products manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.paper_pulp",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "펄프·종이 제조업",
+    "en": "Pulp and paper manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.jewelry_watch",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "귀금속·시계 제조업",
+    "en": "Jewellery and watch making"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.toys_stationery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "완구·문구 제조업",
+    "en": "Toy and stationery manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.sporting_goods",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운동용품 제조업",
+    "en": "Sporting goods manufacturing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.aquaculture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수산 양식업",
+    "en": "Aquaculture"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.livestock",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "축산업",
+    "en": "Livestock farming"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.horticulture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화훼·원예업",
+    "en": "Floriculture and horticulture"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.interior_remodeling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인테리어·리모델링업",
+    "en": "Interior fit-out and remodelling"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.facility_management",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "건물 시설 관리업",
+    "en": "Building facility management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.rental_leasing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장비·용품 렌털업",
+    "en": "Equipment and consumer goods rental"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.museum_library",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "박물관·도서관·기록관 운영업",
+    "en": "Museums, libraries and archives"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.performing_arts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공연 예술업",
+    "en": "Performing arts"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.market_research",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시장조사·여론조사업",
+    "en": "Market and opinion research"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.postal_services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우편 서비스업",
+    "en": "Postal services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.electric_power",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전력 생산·송배전업",
+    "en": "Electric power generation and distribution"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "industry",
+   "option_id": "industry.laundry",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세탁업",
+    "en": "Laundry and dry cleaning"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

@@ -1,0 +1,1669 @@
+{
+ "dimension_id": "vocational_training",
+ "options": [
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.cooking_certificate",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조리 자격 과정",
+    "en": "Cooking certificate course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.baking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "제과·제빵 과정",
+    "en": "Baking and pastry course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.barista",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바리스타 과정",
+    "en": "Barista course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.hairdressing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미용사 과정",
+    "en": "Hairdressing course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.skin_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "피부 관리 과정",
+    "en": "Skin care course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.welding",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "용접 기술 과정",
+    "en": "Welding course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.electrician",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전기 기능 과정",
+    "en": "Electrician course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.plumbing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배관 기술 과정",
+    "en": "Plumbing course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.carpentry",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "목공 과정",
+    "en": "Carpentry course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.auto_repair",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자동차 정비 과정",
+    "en": "Auto repair course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.heavy_equipment",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중장비 운전 과정",
+    "en": "Heavy equipment operation course"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.truck_driving",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화물 운송 면허 과정",
+    "en": "Commercial driving course"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 21
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.forklift",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지게차 운전 과정",
+    "en": "Forklift operation course"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.care_worker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요양보호 과정",
+    "en": "Care worker course"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.nursing_assistant",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "간호조무 과정",
+    "en": "Nursing assistant course"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.childcare_assistant",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보육 보조 과정",
+    "en": "Childcare assistant course"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.bookkeeping",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "회계·장부 실무 과정",
+    "en": "Bookkeeping course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.office_software",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사무용 소프트웨어 과정",
+    "en": "Office software course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.coding_bootcamp",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "코딩 부트캠프",
+    "en": "Coding bootcamp"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.web_design",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "웹 디자인 과정",
+    "en": "Web design course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.video_editing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영상 편집 과정",
+    "en": "Video editing course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.digital_marketing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "디지털 마케팅 과정",
+    "en": "Digital marketing course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.drone_piloting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "드론 조종 과정",
+    "en": "Drone piloting course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.smart_farming",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스마트 농업 과정",
+    "en": "Smart farming course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.tour_guide",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "관광 안내 과정",
+    "en": "Tour guide course"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.real_estate_agent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부동산 중개 자격 과정",
+    "en": "Real estate agent course"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.safety_management",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "산업 안전 관리 과정",
+    "en": "Occupational safety course"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.sewing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "봉제·수선 과정",
+    "en": "Sewing and alteration course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.floristry",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화훼 장식 과정",
+    "en": "Floristry course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.language_certificate",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "어학 자격 과정",
+    "en": "Language certificate course"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.korean_cuisine",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한식 조리사 자격 준비",
+    "en": "Preparing for a home-cuisine chef licence"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.western_cuisine",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "양식 요리 실무 교육",
+    "en": "Hands-on western cookery training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.food_hygiene",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "식품 위생 관리 교육",
+    "en": "Food hygiene management training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.bartending",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "음료 조주 실습",
+    "en": "Mixed-drink preparation practice"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.nail_art",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "네일 아트 실습",
+    "en": "Nail art practice"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.makeup_artistry",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "메이크업 아티스트 교육",
+    "en": "Make-up artistry training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.massage_therapy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "안마·지압 실기 교육",
+    "en": "Therapeutic massage training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.pet_grooming",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반려동물 미용 교육",
+    "en": "Pet grooming training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.dog_training",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반려견 행동 교정 교육",
+    "en": "Dog behaviour training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.cnc_machining",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "컴퓨터 수치 제어 가공",
+    "en": "Computer-controlled machining"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.injection_molding",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "금형·사출 실무",
+    "en": "Mould making and injection work"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.industrial_painting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "산업 도장 실습",
+    "en": "Industrial spray painting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.hvac_repair",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "냉난방 설비 정비",
+    "en": "Heating and air-conditioning servicing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.refrigeration",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "냉동 기기 수리",
+    "en": "Refrigeration equipment repair"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.elevator_maintenance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "승강기 점검·수리 교육",
+    "en": "Lift maintenance training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.building_maintenance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "건물 시설 관리 실무",
+    "en": "Building facility upkeep"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.interior_finishing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도배·장판 시공",
+    "en": "Wallpapering and floor covering"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.tiling_masonry",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "타일·조적 시공 교육",
+    "en": "Tiling and bricklaying training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.scaffolding",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비계·고소 작업 안전 교육",
+    "en": "Scaffolding and work-at-height safety"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.solar_installation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "태양광 설비 설치 교육",
+    "en": "Solar panel installation training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.ev_maintenance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전기차 정비 교육",
+    "en": "Electric vehicle servicing training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.motorcycle_repair",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이륜차 정비",
+    "en": "Motorcycle repair"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.bicycle_mechanic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자전거 수리 교육",
+    "en": "Bicycle mechanic training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.small_engine",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소형 엔진 수리",
+    "en": "Small engine repair"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.boat_licence",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소형 선박 조종 교육",
+    "en": "Small boat handling training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.crane_operation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "크레인 운전 교육",
+    "en": "Crane operation training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.bus_driving",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대형 승합차 운전 교육",
+    "en": "Large passenger vehicle driving training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 21
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.logistics_warehouse",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물류 창고 관리 교육",
+    "en": "Warehouse operations training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.customs_clearance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "통관 실무 교육",
+    "en": "Customs clearance practice"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.trade_documentation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무역 서류 작성 교육",
+    "en": "Trade paperwork training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.tax_accounting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세무 회계 실무",
+    "en": "Practical tax accounting"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.payroll",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "급여 관리 실무",
+    "en": "Payroll administration"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.office_admin",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사무 행정 실무",
+    "en": "Office administration practice"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.customer_service",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고객 응대 교육",
+    "en": "Customer service training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.call_center",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "상담 센터 응대 교육",
+    "en": "Contact centre training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.sales_skills",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영업 실무 교육",
+    "en": "Sales skills training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.retail_display",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "매장 진열·연출 교육",
+    "en": "Retail display training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.ecommerce_seller",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인 판매 운영 교육",
+    "en": "Online selling operations training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.data_analysis_course",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "데이터 분석 실무 교육",
+    "en": "Practical data analysis training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.cloud_ops",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "클라우드 운영 교육",
+    "en": "Running cloud servers"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.network_admin",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "네트워크 관리 교육",
+    "en": "Network administration training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.pc_repair",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "컴퓨터 수리·조립",
+    "en": "Computer repair and assembly"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.mobile_repair",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "휴대전화 수리 교육",
+    "en": "Phone repair training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.graphic_tools",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그래픽 편집 도구 교육",
+    "en": "Graphic editing tool training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.three_d_modeling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "입체 모델링 교육",
+    "en": "Three-dimensional modelling training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.sound_engineering",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "음향 엔지니어 교육",
+    "en": "Sound engineering training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.stage_technician",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무대 기술 교육",
+    "en": "Stage technician training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.photography_course",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사진 촬영 실무",
+    "en": "Practical photography"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.broadcasting_production",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "방송 제작 실무",
+    "en": "Broadcast production practice"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.translation_course",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "번역 실무 교육",
+    "en": "Practical translation training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.sign_language_interp",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수어 통역 교육",
+    "en": "Sign language interpreting training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.tutoring_instructor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학습 지도사 교육",
+    "en": "Study tutor training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.after_school_teacher",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "방과 후 강사 양성",
+    "en": "After-school instructor training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.sports_instructor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "생활 체육 지도자 교육",
+    "en": "Community sports instructor training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.lifeguard",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인명 구조 교육",
+    "en": "Lifeguard training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.first_aid_instructor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "응급처치 강사 교육",
+    "en": "First aid instructor training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.security_guard",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "경비원 신임 교육",
+    "en": "Security guard induction training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.fire_safety_manager",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소방 안전 관리자 교육",
+    "en": "Fire safety manager training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.social_worker_cert",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사회복지사 자격 과정",
+    "en": "Social worker qualification course"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.child_mind_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아동 심리 돌봄 교육",
+    "en": "Child emotional care training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.postpartum_care",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "산후 돌봄 교육",
+    "en": "Postnatal care helper training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.housekeeping",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가사 관리사 교육",
+    "en": "Home housekeeping training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.organic_farming",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "유기 농업 교육",
+    "en": "Organic farming training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.beekeeping",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "양봉 교육",
+    "en": "Keeping honeybees"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.landscaping",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조경 시공 교육",
+    "en": "Landscaping training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.forest_guide",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "숲 해설가 교육",
+    "en": "Forest interpreter training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.mushroom_cultivation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "버섯 재배 교육",
+    "en": "Mushroom cultivation training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.leather_craft",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가죽 공예 교육",
+    "en": "Leather crafting training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.jewelry_making",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "귀금속 세공 교육",
+    "en": "Jewellery making training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "vocational_training",
+   "option_id": "vocational_training.furniture_restoration",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가구 복원 교육",
+    "en": "Furniture restoration training"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

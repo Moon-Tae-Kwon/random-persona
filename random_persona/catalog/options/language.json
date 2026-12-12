@@ -1,0 +1,1605 @@
+{
+ "dimension_id": "language",
+ "options": [
+  {
+   "dimension_id": "language",
+   "option_id": "language.ko",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한국어",
+    "en": "Korean"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ja",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일본어",
+    "en": "Japanese"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.zh",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중국어",
+    "en": "Chinese"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.mn",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몽골어",
+    "en": "Mongolian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.vi",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "베트남어",
+    "en": "Vietnamese"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.th",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "태국어",
+    "en": "Thai"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.id",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인도네시아어",
+    "en": "Indonesian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ms",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말레이어",
+    "en": "Malay"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.tl",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "타갈로그어",
+    "en": "Tagalog"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.km",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "크메르어",
+    "en": "Khmer"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.my",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "버마어",
+    "en": "Burmese"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.lo",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "라오어",
+    "en": "Lao"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.hi",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "힌디어",
+    "en": "Hindi"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.bn",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "벵골어",
+    "en": "Bengali"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ta",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "타밀어",
+    "en": "Tamil"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.te",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "텔루구어",
+    "en": "Telugu"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.mr",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마라티어",
+    "en": "Marathi"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ur",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우르두어",
+    "en": "Urdu"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.pa",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "펀자브어",
+    "en": "Punjabi"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.si",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "싱할라어",
+    "en": "Sinhala"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ne",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "네팔어",
+    "en": "Nepali"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.kk",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카자흐어",
+    "en": "Kazakh"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.uz",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우즈베크어",
+    "en": "Uzbek"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.tr",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "튀르키예어",
+    "en": "Turkish"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ar",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아랍어",
+    "en": "Arabic"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.he",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "히브리어",
+    "en": "Hebrew"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.fa",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "페르시아어",
+    "en": "Persian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ku",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쿠르드어",
+    "en": "Kurdish"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ka",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조지아어",
+    "en": "Georgian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.hy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아르메니아어",
+    "en": "Armenian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.en",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영어",
+    "en": "English"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ga",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아일랜드어",
+    "en": "Irish"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.fr",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "프랑스어",
+    "en": "French"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.de",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "독일어",
+    "en": "German"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.nl",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "네덜란드어",
+    "en": "Dutch"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.it",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이탈리아어",
+    "en": "Italian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.sv",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스웨덴어",
+    "en": "Swedish"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.no",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "노르웨이어",
+    "en": "Norwegian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.da",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "덴마크어",
+    "en": "Danish"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.fi",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "핀란드어",
+    "en": "Finnish"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.is",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아이슬란드어",
+    "en": "Icelandic"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.et",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "에스토니아어",
+    "en": "Estonian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.lv",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "라트비아어",
+    "en": "Latvian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.lt",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "리투아니아어",
+    "en": "Lithuanian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.es",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스페인어",
+    "en": "Spanish"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ca",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카탈루냐어",
+    "en": "Catalan"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.pt",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "포르투갈어",
+    "en": "Portuguese"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.el",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그리스어",
+    "en": "Greek"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.hr",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "크로아티아어",
+    "en": "Croatian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.sr",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세르비아어",
+    "en": "Serbian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.pl",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "폴란드어",
+    "en": "Polish"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.cs",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "체코어",
+    "en": "Czech"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.hu",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "헝가리어",
+    "en": "Hungarian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ro",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "루마니아어",
+    "en": "Romanian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.bg",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "불가리아어",
+    "en": "Bulgarian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.uk",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우크라이나어",
+    "en": "Ukrainian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ru",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "러시아어",
+    "en": "Russian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.sk",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "슬로바키아어",
+    "en": "Slovak"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ha",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "하우사어",
+    "en": "Hausa"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.yo",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요루바어",
+    "en": "Yoruba"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ig",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이보어",
+    "en": "Igbo"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ak",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아칸어",
+    "en": "Akan"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.wo",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "월로프어",
+    "en": "Wolof"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.sw",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스와힐리어",
+    "en": "Swahili"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.am",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "암하라어",
+    "en": "Amharic"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.om",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오로모어",
+    "en": "Oromo"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.rw",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "키냐르완다어",
+    "en": "Kinyarwanda"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.zu",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "줄루어",
+    "en": "Zulu"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.xh",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "코사어",
+    "en": "Xhosa"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.af",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아프리칸스어",
+    "en": "Afrikaans"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.tn",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "츠와나어",
+    "en": "Tswana"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ln",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "링갈라어",
+    "en": "Lingala"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.qu",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "케추아어",
+    "en": "Quechua"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ay",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아이마라어",
+    "en": "Aymara"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.mi",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마오리어",
+    "en": "Māori"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.fj",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "피지어",
+    "en": "Fijian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.be",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "벨라루스어",
+    "en": "Belarusian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.sl",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "슬로베니아어",
+    "en": "Slovenian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.mk",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마케도니아어",
+    "en": "Macedonian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.sq",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "알바니아어",
+    "en": "Albanian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.bs",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보스니아어",
+    "en": "Bosnian"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.az",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아제르바이잔어",
+    "en": "Azerbaijani"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ky",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "키르기스어",
+    "en": "Kyrgyz"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.tg",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "타지크어",
+    "en": "Tajik"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.tk",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "투르크멘어",
+    "en": "Turkmen"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ps",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "파슈토어",
+    "en": "Pashto"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.dv",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "디베히어",
+    "en": "Dhivehi"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.so",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소말리어",
+    "en": "Somali"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.mg",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말라가시어",
+    "en": "Malagasy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ny",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "치체와어",
+    "en": "Chichewa"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.sn",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쇼나어",
+    "en": "Shona"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ti",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "티그리냐어",
+    "en": "Tigrinya"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.ht",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아이티 크리올어",
+    "en": "Haitian Creole"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.sm",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사모아어",
+    "en": "Samoan"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.to",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "통가어",
+    "en": "Tongan"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.lb",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "룩셈부르크어",
+    "en": "Luxembourgish"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.mt",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몰타어",
+    "en": "Maltese"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.rn",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "키룬디어",
+    "en": "Kirundi"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.st",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세소토어",
+    "en": "Sesotho"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  },
+  {
+   "dimension_id": "language",
+   "option_id": "language.dz",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "종카어",
+    "en": "Dzongkha"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+   "license": "Identifier is the ISO 639-1 code (identifier only) - see DATA-SOURCES.md / labels are project-authored, CC0-1.0",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "public_standard"
+  }
+ ]
+}

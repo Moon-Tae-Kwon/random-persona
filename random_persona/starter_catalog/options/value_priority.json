@@ -1,0 +1,101 @@
+{
+ "dimension_id": "value_priority",
+ "options": [
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.stability",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "안정",
+    "en": "Stability"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.freedom",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자유",
+    "en": "Freedom"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.growth",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성장",
+    "en": "Growth"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.relationships",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "관계",
+    "en": "Relationships"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.health",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "건강",
+    "en": "Health"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.contribution",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기여",
+    "en": "Contribution"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

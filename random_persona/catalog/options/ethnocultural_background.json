@@ -1,0 +1,1193 @@
+{
+ "dimension_id": "ethnocultural_background",
+ "options": [
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.east_asian",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동아시아계",
+    "en": "East Asian background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.northern_steppe",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "북방 초원 문화권",
+    "en": "Northern steppe background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.southeast_asian_mainland",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동남아시아 대륙부계",
+    "en": "Mainland Southeast Asian background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.southeast_asian_maritime",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동남아시아 도서부계",
+    "en": "Maritime Southeast Asian background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.southeast_asian_upland",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동남아시아 고지대 문화권",
+    "en": "Upland Southeast Asian background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.south_asian_northern",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "북부 남아시아계",
+    "en": "Northern South Asian background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.south_asian_southern",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남부 남아시아계",
+    "en": "Southern South Asian background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.south_asian_eastern",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동부 남아시아(벵골만)계",
+    "en": "Eastern South Asian (Bay of Bengal) background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.himalayan",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "히말라야 문화권",
+    "en": "Himalayan background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.central_asian",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중앙아시아계",
+    "en": "Central Asian background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.hindu_kush_pamir",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "힌두쿠시·파미르 문화권",
+    "en": "Hindu Kush and Pamir background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.turkic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "튀르크계",
+    "en": "Turkic background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.persian",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "페르시아계",
+    "en": "Persian background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.kurdish",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쿠르드계",
+    "en": "Kurdish background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.caucasus",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "캅카스계",
+    "en": "Caucasus background"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.arab_levant",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아랍계(레반트)",
+    "en": "Arab background (Levant)"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.arab_peninsula",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아랍계(아라비아 반도)",
+    "en": "Arab background (Arabian Peninsula)"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.arab_mesopotamia",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아랍계(메소포타미아)",
+    "en": "Arab background (Mesopotamia)"
+   },
+   "tags": [
+    "asia"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.arab_maghreb",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아랍계(마그레브)",
+    "en": "Arab background (Maghreb)"
+   },
+   "tags": [
+    "africa"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.amazigh",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아마지그계",
+    "en": "Amazigh background"
+   },
+   "tags": [
+    "africa"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.nile_valley",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "나일 유역계",
+    "en": "Nile Valley background"
+   },
+   "tags": [
+    "africa"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.horn_of_africa",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아프리카의 뿔 지역계",
+    "en": "Horn of Africa background"
+   },
+   "tags": [
+    "africa"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.east_african",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동아프리카계",
+    "en": "East African background"
+   },
+   "tags": [
+    "africa"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.swahili_coast",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스와힐리 해안 문화권",
+    "en": "Swahili coast background"
+   },
+   "tags": [
+    "africa"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.west_african_sahel",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "서아프리카 사헬계",
+    "en": "West African Sahel background"
+   },
+   "tags": [
+    "africa"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.west_african_coastal",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "서아프리카 해안계",
+    "en": "Coastal West African background"
+   },
+   "tags": [
+    "africa"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.central_african",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중앙아프리카계",
+    "en": "Central African background"
+   },
+   "tags": [
+    "africa"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.southern_african",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남부 아프리카계",
+    "en": "Southern African background"
+   },
+   "tags": [
+    "africa"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.indian_ocean_islands",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인도양 섬 문화권",
+    "en": "Indian Ocean islands background"
+   },
+   "tags": [
+    "africa"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.nordic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "북유럽계",
+    "en": "Nordic background"
+   },
+   "tags": [
+    "europe"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.baltic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "발트계",
+    "en": "Baltic background"
+   },
+   "tags": [
+    "europe"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.british_irish_isles",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "브리튼·아일랜드 제도계",
+    "en": "British and Irish isles background"
+   },
+   "tags": [
+    "europe"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.western_european",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "서유럽계",
+    "en": "Western European background"
+   },
+   "tags": [
+    "europe"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.central_european",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중부 유럽계",
+    "en": "Central European background"
+   },
+   "tags": [
+    "europe"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.southern_european",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남유럽계",
+    "en": "Southern European background"
+   },
+   "tags": [
+    "europe"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.iberian",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이베리아계",
+    "en": "Iberian background"
+   },
+   "tags": [
+    "europe"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.balkan",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "발칸계",
+    "en": "Balkan background"
+   },
+   "tags": [
+    "europe"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.east_slavic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동슬라브계",
+    "en": "East Slavic background"
+   },
+   "tags": [
+    "europe"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.west_slavic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "서슬라브계",
+    "en": "West Slavic background"
+   },
+   "tags": [
+    "europe"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.romani",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "롬(로마니)계",
+    "en": "Romani background"
+   },
+   "tags": [
+    "europe"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.arctic_indigenous",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "북극권 원주민",
+    "en": "Arctic Indigenous background"
+   },
+   "tags": [
+    "indigenous"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.siberian_indigenous",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시베리아 원주민",
+    "en": "Siberian Indigenous background"
+   },
+   "tags": [
+    "indigenous"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.north_american_indigenous",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "북미 원주민",
+    "en": "North American Indigenous background"
+   },
+   "tags": [
+    "indigenous"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.mesoamerican_indigenous",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "메소아메리카 원주민",
+    "en": "Mesoamerican Indigenous background"
+   },
+   "tags": [
+    "indigenous"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.andean_indigenous",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "안데스 원주민",
+    "en": "Andean Indigenous background"
+   },
+   "tags": [
+    "indigenous"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.amazonian_indigenous",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아마존 원주민",
+    "en": "Amazonian Indigenous background"
+   },
+   "tags": [
+    "indigenous"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.australian_first_nations",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "호주 선주민",
+    "en": "Australian First Nations background"
+   },
+   "tags": [
+    "indigenous"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.north_american_european_descent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "북미 유럽계 후손",
+    "en": "North American of European descent"
+   },
+   "tags": [
+    "americas"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.latin_american_mestizo",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "라틴아메리카 메스티소",
+    "en": "Latin American Mestizo background"
+   },
+   "tags": [
+    "americas"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.latin_american_european_descent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "라틴아메리카 유럽계 후손",
+    "en": "Latin American of European descent"
+   },
+   "tags": [
+    "americas"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.african_diaspora_americas",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아프리카계 아메리카 디아스포라",
+    "en": "African diaspora in the Americas"
+   },
+   "tags": [
+    "americas"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.afro_caribbean",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아프리카계 카리브",
+    "en": "Afro-Caribbean background"
+   },
+   "tags": [
+    "americas"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.caribbean_creole",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카리브 크리올 문화권",
+    "en": "Caribbean Creole background"
+   },
+   "tags": [
+    "americas"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.asian_diaspora_americas",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아시아계 아메리카 디아스포라",
+    "en": "Asian diaspora in the Americas"
+   },
+   "tags": [
+    "americas"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.east_asian_diaspora",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동아시아계 디아스포라",
+    "en": "East Asian diaspora"
+   },
+   "tags": [
+    "diaspora"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.south_asian_diaspora",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남아시아계 디아스포라",
+    "en": "South Asian diaspora"
+   },
+   "tags": [
+    "diaspora"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.polynesian",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "폴리네시아계",
+    "en": "Polynesian background"
+   },
+   "tags": [
+    "oceania"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.melanesian",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "멜라네시아계",
+    "en": "Melanesian background"
+   },
+   "tags": [
+    "oceania"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.micronesian",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미크로네시아계",
+    "en": "Micronesian background"
+   },
+   "tags": [
+    "oceania"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.oceania_european_descent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오세아니아 유럽계 후손",
+    "en": "Oceanian of European descent"
+   },
+   "tags": [
+    "oceania"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.two_backgrounds",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "두 배경이 섞임",
+    "en": "Two backgrounds combined"
+   },
+   "tags": [
+    "mixed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.several_backgrounds",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 배경이 섞임",
+    "en": "Several backgrounds combined"
+   },
+   "tags": [
+    "mixed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.third_culture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 문화권에서 자라 한 곳으로 말하기 어려움",
+    "en": "Grew up across cultures and hard to name just one"
+   },
+   "tags": [
+    "mixed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.transcultural_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "태어난 문화권과 다른 문화권의 가정에서 자람",
+    "en": "Raised in a family from a different culture than birth"
+   },
+   "tags": [
+    "mixed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.no_particular",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "특정 배경으로 규정하지 않음",
+    "en": "Does not identify with a particular background"
+   },
+   "tags": [
+    "unstated"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "ethnocultural_background",
+   "option_id": "ethnocultural_background.not_stated",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "밝히지 않음",
+    "en": "Prefer not to say"
+   },
+   "tags": [
+    "unstated"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

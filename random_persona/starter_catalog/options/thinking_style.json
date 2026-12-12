@@ -1,0 +1,101 @@
+{
+ "dimension_id": "thinking_style",
+ "options": [
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.analytical",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "분석형",
+    "en": "Analytical"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.intuitive",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직관형",
+    "en": "Intuitive"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.practical",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "실용형",
+    "en": "Practical"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.big_picture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "큰 그림형",
+    "en": "Big-picture"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.detail_oriented",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "꼼꼼형",
+    "en": "Detail-oriented"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "thinking_style",
+   "option_id": "thinking_style.experimental",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "실험형",
+    "en": "Experimental"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "dimension_id": "childhood_economic_status",
+ "options": [
+  {
+   "dimension_id": "childhood_economic_status",
+   "option_id": "childhood_economic_status.struggling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "생계가 빠듯한 형편",
+    "en": "Struggling to make ends meet"
+   },
+   "tags": [
+    "low"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_economic_status",
+   "option_id": "childhood_economic_status.subsistence",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자급자족에 가까운 살림",
+    "en": "Close to a subsistence household"
+   },
+   "tags": [
+    "low"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_economic_status",
+   "option_id": "childhood_economic_status.supported_by_aid",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공공·주변의 지원을 받는 형편",
+    "en": "Relying on public or community support"
+   },
+   "tags": [
+    "low"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_economic_status",
+   "option_id": "childhood_economic_status.tight_but_stable",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "빠듯하지만 안정적인 형편",
+    "en": "Tight but stable"
+   },
+   "tags": [
+    "lower_middle"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_economic_status",
+   "option_id": "childhood_economic_status.modest",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "검소하게 꾸려 가는 형편",
+    "en": "Modest and frugal"
+   },
+   "tags": [
+    "lower_middle"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_economic_status",
+   "option_id": "childhood_economic_status.average",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보통 수준의 형편",
+    "en": "About average"
+   },
+   "tags": [
+    "middle"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_economic_status",
+   "option_id": "childhood_economic_status.comfortable",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여유가 있는 형편",
+    "en": "Comfortable"
+   },
+   "tags": [
+    "upper_middle"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_economic_status",
+   "option_id": "childhood_economic_status.affluent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "넉넉한 형편",
+    "en": "Well off"
+   },
+   "tags": [
+    "high"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_economic_status",
+   "option_id": "childhood_economic_status.very_affluent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "매우 넉넉한 형편",
+    "en": "Very well off"
+   },
+   "tags": [
+    "high"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_economic_status",
+   "option_id": "childhood_economic_status.fluctuating",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "형편이 크게 오르내림",
+    "en": "Went up and down a lot"
+   },
+   "tags": [
+    "variable"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_economic_status",
+   "option_id": "childhood_economic_status.improved_over_time",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자라는 동안 형편이 나아짐",
+    "en": "Improved while growing up"
+   },
+   "tags": [
+    "variable"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_economic_status",
+   "option_id": "childhood_economic_status.declined_over_time",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자라는 동안 형편이 어려워짐",
+    "en": "Got harder while growing up"
+   },
+   "tags": [
+    "variable"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "childhood_economic_status",
+   "option_id": "childhood_economic_status.unsure",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "잘 모르겠음",
+    "en": "Not sure"
+   },
+   "tags": [
+    "unstated"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

@@ -1,0 +1,601 @@
+{
+ "dimension_id": "household_composition",
+ "options": [
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.with_parents",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부모와 함께 거주",
+    "en": "Lives with parents"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {
+    "age_max": 45
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.with_parents_siblings",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부모·형제자매와 함께 거주",
+    "en": "Lives with parents and siblings"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {
+    "age_max": 35
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.with_grandparents",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조부모와 함께 거주",
+    "en": "Lives with grandparents"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {
+    "age_max": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.three_generation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "3세대 동거 가구",
+    "en": "Three-generation household"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.single_parent_child",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한부모 가정의 자녀",
+    "en": "Child in a single-parent household"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {
+    "age_max": 24
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.living_alone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "1인 가구",
+    "en": "Lives alone"
+   },
+   "tags": [
+    "solo"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.dormitory",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기숙사·공동 숙소 거주",
+    "en": "Lives in a dormitory"
+   },
+   "tags": [
+    "shared"
+   ],
+   "applicability_rules": {
+    "age_min": 13,
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.roommates",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "친구·동료와 공동 거주",
+    "en": "Shares a home with roommates"
+   },
+   "tags": [
+    "shared"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.couple_no_child",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부부·커플 2인 가구",
+    "en": "Couple without children"
+   },
+   "tags": [
+    "couple"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.couple_young_children",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미취학·초등 자녀를 둔 부부 가구",
+    "en": "Couple with young children"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {
+    "age_min": 25,
+    "age_max": 54
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.couple_teen_children",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "청소년 자녀를 둔 부부 가구",
+    "en": "Couple with teenage children"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {
+    "age_min": 35,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.couple_adult_children",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성인 자녀와 함께 사는 부부 가구",
+    "en": "Couple living with adult children"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {
+    "age_min": 45
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.single_parent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한부모 가구의 보호자",
+    "en": "Single parent"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {
+    "age_min": 22,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.empty_nest",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자녀가 독립한 부부 가구",
+    "en": "Empty-nest couple"
+   },
+   "tags": [
+    "couple"
+   ],
+   "applicability_rules": {
+    "age_min": 50
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.with_adult_child_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성인 자녀 가족과 함께 거주",
+    "en": "Lives with an adult child's family"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {
+    "age_min": 60
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.with_pet_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반려동물과 사는 1인 가구",
+    "en": "Lives alone with a pet"
+   },
+   "tags": [
+    "solo"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.care_facility",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요양·돌봄 시설 거주",
+    "en": "Lives in a care facility"
+   },
+   "tags": [
+    "facility"
+   ],
+   "applicability_rules": {
+    "age_min": 70
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.blended_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "재혼으로 이룬 가족과 함께 거주",
+    "en": "Lives in a blended family after remarriage"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.siblings_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성인 형제자매끼리 함께 거주",
+    "en": "Lives with adult siblings"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.grandparent_raising",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손주를 키우는 조부모 가구",
+    "en": "Grandparent raising grandchildren"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {
+    "age_min": 50
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.weekend_couple",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주말에만 함께하는 부부",
+    "en": "Couple living apart on weekdays"
+   },
+   "tags": [
+    "couple"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.commuter_solo",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일 때문에 가족과 떨어져 혼자 지냄",
+    "en": "Lives apart from family for work"
+   },
+   "tags": [
+    "solo"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.foster_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "위탁 가정에서 함께 거주",
+    "en": "Lives in a foster family"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {
+    "age_max": 24
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.cohabiting_unmarried",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "결혼하지 않은 동거 커플",
+    "en": "Unmarried cohabiting couple"
+   },
+   "tags": [
+    "couple"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.shared_house",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 사람이 방을 나눠 쓰는 공유 주택",
+    "en": "Shared house with several tenants"
+   },
+   "tags": [
+    "shared"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.live_in_job",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일터에 딸린 숙소에서 거주",
+    "en": "Lives in accommodation provided at work"
+   },
+   "tags": [
+    "shared"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.multigenerational_relatives",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "친척과 한 집에 사는 대가족",
+    "en": "Extended family with relatives under one roof"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.couple_with_parent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부부가 한쪽 부모를 모시고 사는 가구",
+    "en": "Couple living with one of their parents"
+   },
+   "tags": [
+    "family"
+   ],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.widowed_alone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배우자와 사별 후 혼자 거주",
+    "en": "Lives alone after losing a spouse"
+   },
+   "tags": [
+    "solo"
+   ],
+   "applicability_rules": {
+    "age_min": 50
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "household_composition",
+   "option_id": "household_composition.group_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공동 생활 가정에서 거주",
+    "en": "Lives in a supported group home"
+   },
+   "tags": [
+    "facility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

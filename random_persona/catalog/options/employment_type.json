@@ -1,0 +1,650 @@
+{
+ "dimension_id": "employment_type",
+ "options": [
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.student_dependent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학생(일하지 않음)",
+    "en": "Student, not working"
+   },
+   "tags": [
+    "student"
+   ],
+   "applicability_rules": {
+    "age_max": 29
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.student_part_time",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아르바이트를 병행하는 학생",
+    "en": "Student with a part-time job"
+   },
+   "tags": [
+    "student",
+    "working"
+   ],
+   "applicability_rules": {
+    "age_min": 16,
+    "age_max": 29
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.full_time_employee",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정규직 직장인",
+    "en": "Full-time permanent employee"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 69
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.contract_employee",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "계약직 직장인",
+    "en": "Fixed-term contract employee"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 74
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.part_time_worker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시간제 근로자",
+    "en": "Part-time worker"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.dispatched_worker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "파견·용역 근로자",
+    "en": "Agency or dispatched worker"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 69
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.day_laborer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일용직 근로자",
+    "en": "Day labourer"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 74
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.freelancer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "프리랜서",
+    "en": "Freelancer"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.platform_worker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "플랫폼 노동자",
+    "en": "Platform gig worker"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 74
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.self_employed_solo",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "1인 자영업자",
+    "en": "Solo self-employed"
+   },
+   "tags": [
+    "working",
+    "has_career",
+    "owner"
+   ],
+   "applicability_rules": {
+    "age_min": 20
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.small_business_owner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직원을 둔 소상공인",
+    "en": "Small business owner with staff"
+   },
+   "tags": [
+    "working",
+    "has_career",
+    "owner"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.family_business_worker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족 사업 종사자",
+    "en": "Works in a family business"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.farmer_fisher",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농어업 종사자",
+    "en": "Farmer or fisher"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.public_servant",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공무원",
+    "en": "Public servant"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 20,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.startup_founder",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스타트업 창업자",
+    "en": "Startup founder"
+   },
+   "tags": [
+    "working",
+    "has_career",
+    "owner"
+   ],
+   "applicability_rules": {
+    "age_min": 20,
+    "age_max": 69
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.apprentice",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수습·도제 과정",
+    "en": "Apprentice"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 16,
+    "age_max": 29
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.job_seeker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "구직 중",
+    "en": "Job seeker"
+   },
+   "tags": [
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.career_break",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "경력 단절·휴직 중",
+    "en": "On a career break"
+   },
+   "tags": [
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 24,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.homemaker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전업 가사·돌봄",
+    "en": "Full-time homemaker"
+   },
+   "tags": [
+    "unpaid"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.multi_job",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 일을 병행(N잡)",
+    "en": "Holds multiple jobs"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 20,
+    "age_max": 69
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.retired",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "은퇴",
+    "en": "Retired"
+   },
+   "tags": [
+    "retired",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 55
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.retired_part_time",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "은퇴 후 소일거리 근로",
+    "en": "Retired with occasional work"
+   },
+   "tags": [
+    "retired",
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 55
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.unable_to_work",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "건강 사유로 일하지 않음",
+    "en": "Not working for health reasons"
+   },
+   "tags": [
+    "unpaid"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.seasonal_worker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "계절 근로자",
+    "en": "Seasonal worker"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 74
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.remote_employee",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "원격 근무 직장인",
+    "en": "Fully remote employee"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 69
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.on_call_worker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "호출형 근로자",
+    "en": "On-call worker"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 74
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.cooperative_worker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "협동조합 조합원 근로자",
+    "en": "Worker-member of a cooperative"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.intern",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인턴",
+    "en": "Intern"
+   },
+   "tags": [
+    "working",
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.vocational_trainee",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직업훈련 과정 수강 중",
+    "en": "In a vocational training programme"
+   },
+   "tags": [
+    "student"
+   ],
+   "applicability_rules": {
+    "age_min": 16,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "employment_type",
+   "option_id": "employment_type.parental_leave",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "육아휴직 중",
+    "en": "On parental leave"
+   },
+   "tags": [
+    "has_career"
+   ],
+   "applicability_rules": {
+    "age_min": 22,
+    "age_max": 55
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

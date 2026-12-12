@@ -1,0 +1,202 @@
+{
+ "dimension_id": "digital_onboarding",
+ "options": [
+  {
+   "dimension_id": "digital_onboarding",
+   "option_id": "digital_onboarding.born_with_smartphone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "태어날 때부터 스마트폰·태블릿이 곁에 있었음",
+    "en": "Had smartphones and tablets around from birth"
+   },
+   "tags": [
+    "native"
+   ],
+   "applicability_rules": {
+    "age_max": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_onboarding",
+   "option_id": "digital_onboarding.childhood_smartphone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "초등학생 무렵 스마트폰을 쓰기 시작",
+    "en": "Started using a smartphone around primary school age"
+   },
+   "tags": [
+    "native"
+   ],
+   "applicability_rules": {
+    "age_max": 26
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_onboarding",
+   "option_id": "digital_onboarding.school_internet",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학창 시절 PC·인터넷을 접함",
+    "en": "Met PCs and the internet during school years"
+   },
+   "tags": [
+    "school"
+   ],
+   "applicability_rules": {
+    "age_max": 49
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_onboarding",
+   "option_id": "digital_onboarding.school_computer_room",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학창 시절 학교 컴퓨터실에서 PC를 처음 접함",
+    "en": "First used a PC in a school computer room"
+   },
+   "tags": [
+    "school"
+   ],
+   "applicability_rules": {
+    "age_min": 30,
+    "age_max": 65
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_onboarding",
+   "option_id": "digital_onboarding.adult_internet",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성인이 된 뒤 인터넷을 접함",
+    "en": "Met the internet after becoming an adult"
+   },
+   "tags": [
+    "adult"
+   ],
+   "applicability_rules": {
+    "age_min": 40
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_onboarding",
+   "option_id": "digital_onboarding.workplace_computer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직장에서 업무용 컴퓨터로 입문",
+    "en": "Started with a work computer on the job"
+   },
+   "tags": [
+    "adult"
+   ],
+   "applicability_rules": {
+    "age_min": 35
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_onboarding",
+   "option_id": "digital_onboarding.midlife_smartphone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중년 이후 스마트폰으로 입문",
+    "en": "Started with a smartphone in midlife or later"
+   },
+   "tags": [
+    "late"
+   ],
+   "applicability_rules": {
+    "age_min": 56
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_onboarding",
+   "option_id": "digital_onboarding.recent_onboarding",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 몇 해 사이에야 입문",
+    "en": "Started only in the last few years"
+   },
+   "tags": [
+    "late"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_onboarding",
+   "option_id": "digital_onboarding.assisted_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주변 사람의 도움을 받아 필요한 기능만 씀",
+    "en": "Uses only what is needed, with help from others"
+   },
+   "tags": [
+    "minimal"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_onboarding",
+   "option_id": "digital_onboarding.rarely_uses",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "디지털 기기를 거의 쓰지 않음",
+    "en": "Rarely uses digital devices"
+   },
+   "tags": [
+    "minimal"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

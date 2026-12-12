@@ -1,0 +1,651 @@
+{
+ "dimension_id": "learning_style",
+ "options": [
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.reading_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "글을 읽으며 익힘",
+    "en": "Learns by reading"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.video_lecture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영상 강의로 익힘",
+    "en": "Learns from video lectures"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.hands_on",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직접 해보며 익힘",
+    "en": "Learns by doing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.trial_and_error",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시행착오를 반복하며 익힘",
+    "en": "Learns by trial and error"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.mentor_guided",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "멘토에게 배우며 익힘",
+    "en": "Learns from a mentor"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.peer_study",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "또래와 스터디하며 익힘",
+    "en": "Learns in peer study groups"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.teaching_others",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남에게 가르치며 익힘",
+    "en": "Learns by teaching others"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.note_taking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손으로 정리하며 익힘",
+    "en": "Learns by writing notes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.project_based",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "프로젝트를 만들며 익힘",
+    "en": "Learns through projects"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.exam_driven",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시험·자격증 목표로 익힘",
+    "en": "Learns toward exams and certificates"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.short_bursts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "짧게 자주 나눠서 익힘",
+    "en": "Learns in short frequent sessions"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.deep_immersion",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한 번에 몰입해서 익힘",
+    "en": "Learns through deep immersion"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.audio_learning",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "들으면서 익힘",
+    "en": "Learns by listening"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.question_driven",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "질문을 던지며 익힘",
+    "en": "Learns by asking questions"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.imitation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "잘하는 사람을 따라 하며 익힘",
+    "en": "Learns by imitating experts"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.game_based",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "게임처럼 익힘",
+    "en": "Learns through game-like practice"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.diagram_mapping",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그림과 도표로 구조를 그려 가며 익힘",
+    "en": "Learns by sketching diagrams and maps of ideas"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.summary_cards",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "핵심만 카드로 만들어 반복해 봄",
+    "en": "Learns by reviewing flashcards of key points"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.spaced_review",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "날짜 간격을 두고 다시 복습함",
+    "en": "Learns through spaced review over days"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.real_world_cases",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "실제 사례부터 보고 원리를 찾아감",
+    "en": "Learns by starting from real cases"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.theory_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "원리부터 이해한 뒤 응용함",
+    "en": "Learns by grasping theory before applying it"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.step_by_step_guides",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "단계별 안내서를 그대로 따라 함",
+    "en": "Learns by following step-by-step guides"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.competition_driven",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남과 겨루며 의욕을 얻음",
+    "en": "Learns best when competing with others"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.quiet_solo",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조용한 곳에서 혼자 익힘",
+    "en": "Learns alone in a quiet place"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.background_noise",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "적당한 소음이 있는 곳에서 익힘",
+    "en": "Learns better with some background noise"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.discussion",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "토론으로 생각을 다듬으며 익힘",
+    "en": "Learns through discussion"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.storytelling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이야기로 엮어 기억함",
+    "en": "Learns by weaving material into stories"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.schedule_routine",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정해진 시간표를 지키며 익힘",
+    "en": "Learns by keeping a fixed study timetable"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.deadline_pressure",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마감이 다가와야 집중해 익힘",
+    "en": "Learns under deadline pressure"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.coach_feedback",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "코치의 즉각적인 피드백으로 익힘",
+    "en": "Learns from immediate coaching feedback"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.self_testing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스스로 문제를 내 보며 점검함",
+    "en": "Learns by quizzing themselves"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.error_journal",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "틀린 문제를 따로 모아 다시 봄",
+    "en": "Learns by keeping a log of mistakes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.observation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "옆에서 지켜보며 감을 잡음",
+    "en": "Picks things up from watching a skilled worker"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.physical_movement",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몸을 움직이며 익힘",
+    "en": "Learns while moving around"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.apprenticeship",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현장에서 선배 곁에서 일하며 익힘",
+    "en": "Learns on the job beside experienced workers"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.online_community",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인 모임에서 묻고 답하며 익힘",
+    "en": "Learns through online question-and-answer groups"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.reading_aloud",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소리 내어 읽으며 익힘",
+    "en": "Remembers material best when saying it out loud"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.comparison_tables",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 선택지를 표로 비교하며 익힘",
+    "en": "Learns by comparing options in tables"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.goal_tracking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "작은 목표를 세워 달성 기록을 남김",
+    "en": "Learns by setting small goals and tracking them"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "learning_style",
+   "option_id": "learning_style.ai_tutor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대화형 도우미에게 물어 가며 익힘",
+    "en": "Learns by asking a conversational assistant"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

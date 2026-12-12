@@ -1,0 +1,1850 @@
+{
+ "dimension_id": "origin_region",
+ "options": [
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현재 거주 도시에서 성장",
+    "en": "Grew up in the current city"
+   },
+   "tags": [
+    "same"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_capital",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 수도권에서 성장",
+    "en": "Grew up in the capital area of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_big_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 다른 대도시에서 성장",
+    "en": "Grew up in another big city of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_small_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 중소도시에서 성장",
+    "en": "Grew up in a small city of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_rural",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 농촌에서 성장",
+    "en": "Grew up in a rural area of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_coastal",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 어촌·해안 마을에서 성장",
+    "en": "Grew up in a coastal village of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_mountain",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 산간 지역에서 성장",
+    "en": "Grew up in a mountain area of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_island",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 섬 지역에서 성장",
+    "en": "Grew up on an island of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_industrial",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 공업 도시에서 성장",
+    "en": "Grew up in an industrial town of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_new_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 신도시에서 성장",
+    "en": "Grew up in a planned new town of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.neighbor_country",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인접 국가에서 성장",
+    "en": "Grew up in a neighbouring country"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.other_continent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 대륙에서 성장",
+    "en": "Grew up on another continent"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.multi_country",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 나라를 옮겨 다니며 성장",
+    "en": "Grew up moving between several countries"
+   },
+   "tags": [
+    "abroad",
+    "mobile"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.multi_region",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한 나라 안에서 여러 지역을 옮겨 다니며 성장",
+    "en": "Grew up moving between regions within one country"
+   },
+   "tags": [
+    "same_country",
+    "mobile"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.border_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "국경 지역에서 성장",
+    "en": "Grew up in a border town"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.university_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대학 도시에서 성장",
+    "en": "Grew up in a university town"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.tourist_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "관광지에서 성장",
+    "en": "Grew up in a tourist town"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_neighborhood",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지금 사는 동네에서 줄곧 성장",
+    "en": "Grew up in the same neighbourhood as now"
+   },
+   "tags": [
+    "same"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_city_other_district",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현재 거주 도시의 다른 구역에서 성장",
+    "en": "Grew up in another district of the current city"
+   },
+   "tags": [
+    "same"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_metro_suburb",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현재 거주 도시의 근교에서 성장",
+    "en": "Grew up in a suburb of the current city"
+   },
+   "tags": [
+    "same"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_metro_satellite_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현재 거주 도시 주변 위성도시에서 성장",
+    "en": "Grew up in a satellite city near the current city"
+   },
+   "tags": [
+    "same"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_city_old_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현재 거주 도시의 구도심에서 성장",
+    "en": "Grew up in the old town of the current city"
+   },
+   "tags": [
+    "same"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_regional_capital",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 지방 중심 도시에서 성장",
+    "en": "Grew up in a regional capital of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_port_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 항구 도시에서 성장",
+    "en": "Grew up in a port city of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_mining_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 광산 마을에서 성장",
+    "en": "Grew up in a mining town of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_farming_plain",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 평야 농업 지대에서 성장",
+    "en": "Grew up on a farming plain of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_fishing_port",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 작은 항구 마을에서 성장",
+    "en": "Grew up in a small harbour town of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_river_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 강변 소도시에서 성장",
+    "en": "Grew up in a riverside town of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_lake_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 호숫가 마을에서 성장",
+    "en": "Grew up in a lakeside town of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_highland_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 고원 마을에서 성장",
+    "en": "Grew up in a highland village of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_forest_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 산림 마을에서 성장",
+    "en": "Grew up in a forest village of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_desert_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 건조 지대 소도시에서 성장",
+    "en": "Grew up in a dry-land town of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_cold_north",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 추운 북부 지방에서 성장",
+    "en": "Grew up in the cold north of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_warm_south",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 따뜻한 남부 지방에서 성장",
+    "en": "Grew up in the warm south of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_remote_island",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 외딴 섬에서 성장",
+    "en": "Grew up on a remote island of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_market_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 장터가 서는 읍내에서 성장",
+    "en": "Grew up in a market town of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_county_seat",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 군청 소재지에서 성장",
+    "en": "Grew up in a county seat of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_commuter_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 통근 도시에서 성장",
+    "en": "Grew up in a commuter town of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_suburb_big_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라 다른 대도시의 교외에서 성장",
+    "en": "Grew up in a suburb of another big city of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_inner_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라 다른 대도시의 도심에서 성장",
+    "en": "Grew up in the inner city of another big city of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_historic_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 역사 깊은 고도에서 성장",
+    "en": "Grew up in a historic old city of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_garrison_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 군부대 주변 도시에서 성장",
+    "en": "Grew up in a garrison town of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_railway_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 철도 교통 요지에서 성장",
+    "en": "Grew up in a railway junction town of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_factory_housing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 공장 사택 단지에서 성장",
+    "en": "Grew up in factory housing of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_research_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 연구 단지 도시에서 성장",
+    "en": "Grew up in a research park town of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_administrative_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 행정 도시에서 성장",
+    "en": "Grew up in an administrative city of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_hot_spring_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 온천 마을에서 성장",
+    "en": "Grew up in a hot spring town of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_ski_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 겨울 스포츠 마을에서 성장",
+    "en": "Grew up in a winter sports town of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_orchard_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 과수원 마을에서 성장",
+    "en": "Grew up in an orchard village of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_rice_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 논농사 마을에서 성장",
+    "en": "Grew up in a rice-farming village of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_livestock_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 목축 지대에서 성장",
+    "en": "Grew up in a livestock-farming area of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_tea_coffee_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 차·커피 재배지에서 성장",
+    "en": "Grew up in a tea or coffee growing area of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_vineyard_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 포도 재배지에서 성장",
+    "en": "Grew up in a vineyard area of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_depopulating_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 인구가 줄어드는 마을에서 성장",
+    "en": "Grew up in a depopulating village of the same country"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_fast_growing_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 빠르게 커지는 도시에서 성장",
+    "en": "Grew up in a fast-growing city of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_declining_industrial",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 쇠퇴한 공업 지대에서 성장",
+    "en": "Grew up in a declining industrial area of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_free_trade_zone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 무역 특구 도시에서 성장",
+    "en": "Grew up in a trade zone city of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_airport_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 공항 주변 도시에서 성장",
+    "en": "Grew up in an airport town of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_high_rise_estate",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 대단지 아파트촌에서 성장",
+    "en": "Grew up in a large apartment estate of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_detached_house_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 단독주택 동네에서 성장",
+    "en": "Grew up in a detached-house neighbourhood of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_traditional_market_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 재래시장 골목에서 성장",
+    "en": "Grew up around a traditional market of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_hillside_neighborhood",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라 도시의 언덕 동네에서 성장",
+    "en": "Grew up in a hillside neighbourhood of a city in the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_riverside_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 큰 강을 낀 대도시에서 성장",
+    "en": "Grew up in a big city on a major river of the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_twin_homes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 도시와 시골 두 집을 오가며 성장",
+    "en": "Grew up between a city home and a country home in the same country"
+   },
+   "tags": [
+    "same_country",
+    "mobile"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_boarding_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 기숙학교에서 주로 성장",
+    "en": "Grew up mostly at a boarding school in the same country"
+   },
+   "tags": [
+    "same_country",
+    "mobile"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_relatives_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 친척 집에서 성장",
+    "en": "Grew up at a relative's home in the same country"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_seasonal_moves",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라 안에서 계절마다 옮겨 다니며 성장",
+    "en": "Grew up moving with the seasons within the same country"
+   },
+   "tags": [
+    "same_country",
+    "mobile"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_frequent_school_change",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라 안에서 전학을 자주 다니며 성장",
+    "en": "Grew up changing schools often within the same country"
+   },
+   "tags": [
+    "same_country",
+    "mobile"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_rural_to_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 시골에서 태어나 도시로 옮겨 성장",
+    "en": "Born in the countryside and raised in a city of the same country"
+   },
+   "tags": [
+    "same_country",
+    "mobile"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_city_to_rural",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 도시에서 태어나 시골로 옮겨 성장",
+    "en": "Born in a city and raised in the countryside of the same country"
+   },
+   "tags": [
+    "same_country",
+    "mobile",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.neighbor_country_capital",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인접 국가의 수도에서 성장",
+    "en": "Grew up in the capital of a neighbouring country"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.neighbor_country_rural",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인접 국가의 농촌에서 성장",
+    "en": "Grew up in a rural area of a neighbouring country"
+   },
+   "tags": [
+    "abroad",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_continent_far_country",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 대륙의 먼 나라에서 성장",
+    "en": "Grew up in a distant country on the same continent"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.other_continent_big_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 대륙의 대도시에서 성장",
+    "en": "Grew up in a big city on another continent"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.other_continent_small_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 대륙의 소도시에서 성장",
+    "en": "Grew up in a small town on another continent"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.other_continent_rural",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 대륙의 농촌에서 성장",
+    "en": "Grew up in a rural area on another continent"
+   },
+   "tags": [
+    "abroad",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.island_nation_abroad",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 섬나라에서 성장",
+    "en": "Grew up in an island nation abroad"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.abroad_then_returned",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "어릴 때 해외에서 살다 돌아와 성장",
+    "en": "Lived abroad as a young child and grew up after returning"
+   },
+   "tags": [
+    "abroad",
+    "mobile"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.abroad_as_teen",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "청소년기에 해외로 옮겨 성장",
+    "en": "Moved abroad in the teenage years"
+   },
+   "tags": [
+    "abroad",
+    "mobile"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.two_countries",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "두 나라를 오가며 성장",
+    "en": "Grew up between two countries"
+   },
+   "tags": [
+    "abroad",
+    "mobile"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.abroad_international_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해외의 국제학교에서 성장",
+    "en": "Grew up attending an international school abroad"
+   },
+   "tags": [
+    "abroad",
+    "mobile"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.cross_border_commuting_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "국경을 넘나드는 생활권에서 성장",
+    "en": "Grew up in a cross-border commuting area"
+   },
+   "tags": [
+    "same_country",
+    "mobile"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.3",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_delta_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 강 하구 삼각주 지대에서 성장",
+    "en": "Grew up in a river delta area"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_grassland",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 초원 지대에서 성장",
+    "en": "Grew up on open grasslands"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_oasis_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 오아시스 마을에서 성장",
+    "en": "Grew up in an oasis town"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_peninsula_tip",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 반도 끝자락에서 성장",
+    "en": "Grew up at the tip of a peninsula"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_valley_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 골짜기 소읍에서 성장",
+    "en": "Grew up in a valley town"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_canal_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 운하가 흐르는 도시에서 성장",
+    "en": "Grew up in a canal town"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_shipyard_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 조선소 도시에서 성장",
+    "en": "Grew up in a shipbuilding town"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_beach_resort",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 해변 휴양지에서 성장",
+    "en": "Grew up in a beach resort town"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_mountain_pass",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 고갯길 마을에서 성장",
+    "en": "Grew up in a mountain pass village"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_reclaimed_land",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 간척지에서 성장",
+    "en": "Grew up on reclaimed land"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_tidal_flat",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 갯벌 마을에서 성장",
+    "en": "Grew up in a tidal flat village"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_wetland_edge",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 습지 가장자리에서 성장",
+    "en": "Grew up at the edge of wetlands"
+   },
+   "tags": [
+    "same_country",
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_country_tech_industry_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 나라의 첨단 산업 도시에서 성장",
+    "en": "Grew up in a high-tech industry city"
+   },
+   "tags": [
+    "same_country"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.neighbor_country_border_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인접 국가의 국경 도시에서 성장",
+    "en": "Grew up in a border city of a neighbouring country"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.other_continent_coastal_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 대륙의 해안 도시에서 성장",
+    "en": "Grew up in a coastal city on another continent"
+   },
+   "tags": [
+    "abroad"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.abroad_moving_cities",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한 외국 안에서 여러 도시를 옮겨 다니며 성장",
+    "en": "Grew up moving between cities in one foreign country"
+   },
+   "tags": [
+    "abroad",
+    "mobile"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_city_new_district",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현재 거주 도시의 새로 개발된 지역에서 성장",
+    "en": "Grew up in a newly developed district of the current city"
+   },
+   "tags": [
+    "same"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "origin_region",
+   "option_id": "origin_region.same_city_campus_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현재 거주 도시의 대학가에서 성장",
+    "en": "Grew up near the campus area of the current city"
+   },
+   "tags": [
+    "same"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.8",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

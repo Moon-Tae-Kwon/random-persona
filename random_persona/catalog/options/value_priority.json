@@ -1,0 +1,1313 @@
+{
+ "dimension_id": "value_priority",
+ "options": [
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족",
+    "en": "Family"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.friendship",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "우정",
+    "en": "Friendship"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.health",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "건강",
+    "en": "Health"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.safety",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "안전",
+    "en": "Safety"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.stability",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "안정",
+    "en": "Stability"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.freedom",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자유",
+    "en": "Freedom"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.independence",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자립",
+    "en": "Independence"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.achievement",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성취",
+    "en": "Achievement"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.recognition",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인정받음",
+    "en": "Recognition"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.learning",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배움",
+    "en": "Learning"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.curiosity",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "호기심",
+    "en": "Curiosity"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.fun",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "재미",
+    "en": "Fun"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.creativity",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "창의성",
+    "en": "Creativity"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.honesty",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정직",
+    "en": "Honesty"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.fairness",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공정",
+    "en": "Fairness"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.kindness",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "친절",
+    "en": "Kindness"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.responsibility",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "책임감",
+    "en": "Responsibility"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.tradition",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전통",
+    "en": "Tradition"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.faith",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "신앙",
+    "en": "Faith"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.community",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공동체",
+    "en": "Community"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.environment",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "환경 보호",
+    "en": "Protecting the environment"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.frugality",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "절약",
+    "en": "Frugality"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.wealth",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "경제적 풍요",
+    "en": "Financial prosperity"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.efficiency",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "효율",
+    "en": "Efficiency"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.privacy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사생활",
+    "en": "Privacy"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.beauty",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아름다움",
+    "en": "Beauty"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.comfort",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "편안함",
+    "en": "Comfort"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.adventure",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모험",
+    "en": "Adventure"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.legacy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다음 세대에 남길 것",
+    "en": "Leaving a legacy"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 40
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.work_life_balance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일과 삶의 균형",
+    "en": "Work-life balance"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.humility",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "겸손",
+    "en": "Humility"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.patience",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인내",
+    "en": "Patience"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.gratitude",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "감사",
+    "en": "Gratitude"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.courage",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "용기",
+    "en": "Courage"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.loyalty",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "의리",
+    "en": "Loyalty"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.respect",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "존중",
+    "en": "Respect"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.harmony",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조화",
+    "en": "Harmony"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.peace_of_mind",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마음의 평화",
+    "en": "Peace of mind"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.justice",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정의",
+    "en": "Justice"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.equality",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "평등",
+    "en": "Equality"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.diversity",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다양성",
+    "en": "Diversity"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.open_mindedness",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "열린 마음",
+    "en": "Open-mindedness"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.authenticity",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "진정성",
+    "en": "Authenticity"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.self_expression",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자기표현",
+    "en": "Self-expression"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.personal_growth",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성장",
+    "en": "Personal growth"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.mastery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "숙련",
+    "en": "Mastery"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.excellence",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "탁월함",
+    "en": "Excellence"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.ambition",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "야망",
+    "en": "Ambition"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.influence",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영향력",
+    "en": "Influence"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.leadership",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "앞장서 이끌기",
+    "en": "Leadership"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.cooperation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "협력",
+    "en": "Cooperation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.generosity",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "너그러움",
+    "en": "Generosity"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.compassion",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연민",
+    "en": "Compassion"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.serving_others",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남을 돕는 일",
+    "en": "Serving others"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.belonging",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소속감",
+    "en": "Belonging"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.love",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사랑",
+    "en": "Love"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.trust",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "신뢰",
+    "en": "Trust"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.reliability",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "믿음직함",
+    "en": "Reliability"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.self_discipline",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "규율",
+    "en": "Self-discipline"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.order",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "질서",
+    "en": "Order"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.simplicity",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "단순함",
+    "en": "Simplicity"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.balance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "균형",
+    "en": "Balance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.joy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기쁨",
+    "en": "Joy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.playfulness",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장난기",
+    "en": "Playfulness"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.wisdom",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지혜",
+    "en": "Wisdom"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.knowledge",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지식",
+    "en": "Knowledge"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.truth",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "진실",
+    "en": "Telling the truth"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.closeness_to_nature",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자연과 가까움",
+    "en": "Closeness to nature"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.animal_welfare",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동물 복지",
+    "en": "Animal welfare"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.sustainability",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지속 가능성",
+    "en": "Sustainability"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.autonomy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스스로 결정하기",
+    "en": "Autonomy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.later_life_security",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "노후 대비",
+    "en": "Preparing for later life"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.home_ownership",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "내 집 마련",
+    "en": "Owning a home"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.craftsmanship",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장인 정신",
+    "en": "Craftsmanship"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.heritage",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "뿌리와 유산",
+    "en": "Heritage"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.hospitality",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손님 대접",
+    "en": "Hospitality"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.good_manners",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "예의",
+    "en": "Good manners"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.forgiveness",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "용서",
+    "en": "Forgiveness"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.resilience",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "회복력",
+    "en": "Resilience"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "value_priority",
+   "option_id": "value_priority.optimism",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "낙관",
+    "en": "Optimism"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

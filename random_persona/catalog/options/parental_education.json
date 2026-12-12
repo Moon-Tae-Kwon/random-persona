@@ -1,0 +1,203 @@
+{
+ "dimension_id": "parental_education",
+ "options": [
+  {
+   "dimension_id": "parental_education",
+   "option_id": "parental_education.no_formal",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정규 교육을 받지 않음",
+    "en": "No formal schooling"
+   },
+   "tags": [
+    "below_secondary"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "parental_education",
+   "option_id": "parental_education.primary",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "초등 과정",
+    "en": "Primary education"
+   },
+   "tags": [
+    "below_secondary"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "parental_education",
+   "option_id": "parental_education.lower_secondary",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중학 과정",
+    "en": "Lower secondary education"
+   },
+   "tags": [
+    "below_secondary"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "parental_education",
+   "option_id": "parental_education.upper_secondary",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고등학교 과정",
+    "en": "Upper secondary education"
+   },
+   "tags": [
+    "secondary"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "parental_education",
+   "option_id": "parental_education.vocational",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직업 교육·기능 훈련",
+    "en": "Vocational education or trade training"
+   },
+   "tags": [
+    "secondary"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "parental_education",
+   "option_id": "parental_education.short_cycle",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전문대 과정",
+    "en": "Short-cycle tertiary education"
+   },
+   "tags": [
+    "tertiary"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "parental_education",
+   "option_id": "parental_education.bachelor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학사",
+    "en": "Bachelor's degree"
+   },
+   "tags": [
+    "tertiary"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "parental_education",
+   "option_id": "parental_education.master",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "석사",
+    "en": "Master's degree"
+   },
+   "tags": [
+    "tertiary"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "parental_education",
+   "option_id": "parental_education.doctorate",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "박사",
+    "en": "Doctorate"
+   },
+   "tags": [
+    "tertiary"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "parental_education",
+   "option_id": "parental_education.mixed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "양육자마다 학력 차이가 큼",
+    "en": "Very different levels between caregivers"
+   },
+   "tags": [
+    "mixed"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "parental_education",
+   "option_id": "parental_education.unknown",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모름",
+    "en": "Not known"
+   },
+   "tags": [
+    "unstated"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

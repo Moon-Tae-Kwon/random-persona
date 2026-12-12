@@ -1,0 +1,811 @@
+{
+ "dimension_id": "accessibility_need",
+ "options": [
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.none_stated",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "특별한 접근성 요구 없음",
+    "en": "No stated accessibility need"
+   },
+   "tags": [
+    "none"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.low_vision",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "저시력",
+    "en": "Low vision"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.blind",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전맹",
+    "en": "Blind"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.color_blind",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "색각 이상",
+    "en": "Colour vision deficiency"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.hard_of_hearing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "난청",
+    "en": "Hard of hearing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.deaf",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농인",
+    "en": "Deaf"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.wheelchair",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "휠체어 이용",
+    "en": "Wheelchair user"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.limited_hand_dexterity",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손 사용이 불편함",
+    "en": "Limited hand dexterity"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.chronic_pain",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "만성 통증",
+    "en": "Chronic pain"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.chronic_fatigue",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쉽게 지치는 만성 질환",
+    "en": "Fatigue from a chronic condition"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.dyslexia",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "난독증",
+    "en": "Dyslexia"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.attention_difficulty",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주의 집중의 어려움",
+    "en": "Attention difficulties"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.sensory_sensitivity",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소리·빛에 민감함",
+    "en": "Sensory sensitivity"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.speech_difficulty",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말하기의 어려움",
+    "en": "Speech difficulty"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.memory_support",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기억 보조가 필요함",
+    "en": "Needs memory support"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 60
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.large_text",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "큰 글씨가 필요함",
+    "en": "Needs large text"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 45
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.simple_language",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쉬운 말·쉬운 화면이 필요함",
+    "en": "Needs plain language and simple screens"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.language_barrier",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현지 언어가 서툴러 번역이 필요함",
+    "en": "Needs translation due to a language barrier"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.temporary_injury",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일시적 부상으로 이동이 불편함",
+    "en": "Temporarily limited by an injury"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.food_allergy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "식품 알레르기 관리가 필요함",
+    "en": "Needs to manage a food allergy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.cane",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지팡이로 보행",
+    "en": "Walks with a cane"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.walking_frame",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보행 보조기 사용",
+    "en": "Uses a walking frame"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.prosthetic_limb",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "의족·의수 사용",
+    "en": "Uses a prosthetic limb"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.one_handed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한 손으로만 기기를 다룸",
+    "en": "Uses devices one-handed"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.hand_tremor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손떨림이 있음",
+    "en": "Hand tremor"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.screen_reader",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화면 낭독기 사용",
+    "en": "Uses a screen reader"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.braille",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "점자 사용",
+    "en": "Reads braille"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.sign_language",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수어 사용",
+    "en": "Uses sign language"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.captions",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영상에 자막이 꼭 필요함",
+    "en": "Needs captions on videos"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.hearing_aid",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보청기 사용",
+    "en": "Uses a hearing aid"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.cochlear_implant",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인공와우 사용",
+    "en": "Cochlear implant user"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.tinnitus",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이명이 있음",
+    "en": "Tinnitus"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.motion_sensitivity",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화면 움직임에 어지러움을 느낌",
+    "en": "Dizzy from on-screen motion"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.flashing_light",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "깜빡이는 빛에 민감함",
+    "en": "Sensitive to flashing light"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.voice_control",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "음성으로 기기를 조작함",
+    "en": "Operates devices by voice"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.keyboard_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "키보드만으로 조작함",
+    "en": "Navigates by keyboard only"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.reach_limit",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "높은 선반·버튼에 손이 닿지 않음",
+    "en": "Cannot reach high shelves or buttons"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.step_free",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "계단을 피해야 함",
+    "en": "Needs step-free routes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.rest_breaks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자주 쉬어야 함",
+    "en": "Needs frequent rest breaks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.breathlessness",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "호흡기 질환으로 숨이 참",
+    "en": "Shortness of breath from a respiratory condition"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.blood_sugar",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "혈당 관리가 필요함",
+    "en": "Needs blood sugar management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.crowd_anxiety",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "붐비는 곳에서 불안해짐",
+    "en": "Anxious in crowded places"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.slow_reading",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "글 읽는 속도가 느림",
+    "en": "Reads slowly"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.numbers_difficulty",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "숫자 계산이 어려움",
+    "en": "Difficulty with numbers"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.step_by_step",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한 단계씩 안내가 필요함",
+    "en": "Needs step-by-step guidance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.high_contrast",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고대비 화면이 필요함",
+    "en": "Needs high-contrast screens"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.restricted_diet",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "식단 제한이 있음",
+    "en": "Has a restricted diet"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.daytime_sleepiness",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수면 문제로 낮에 졸림",
+    "en": "Daytime sleepiness from poor sleep"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.post_surgery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수술 후 회복 중",
+    "en": "Recovering from surgery"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "accessibility_need",
+   "option_id": "accessibility_need.quiet_space",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조용한 공간이 있어야 집중함",
+    "en": "Needs a quiet space to concentrate"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

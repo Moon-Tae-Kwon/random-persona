@@ -1,0 +1,684 @@
+{
+ "dimension_id": "housing_type",
+ "options": [
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.family_apartment",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족 소유 아파트",
+    "en": "Family-owned apartment"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.rented_apartment",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "임대 아파트",
+    "en": "Rented apartment"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.detached_house",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "단독주택",
+    "en": "Detached house"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.row_house",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연립·다세대 주택",
+    "en": "Row house or multi-family building"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.studio",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "원룸·스튜디오",
+    "en": "Studio flat"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.shared_house",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "셰어하우스",
+    "en": "Shared house"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.dormitory",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기숙사",
+    "en": "Dormitory"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13,
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.boarding_room",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "하숙·고시원",
+    "en": "Boarding room"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.public_housing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공공 임대주택",
+    "en": "Public rental housing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.company_housing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사택·관사",
+    "en": "Employer-provided housing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.farmhouse",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농가 주택",
+    "en": "Farmhouse"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.traditional_house",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전통 가옥",
+    "en": "Traditional house"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.mobile_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이동식 주택·캠핑카",
+    "en": "Mobile home or camper"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.multi_gen_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다세대가 함께 사는 큰 집",
+    "en": "Large multi-generation home"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.senior_housing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고령자 전용 주택",
+    "en": "Senior housing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 65
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.temporary_stay",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "단기 임대·임시 거처",
+    "en": "Short-term or temporary housing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.officetel",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오피스텔",
+    "en": "Studio-office unit"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.lump_sum_lease_apartment",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전세 아파트",
+    "en": "Apartment on a lump-sum lease"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.monthly_rent_villa",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "월세 빌라",
+    "en": "Low-rise flat on monthly rent"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.rooftop_room",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "옥탑방",
+    "en": "Rooftop room"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.semi_basement",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반지하 방",
+    "en": "Semi-basement flat"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.townhouse",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "타운하우스",
+    "en": "Townhouse"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.high_rise_complex",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고층 아파트 단지",
+    "en": "High-rise apartment complex"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.parents_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부모님 집에 함께 삶",
+    "en": "Lives in the parents' home"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.relatives_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "친척 집에 얹혀 삶",
+    "en": "Stays with relatives"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.houseboat",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수상 가옥",
+    "en": "Houseboat"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.mountain_cabin",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "산골 오두막",
+    "en": "Mountain cabin"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.island_house",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "섬마을 주택",
+    "en": "Island village house"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.cooperative_housing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "협동조합 주택",
+    "en": "Housing cooperative home"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.co_living",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "코리빙 주거 공간",
+    "en": "Co-living building"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.care_facility",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요양 시설",
+    "en": "Residential care facility"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 60
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.group_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그룹홈",
+    "en": "Small group home"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.emergency_shelter",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "긴급 주거 지원 시설",
+    "en": "Emergency housing shelter"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.long_stay_lodging",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장기 투숙 숙소",
+    "en": "Long-stay lodging"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.container_house",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "컨테이너 주택",
+    "en": "Container house"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.tiny_house",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "초소형 주택",
+    "en": "Tiny house"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.live_work_space",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "작업실 겸 주거 공간",
+    "en": "Live-work studio"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.farm_worker_lodging",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농장 숙소",
+    "en": "Farm worker lodging"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.retirement_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "은퇴자 마을",
+    "en": "Retirement village"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 55
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "housing_type",
+   "option_id": "housing_type.duplex_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "복층 주택",
+    "en": "Duplex home"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

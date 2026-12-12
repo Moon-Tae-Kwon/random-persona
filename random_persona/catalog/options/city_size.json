@@ -1,0 +1,220 @@
+{
+ "dimension_id": "city_size",
+ "options": [
+  {
+   "dimension_id": "city_size",
+   "option_id": "city_size.megacity",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "초거대도시(인구 1천만 이상)",
+    "en": "Megacity (10 million people or more)"
+   },
+   "tags": [
+    "size:metro"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "living_environment": [
+      "urban",
+      "suburban",
+      "mixed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "city_size",
+   "option_id": "city_size.large_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대도시",
+    "en": "Large city"
+   },
+   "tags": [
+    "size:metro"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "living_environment": [
+      "urban",
+      "suburban",
+      "mixed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "city_size",
+   "option_id": "city_size.metro_satellite",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대도시권의 위성 도시",
+    "en": "Satellite city in a metropolitan area"
+   },
+   "tags": [
+    "size:metro"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "living_environment": [
+      "urban",
+      "suburban",
+      "mixed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "city_size",
+   "option_id": "city_size.mid_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중도시",
+    "en": "Mid-sized city"
+   },
+   "tags": [
+    "size:city"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "living_environment": [
+      "urban",
+      "suburban",
+      "mixed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "city_size",
+   "option_id": "city_size.small_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소도시",
+    "en": "Small city"
+   },
+   "tags": [
+    "size:city"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "city_size",
+   "option_id": "city_size.town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "읍·소읍",
+    "en": "Town"
+   },
+   "tags": [
+    "size:town"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "city_size",
+   "option_id": "city_size.village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마을",
+    "en": "Village"
+   },
+   "tags": [
+    "size:village"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "living_environment": [
+      "rural",
+      "mixed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "city_size",
+   "option_id": "city_size.hamlet",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집이 드문드문한 작은 촌락",
+    "en": "Small hamlet with scattered homes"
+   },
+   "tags": [
+    "size:village"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "living_environment": [
+      "rural",
+      "mixed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "city_size",
+   "option_id": "city_size.remote_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가까운 도시에서 먼 외딴 지역",
+    "en": "Remote area far from any city"
+   },
+   "tags": [
+    "size:remote"
+   ],
+   "applicability_rules": {
+    "requires_tags": {
+     "living_environment": [
+      "rural",
+      "mixed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.2.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

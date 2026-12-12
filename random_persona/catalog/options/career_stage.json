@@ -1,0 +1,625 @@
+{
+ "dimension_id": "career_stage",
+ "options": [
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.seeking_first_job",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "첫 일자리 준비 중",
+    "en": "Preparing for a first job"
+   },
+   "tags": [
+    "years:0"
+   ],
+   "applicability_rules": {
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.trainee",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수습·인턴 단계",
+    "en": "Trainee or intern"
+   },
+   "tags": [
+    "years:0"
+   ],
+   "applicability_rules": {
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.early_career",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "입문 1~3년 차",
+    "en": "Early career, 1-3 years"
+   },
+   "tags": [
+    "years:1"
+   ],
+   "applicability_rules": {
+    "age_min": 17
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.junior",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "실무 3~7년 차",
+    "en": "Junior practitioner, 3-7 years"
+   },
+   "tags": [
+    "years:3"
+   ],
+   "applicability_rules": {
+    "age_min": 21
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.mid_career",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중견 7~15년 차",
+    "en": "Mid-career, 7-15 years"
+   },
+   "tags": [
+    "years:7"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.senior",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시니어 15~25년 차",
+    "en": "Senior, 15-25 years"
+   },
+   "tags": [
+    "years:15",
+    "long_career"
+   ],
+   "applicability_rules": {
+    "age_min": 33
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.veteran",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "25년 이상 베테랑",
+    "en": "Veteran, 25+ years"
+   },
+   "tags": [
+    "years:25",
+    "long_career"
+   ],
+   "applicability_rules": {
+    "age_min": 43
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.first_time_manager",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "초임 관리자",
+    "en": "First-time manager"
+   },
+   "tags": [
+    "years:5"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.executive",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "임원·대표급",
+    "en": "Executive level"
+   },
+   "tags": [
+    "years:12",
+    "long_career"
+   ],
+   "applicability_rules": {
+    "age_min": 33
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.career_changer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직무 전환 직후",
+    "en": "Recently changed careers"
+   },
+   "tags": [
+    "years:3"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.returner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공백 후 복귀",
+    "en": "Returning after a break"
+   },
+   "tags": [
+    "years:3"
+   ],
+   "applicability_rules": {
+    "age_min": 27
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.plateau",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정체기를 겪는 중",
+    "en": "In a career plateau"
+   },
+   "tags": [
+    "years:7"
+   ],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.pre_retirement",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "은퇴 준비기",
+    "en": "Preparing for retirement"
+   },
+   "tags": [
+    "years:20",
+    "long_career"
+   ],
+   "applicability_rules": {
+    "age_min": 50
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.retired_stage",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "은퇴 후",
+    "en": "Post-retirement"
+   },
+   "tags": [
+    "years:20",
+    "long_career",
+    "retired"
+   ],
+   "applicability_rules": {
+    "age_min": 55,
+    "requires_tags": {
+     "employment_type": [
+      "retired"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.part_time_entry",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시간제로 일을 시작한 단계",
+    "en": "Started out in part-time work"
+   },
+   "tags": [
+    "years:0"
+   ],
+   "applicability_rules": {
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.apprentice_stage",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도제·견습으로 기술을 배우는 중",
+    "en": "Learning a trade as an apprentice"
+   },
+   "tags": [
+    "years:0"
+   ],
+   "applicability_rules": {
+    "age_max": 29
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.second_year",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일한 지 2년 차",
+    "en": "In the second year of work"
+   },
+   "tags": [
+    "years:1"
+   ],
+   "applicability_rules": {
+    "age_min": 17
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.established_specialist",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전문 분야가 자리 잡은 실무자",
+    "en": "Established specialist"
+   },
+   "tags": [
+    "years:7"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.team_lead",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "팀을 이끄는 중간 관리자",
+    "en": "Team lead"
+   },
+   "tags": [
+    "years:7"
+   ],
+   "applicability_rules": {
+    "age_min": 28
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.department_head",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부서를 책임지는 관리자",
+    "en": "Head of a department"
+   },
+   "tags": [
+    "years:12",
+    "long_career"
+   ],
+   "applicability_rules": {
+    "age_min": 33
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.technical_master",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현장 최고 숙련 기술자",
+    "en": "Master technician on the shop floor"
+   },
+   "tags": [
+    "years:15",
+    "long_career"
+   ],
+   "applicability_rules": {
+    "age_min": 35
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.independent_after_employment",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직장 경력을 살려 독립한 단계",
+    "en": "Went independent after years of employment"
+   },
+   "tags": [
+    "years:7"
+   ],
+   "applicability_rules": {
+    "age_min": 28
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.career_break_parenting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "육아로 잠시 일을 쉬는 중",
+    "en": "On a parenting break from work"
+   },
+   "tags": [
+    "years:3"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.reskilling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새 기술을 배워 재도약 준비 중",
+    "en": "Reskilling for a fresh start"
+   },
+   "tags": [
+    "years:3"
+   ],
+   "applicability_rules": {
+    "age_min": 28
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.gig_portfolio",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 단기 일을 묶어 꾸리는 단계",
+    "en": "Building a portfolio of short gigs"
+   },
+   "tags": [
+    "years:1"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.laid_off_recently",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 일자리를 잃고 재취업 준비 중",
+    "en": "Recently laid off and job hunting"
+   },
+   "tags": [
+    "years:3"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.second_career_after_retire",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정년 후 두 번째 일을 시작함",
+    "en": "Started a second career after mandatory retirement"
+   },
+   "tags": [
+    "years:25",
+    "long_career"
+   ],
+   "applicability_rules": {
+    "age_min": 55,
+    "requires_tags": {
+     "employment_type": [
+      "retired"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.consultant_advisor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "경험을 바탕으로 자문하는 단계",
+    "en": "Advising others based on long experience"
+   },
+   "tags": [
+    "years:20",
+    "long_career"
+   ],
+   "applicability_rules": {
+    "age_min": 45
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.founder_early",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "창업 초기 단계",
+    "en": "Early-stage founder"
+   },
+   "tags": [
+    "years:1"
+   ],
+   "applicability_rules": {
+    "age_min": 20
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "career_stage",
+   "option_id": "career_stage.public_service_mid",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공공 부문 중견 직원",
+    "en": "Mid-level public sector employee"
+   },
+   "tags": [
+    "years:7"
+   ],
+   "applicability_rules": {
+    "age_min": 26
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

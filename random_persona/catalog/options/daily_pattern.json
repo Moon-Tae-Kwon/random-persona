@@ -1,0 +1,888 @@
+{
+ "dimension_id": "daily_pattern",
+ "options": [
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.early_bird",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새벽형 일과",
+    "en": "Early-morning routine"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.night_owl",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "야행성 일과",
+    "en": "Late-night routine"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.school_schedule",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교 시간표 중심",
+    "en": "School-timetable-centred day"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 24
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.nine_to_six",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고정 주간 근무",
+    "en": "Fixed daytime work hours"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.shift_work",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "교대 근무",
+    "en": "Rotating shift work"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.night_shift",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "야간 근무",
+    "en": "Night shift"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.flexible_remote",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "재택·유연 근무",
+    "en": "Flexible remote work"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.split_day",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "낮에 긴 휴식을 두는 분할 일과",
+    "en": "Split day with a long midday break"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.weekend_worker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주말에 일하고 평일에 쉼",
+    "en": "Works weekends, rests weekdays"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.seasonal_rhythm",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "계절에 따라 달라지는 일과",
+    "en": "Season-dependent routine"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.care_centered",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돌봄 일정에 맞춘 일과",
+    "en": "Day organised around caregiving"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.after_school_academy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "방과 후 학원 중심",
+    "en": "After-school lessons fill the evening"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.long_commute",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "긴 통근·통학이 하루를 좌우",
+    "en": "Day shaped by a long commute"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.irregular",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "매일 다른 불규칙 일과",
+    "en": "Irregular, different every day"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.slow_paced",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "느긋하고 여유로운 일과",
+    "en": "Slow-paced day"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.tightly_scheduled",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "분 단위로 짜인 일과",
+    "en": "Tightly scheduled day"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.multi_job_juggling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 일을 오가는 일과",
+    "en": "Juggles several jobs through the day"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.home_centered",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집 주변에서 대부분을 보냄",
+    "en": "Spends most of the day near home"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.sunrise_to_sunset",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해 뜨면 일하고 해 지면 쉼",
+    "en": "Works from sunrise to sunset"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.early_market_trading",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새벽 장사에 맞춘 일과",
+    "en": "Day built around early market trading"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.evening_self_study",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "야간 자율학습까지 이어지는 일과",
+    "en": "School day that runs into evening study"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 15,
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.uneven_lectures",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "강의 시간표가 들쭉날쭉한 일과",
+    "en": "Uneven lecture timetable"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 18,
+    "age_max": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.part_time_after_class",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수업 뒤 아르바이트",
+    "en": "Part-time job after classes"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "age_max": 29
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.retired_routine",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "은퇴 후 규칙적인 일과",
+    "en": "Regular routine after retirement"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 55
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.job_hunting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "구직 활동 중심 일과",
+    "en": "Day centred on job hunting"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.gig_on_demand",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "호출이 올 때마다 일하는 일과",
+    "en": "Works whenever a gig request comes"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.project_bursts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "프로젝트 단위로 몰아서 일함",
+    "en": "Works in project bursts"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.four_day_week",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주 4일 근무",
+    "en": "Four-day work week"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.early_start_early_finish",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이른 출근 이른 퇴근",
+    "en": "Starts early, finishes early"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.exercise_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운동으로 하루를 시작",
+    "en": "Starts the day with exercise"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.meal_anchored",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세 끼 식사 시간이 기준인 일과",
+    "en": "Day anchored by three set mealtimes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.afternoon_nap",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오후 낮잠이 있는 일과",
+    "en": "Includes an afternoon nap"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.pet_walk_rhythm",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반려동물 산책 시간에 맞춘 일과",
+    "en": "Day timed around walking a pet"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.frequent_appointments",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "병원 통원 일정이 잦은 일과",
+    "en": "Frequent medical appointments"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.shop_opening_hours",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가게 문 여는 시간에 묶인 일과",
+    "en": "Tied to own shop's opening hours"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.weekly_work_travel",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "출장이 잦아 매주 다른 도시",
+    "en": "Travels for work most weeks"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.other_time_zone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 시간대와 맞춰 사는 일과",
+    "en": "Lives on another time zone's clock"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.weekend_family_time",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주말은 가족과 보내는 일과",
+    "en": "Weekends reserved for family"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.hobby_evenings",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "저녁마다 취미 활동",
+    "en": "Hobby every evening"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.volunteer_days",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정기 봉사 활동이 있는 일과",
+    "en": "Regular volunteering days"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.early_primary_day",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "초등 저학년 일과",
+    "en": "Early primary school day"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 9
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.night_caregiving",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "밤에 간병하는 일과",
+    "en": "Night-time caregiving"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.sports_training",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운동부 훈련 중심",
+    "en": "Built around sports training"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "age_max": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.instrument_practice",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "악기 연습 시간이 긴 일과",
+    "en": "Long daily instrument practice"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.screen_evenings",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "저녁 대부분을 화면 앞에서",
+    "en": "Evenings mostly in front of screens"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.screen_free_hours",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화면 없이 지내는 시간을 정해 둠",
+    "en": "Sets screen-free hours"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.off_peak_movement",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "출퇴근 시간을 피해 움직임",
+    "en": "Moves around outside rush hours"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.late_start",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "늦게 일어나 늦게 시작",
+    "en": "Late riser, late start"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.exam_cramming",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시험 일정에 맞춘 벼락치기 일과",
+    "en": "Cram schedule before exams"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13,
+    "age_max": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "option_id": "daily_pattern.chores_then_errands",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오전은 집안일, 오후는 외출",
+    "en": "Chores in the morning, errands in the afternoon"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

@@ -1,0 +1,3814 @@
+{
+ "dimension_id": "pain_point",
+ "options": [
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.long_queues",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "줄 서서 기다리는 시간이 김",
+    "en": "Long waits in queues"
+   },
+   "tags": [
+    "time"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.confusing_forms",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "서류·신청서가 너무 복잡함",
+    "en": "Forms and applications are too complicated"
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.too_many_passwords",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비밀번호가 너무 많음",
+    "en": "Too many passwords to remember"
+   },
+   "tags": [
+    "digital"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.subscription_overload",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "구독료가 어디로 새는지 모름",
+    "en": "Loses track of subscriptions"
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.price_comparison_fatigue",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가격 비교에 지침",
+    "en": "Worn out by price comparison"
+   },
+   "tags": [
+    "shopping"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.fake_reviews",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "후기를 믿기 어려움",
+    "en": "Cannot trust reviews"
+   },
+   "tags": [
+    "shopping"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.delivery_missed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "택배를 받기 어려운 시간대",
+    "en": "Never home when deliveries arrive"
+   },
+   "tags": [
+    "shopping"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.returns_hassle",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반품·환불이 번거로움",
+    "en": "Returns and refunds are a hassle"
+   },
+   "tags": [
+    "shopping"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.crowded_commute",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "출퇴근길이 너무 붐빔",
+    "en": "Overcrowded commute"
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.no_parking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주차할 곳이 없음",
+    "en": "Nowhere to park"
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.infrequent_transit",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대중교통 배차가 뜸함",
+    "en": "Infrequent public transport"
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.unsafe_walk_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "밤길이 불안함",
+    "en": "Feels unsafe walking home at night"
+   },
+   "tags": [
+    "safety"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.heavy_school_bag",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가방이 너무 무거움",
+    "en": "School bag is too heavy"
+   },
+   "tags": [
+    "school"
+   ],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.homework_help",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "숙제를 물어볼 사람이 없음",
+    "en": "Nobody to ask about homework"
+   },
+   "tags": [
+    "school"
+   ],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.boring_classes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수업이 지루하게 느껴짐",
+    "en": "Classes feel boring"
+   },
+   "tags": [
+    "school"
+   ],
+   "applicability_rules": {
+    "age_max": 24
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.career_uncertainty",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "진로를 정하기 막막함",
+    "en": "Unsure about a career path"
+   },
+   "tags": [
+    "career"
+   ],
+   "applicability_rules": {
+    "age_min": 13,
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.job_search_ghosting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지원해도 답이 없음",
+    "en": "No replies to job applications"
+   },
+   "tags": [
+    "career"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.meeting_overload",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "회의가 너무 많음",
+    "en": "Too many meetings"
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.unclear_instructions",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "업무 지시가 모호함",
+    "en": "Unclear instructions at work"
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {
+    "age_min": 16,
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.irregular_income_planning",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수입이 불규칙해 계획이 어려움",
+    "en": "Hard to plan with irregular income"
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.late_payments",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대금을 제때 못 받음",
+    "en": "Clients pay late"
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "requires_tags": {
+     "employment_type": [
+      "owner",
+      "working"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.tax_filing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세금 신고가 어렵게 느껴짐",
+    "en": "Tax filing feels difficult"
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.hard_to_save",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돈이 모이지 않음",
+    "en": "Cannot manage to save"
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.rent_burden",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주거비 부담이 큼",
+    "en": "Housing costs are a heavy burden"
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.noisy_neighbors",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "층간·이웃 소음",
+    "en": "Noise from neighbours"
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.small_space",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집이 좁아 수납이 어려움",
+    "en": "Not enough storage in a small home"
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.home_repairs",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집수리 맡길 곳을 찾기 어려움",
+    "en": "Hard to find someone for home repairs"
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.meal_planning",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "매일 뭘 먹을지 고민",
+    "en": "Deciding what to eat every day"
+   },
+   "tags": [
+    "food"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.cooking_for_one",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "1인분 요리가 번거로움",
+    "en": "Cooking for one is a chore"
+   },
+   "tags": [
+    "food"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.food_waste",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "식재료를 버리게 됨",
+    "en": "Ends up wasting food"
+   },
+   "tags": [
+    "food"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.picky_eating",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "편식 때문에 식사가 전쟁",
+    "en": "Mealtimes are a battle over picky eating"
+   },
+   "tags": [
+    "food"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.finding_childcare",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아이 맡길 곳을 찾기 어려움",
+    "en": "Hard to find childcare"
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {
+    "age_min": 22,
+    "age_max": 54
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.school_notices",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교 알림을 놓침",
+    "en": "Misses school notices"
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {
+    "age_min": 27,
+    "age_max": 59
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.elder_checkups",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부모님 병원 동행이 어려움",
+    "en": "Hard to accompany parents to hospital"
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {
+    "age_min": 30,
+    "age_max": 74
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.hospital_waiting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "병원 대기가 김",
+    "en": "Long hospital waits"
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.medication_tracking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "약 먹는 시간을 잊음",
+    "en": "Forgets medication times"
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.sleep_trouble",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "잠을 잘 못 잠",
+    "en": "Trouble sleeping"
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.no_time_to_exercise",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운동할 시간이 없음",
+    "en": "No time to exercise"
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.screen_time_fights",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화면 시간 때문에 다툼",
+    "en": "Arguments over screen time"
+   },
+   "tags": [
+    "digital"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.small_text_ui",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "글씨와 버튼이 너무 작음",
+    "en": "Text and buttons are too small"
+   },
+   "tags": [
+    "digital"
+   ],
+   "applicability_rules": {
+    "age_min": 45
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.app_updates_confusing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "앱이 바뀔 때마다 헷갈림",
+    "en": "Confused whenever apps change"
+   },
+   "tags": [
+    "digital"
+   ],
+   "applicability_rules": {
+    "age_min": 40
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.spam_calls",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스팸 전화·문자가 많음",
+    "en": "Too many spam calls and texts"
+   },
+   "tags": [
+    "digital"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.scam_worry",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사기를 당할까 걱정됨",
+    "en": "Worried about scams"
+   },
+   "tags": [
+    "safety"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.language_barrier_services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현지 말로 된 서비스가 어려움",
+    "en": "Services in the local language are hard to use"
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.loneliness",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말할 사람이 없음",
+    "en": "Nobody to talk to"
+   },
+   "tags": [
+    "social"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.hard_to_make_friends",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새 친구 사귀기가 어려움",
+    "en": "Hard to make new friends"
+   },
+   "tags": [
+    "social"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.group_chat_overload",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "단체 대화방 알림에 지침",
+    "en": "Overwhelmed by group chats"
+   },
+   "tags": [
+    "social"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.gift_choosing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "선물 고르기가 어려움",
+    "en": "Struggles to choose gifts"
+   },
+   "tags": [
+    "shopping"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.lost_items",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물건을 자주 잃어버림",
+    "en": "Keeps losing things"
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.clutter",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물건이 쌓여 정리가 안 됨",
+    "en": "Clutter keeps piling up"
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.laundry_weather",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "빨래가 잘 마르지 않음",
+    "en": "Laundry will not dry"
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.pet_alone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반려동물을 혼자 두는 게 걱정",
+    "en": "Worries about leaving a pet alone"
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.heat_cold_bills",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "냉난방비 걱정",
+    "en": "Worries about heating and cooling bills"
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.power_outages",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정전·통신 끊김이 잦음",
+    "en": "Frequent power or network outages"
+   },
+   "tags": [
+    "infrastructure"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.water_access",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물 사정이 좋지 않음",
+    "en": "Unreliable water supply"
+   },
+   "tags": [
+    "infrastructure"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.far_from_services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "병원·관공서가 멀리 있음",
+    "en": "Clinics and offices are far away"
+   },
+   "tags": [
+    "infrastructure"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.seasonal_work_gap",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비수기에 일이 끊김",
+    "en": "Work dries up off-season"
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.tool_costs",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장비·도구 값이 부담됨",
+    "en": "Tools and equipment are expensive"
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.learning_overwhelm",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배울 게 너무 많아 막막함",
+    "en": "Overwhelmed by how much there is to learn"
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.no_practice_partner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같이 연습할 사람이 없음",
+    "en": "No one to practise with"
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.window_drafts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "창틀 틈으로 바람이 들어와 책상 자리가 춥다.",
+    "en": "Drafts through the window frame make the desk area cold."
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.outlet_reach",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "콘센트가 멀어 전선을 통로에 늘어놓게 된다.",
+    "en": "Distant outlets leave cables stretched across the walkway."
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.unlabelled_breakers",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "차단기에 표시가 없어 어느 방의 전기인지 알기 어렵다.",
+    "en": "Unlabelled breakers make it hard to identify each room's circuit."
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.water_shutoff_access",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "누수가 생겼을 때 잠글 수도 밸브의 위치를 찾기 어렵다.",
+    "en": "The water shutoff valve is hard to locate when a leak starts."
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.window_privacy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "커튼을 열면 집 안이 보여 낮에도 닫아 두게 된다.",
+    "en": "Opening the curtains exposes the room to view even during the day."
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.waste_sorting_labels",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "포장재에 분리배출 표시가 없어 버릴 곳을 판단하기 어렵다.",
+    "en": "Packaging lacks sorting labels for choosing the right waste bin."
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.transfer_wayfinding",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "환승 통로의 표지가 끊겨 다음 승강장을 찾기 어렵다.",
+    "en": "Gaps in transfer signs make the next platform hard to find."
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.bus_stop_changes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "임시로 옮긴 정류장의 위치가 현장에 표시되지 않는다.",
+    "en": "A temporarily relocated bus stop has no directions at the old stop."
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.bicycle_storage",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "목적지에 자전거를 잠가 둘 거치대가 없다.",
+    "en": "The destination has no rack for locking a bicycle."
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.route_step_information",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "짐을 끌고 가기 전에 경로에 계단이 있는지 확인하기 어렵다.",
+    "en": "It is hard to check a route for stairs before pulling luggage along it."
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.bus_stop_shelter",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정류장에 비를 피할 지붕이 없어 기다리는 동안 젖는다.",
+    "en": "The bus stop has no shelter from rain while waiting."
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.crossing_detour",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "길 건너 목적지로 가는 횡단보도가 멀어 크게 돌아가야 한다.",
+    "en": "A distant crossing forces a long detour to a destination across the road."
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.document_version_conflict",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공유 문서의 수정본이 여러 개라 최신 내용을 확인하기 어렵다.",
+    "en": "Several edited copies of a shared document obscure the latest version."
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.work_interruption_recovery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "급한 요청 뒤에 하던 일을 어디까지 했는지 다시 찾아야 한다.",
+    "en": "After an urgent request it takes time to find where the previous task stopped."
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.shift_handover_gaps",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "교대할 때 미완료 작업이 전달되지 않아 같은 일을 다시 한다.",
+    "en": "Unfinished tasks are not handed over between shifts so work gets repeated."
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.shared_equipment_booking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공용 장비의 예약 현황이 보이지 않아 사용 시간이 겹친다.",
+    "en": "Hidden booking schedules cause clashes over shared equipment."
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.repeated_data_entry",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 작업 내용을 여러 업무 화면에 반복해서 입력해야 한다.",
+    "en": "The same task details must be entered into several work systems."
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.attachment_size_limit",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "파일 용량 제한 때문에 전달할 자료를 여러 번 나눠 보내야 한다.",
+    "en": "File size limits force a set of materials to be sent in several parts."
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.receipt_fading",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영수증의 글자가 지워져 나중에 지출 내역을 확인하기 어렵다.",
+    "en": "Faded receipt text makes spending records hard to check later."
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.shared_expense_settlement",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여럿이 나눠 낸 비용을 정산할 때 누가 얼마를 냈는지 흩어져 있다.",
+    "en": "Records of who paid what are scattered when settling shared expenses."
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.payment_confirmation_delay",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "결제 확인이 늦어 같은 금액을 다시 내야 하는지 망설이게 된다.",
+    "en": "A delayed payment confirmation leaves uncertainty about paying again."
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.cash_change_shortage",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현금만 받는 곳에서 잔돈을 마련하기 어렵다.",
+    "en": "It is hard to get small change at places that accept only cash."
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.deposit_release_unclear",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "빌린 물품을 돌려줘도 보증금을 언제 돌려받는지 표시되지 않는다.",
+    "en": "The deposit release date is not shown after rented goods are returned."
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.billing_period_mismatch",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "청구서마다 사용 기간이 달라 같은 달의 지출을 묶기 어렵다.",
+    "en": "Different billing periods make it hard to group one month's expenses."
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.appointment_preparation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "검진 예약 안내에 준비 사항이 흩어져 있어 빠뜨리기 쉽다.",
+    "en": "Checkup preparation instructions are scattered across appointment messages."
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.care_record_transfer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "진료 기록을 다른 기관에 전달하는 절차를 찾기 어렵다.",
+    "en": "The process for transferring care records to another provider is hard to find."
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.exercise_space_hours",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운동 시설의 개방 시간이 현장 안내와 달라 헛걸음한다.",
+    "en": "Exercise facility hours differ from the posted notice so visits are wasted."
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.drinking_fountain_location",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오래 걷는 경로에서 물을 마실 수 있는 곳을 찾기 어렵다.",
+    "en": "Drinking water points are hard to find along a long walking route."
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.checkup_cost_details",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "검진 항목마다 추가 비용이 드는지 예약 전에 알기 어렵다.",
+    "en": "Extra charges for individual checkup items are unclear before booking."
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.consultation_question_notes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "진료 때 물어볼 내용을 메모해 두지 못해 돌아온 뒤 생각난다.",
+    "en": "Questions for a consultation come to mind afterwards without a prepared note."
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.care_schedule_overlap",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돌봄을 나눠 맡는 일정이 서로 달라 빈 시간을 뒤늦게 알게 된다.",
+    "en": "Conflicting care schedules reveal uncovered time slots too late."
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.care_supply_handover",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돌봄을 교대할 때 필요한 물품을 어디에 뒀는지 찾느라 시간이 든다.",
+    "en": "Finding care supplies takes time when handing over to the next helper."
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.stroller_folding_space",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "좁은 출입구에서 유모차를 접어 둘 자리가 없다.",
+    "en": "A narrow entrance has no space to fold a stroller."
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.pickup_authorisation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아이를 대신 데리러 갈 사람을 등록하는 절차가 기관마다 다르다.",
+    "en": "Registering an alternate child pickup person follows different steps at each venue."
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.pet_travel_conditions",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반려동물과 이동할 때 운송편마다 탑승 조건을 따로 확인해야 한다.",
+    "en": "Travelling with a pet requires checking different conditions for each carrier."
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.care_activity_instructions",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "함께 할 놀이의 설명이 복잡해 시작 준비에 시간이 오래 걸린다.",
+    "en": "Complicated play instructions delay starting a shared activity."
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.practice_feedback_delay",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연습한 결과에 대한 피드백이 늦어 잘못된 방법을 반복한다.",
+    "en": "Delayed feedback on practice leads to repeating the same mistake."
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.lesson_prerequisites",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "강좌에 필요한 사전 지식이 표시되지 않아 수강 수준을 고르기 어렵다.",
+    "en": "Missing prerequisites make it hard to choose the right course level."
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.study_space_noise",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공부할 수 있는 공간에 통화 소리가 계속 들려 집중이 끊긴다.",
+    "en": "Phone conversations in a study space repeatedly interrupt concentration."
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.lesson_progress_sync",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기기를 바꾸면 강의를 어디까지 들었는지 이어지지 않는다.",
+    "en": "Lesson progress is lost when switching devices."
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.practice_material_answers",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연습 문제에 풀이가 없어 틀린 이유를 확인하기 어렵다.",
+    "en": "Practice questions lack worked answers for understanding mistakes."
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.training_registration_window",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "강좌 신청 기간이 짧아 공지를 읽을 때는 이미 마감돼 있다.",
+    "en": "Course registration closes before the short application window is noticed."
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.application_status_visibility",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "신청 뒤 처리 단계를 볼 수 없어 문의를 반복하게 된다.",
+    "en": "An application has no visible progress status so follow-up enquiries are repeated."
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.document_validity_window",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "제출 서류의 유효기간이 안내되지 않아 발급 시점을 잡기 어렵다.",
+    "en": "Unstated document validity periods make the right issue date hard to choose."
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.office_counter_routing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "업무를 맡은 창구 안내가 달라 여러 창구를 오가게 된다.",
+    "en": "Conflicting counter directions send visitors between service desks."
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.renewal_reminders",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "증명서의 갱신 알림이 없어 만료된 뒤에야 알아차린다.",
+    "en": "A certificate expires unnoticed because there is no renewal reminder."
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.address_update_repetition",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이사 뒤 주소를 바꿔야 할 기관을 한 번에 확인하기 어렵다.",
+    "en": "After moving it is hard to identify every organisation that needs an address update."
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.document_upload_format",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "첨부 서류의 파일 형식이 맞지 않아 제출을 끝내지 못한다.",
+    "en": "An unsupported attachment format prevents completing a submission."
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.event_cancellation_notice",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "행사 취소 안내가 예매 화면에 반영되지 않아 현장에 가서 알게 된다.",
+    "en": "Event cancellation is missing from the booking page and only becomes clear on arrival."
+   },
+   "tags": [
+    "leisure"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.group_availability",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "함께 나갈 날짜를 정할 때 가능한 시간을 여러 번 물어봐야 한다.",
+    "en": "Choosing a group outing date requires repeatedly asking about availability."
+   },
+   "tags": [
+    "leisure"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.venue_seat_visibility",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공연 좌석에서 무대가 얼마나 가려지는지 예매 전에 알기 어렵다.",
+    "en": "Obstructions to the stage view from a seat are unclear before booking."
+   },
+   "tags": [
+    "leisure"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.walking_trail_closures",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "산책로의 폐쇄 구간이 지도에 표시되지 않아 돌아서야 한다.",
+    "en": "Unmarked walking trail closures on the map force a return trip."
+   },
+   "tags": [
+    "leisure"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.library_reservation_expiry",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "예약한 책을 찾아갈 수 있는 기간이 짧아 대출 기회를 놓친다.",
+    "en": "A short collection window for a reserved book causes a missed loan."
+   },
+   "tags": [
+    "leisure"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.locker_item_size",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시설의 보관함 크기가 안내되지 않아 가져온 짐을 넣지 못한다.",
+    "en": "Unlisted locker dimensions leave bags too large to store."
+   },
+   "tags": [
+    "leisure"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.clothing_care_symbols",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "옷의 세탁 기호를 읽기 어려워 세탁 방법을 고르기 어렵다.",
+    "en": "Unclear clothing care symbols make choosing a wash method difficult."
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.charger_compatibility",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "충전 단자의 모양이 비슷해 맞는 충전선을 고르기 어렵다.",
+    "en": "Similar charging connectors make the compatible cable hard to identify."
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.offline_ticket_access",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "통신이 안 되는 곳에서 저장하지 않은 입장권을 열 수 없다.",
+    "en": "An unsaved entry ticket cannot be opened without a network connection."
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.manual_step_search",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물건의 설명서에서 필요한 사용 절차를 찾는 데 오래 걸린다.",
+    "en": "Finding a needed operating step in a product manual takes too long."
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.container_lid_matching",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "크기가 비슷한 용기 뚜껑이 섞여 맞는 것을 여러 번 대어 봐야 한다.",
+    "en": "Mixed lids of similar sizes require repeated tries to match a container."
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.battery_level_visibility",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자주 쓰지 않는 기기의 충전 잔량을 몰라 필요할 때 켜지지 않는다.",
+    "en": "An occasional-use device will not start because its battery level was unknown."
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.mold_corner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "벽 모서리에 곰팡이가 다시 생겨 닦아도 금방 번진다.",
+    "en": "Mould keeps returning to a wall corner soon after cleaning."
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.door_lock_battery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "현관 도어록 배터리가 예고 없이 닳아 문 앞에서 기다리게 된다.",
+    "en": "The door lock battery dies without warning and leaves the household waiting outside."
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.shared_hallway_storage",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공용 복도에 쌓인 짐 때문에 큰 물건을 옮기기 어렵다.",
+    "en": "Items piled in the shared hallway make moving large objects difficult."
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.lease_repair_responsibility",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고장이 났을 때 집주인과 세입자 중 누가 고칠지 정하기 어렵다.",
+    "en": "It is unclear whether the landlord or tenant should pay for a breakdown."
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.drain_smell",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "하수구 냄새가 올라와 환기를 해도 잘 빠지지 않는다.",
+    "en": "Drain odours rise into the room and linger even with ventilation."
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.bulk_waste_pickup",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "큰 가구를 버리려면 수거 신청 방법부터 찾아야 한다.",
+    "en": "Disposing of large furniture starts with searching for the pickup procedure."
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.thin_wall_privacy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "벽이 얇아 통화 내용이 옆집에 들릴까 신경 쓰인다.",
+    "en": "Thin walls raise worries that phone calls can be heard next door."
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.condensation_windows",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "겨울마다 창에 물방울이 맺혀 창틀이 젖는다.",
+    "en": "Condensation forms on the windows every winter and soaks the frames."
+   },
+   "tags": [
+    "housing"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.last_train_timing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "막차 시간이 일러 저녁 약속을 일찍 끝내야 한다.",
+    "en": "An early last train forces evening plans to end early."
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.taxi_unavailable_rain",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비 오는 날에는 택시를 잡기가 거의 불가능하다.",
+    "en": "Finding a taxi on rainy days is close to impossible."
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.luggage_on_bus",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "큰 짐을 들고 버스에 타면 둘 곳이 없어 눈치가 보인다.",
+    "en": "There is nowhere to put large luggage on a bus and it feels awkward."
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.road_work_detour",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도로 공사로 길이 막혀 매일 다니던 길을 돌아가야 한다.",
+    "en": "Road works block the usual route and force a daily detour."
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.fare_system_confusion",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지역마다 요금 체계가 달라 환승 요금을 예측하기 어렵다.",
+    "en": "Fare rules differ by area so transfer costs are hard to predict."
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.car_sharing_availability",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공유 차량이 필요한 시간에는 늘 근처에 남아 있지 않다.",
+    "en": "Shared cars are never nearby at the times they are needed."
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {
+    "age_min": 21
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.sidewalk_obstacles",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인도에 세워 둔 물건 때문에 걷는 길이 자주 끊긴다.",
+    "en": "Objects left on the pavement keep interrupting the walking path."
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.navigation_battery_drain",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "길 찾기 앱을 켜 두면 휴대전화 배터리가 빨리 닳는다.",
+    "en": "Keeping a navigation app open drains the phone battery quickly."
+   },
+   "tags": [
+    "mobility"
+   ],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.tool_access_rights",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "업무 도구의 사용 권한을 받는 데 며칠씩 걸린다.",
+    "en": "Getting access rights to work tools takes several days."
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.unclear_priorities",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 사람이 동시에 일을 맡겨 무엇부터 할지 정하기 어렵다.",
+    "en": "Requests from several people at once make priorities unclear."
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.overtime_notice",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "퇴근 직전에 추가 업무가 들어와 저녁 계획이 자주 틀어진다.",
+    "en": "Extra tasks arriving just before leaving often ruin evening plans."
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.meeting_notes_missing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "회의에서 정한 내용이 기록되지 않아 나중에 다시 묻게 된다.",
+    "en": "Decisions from meetings go unrecorded and have to be asked again later."
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.onboarding_gaps",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새 업무를 맡았는데 참고할 인수인계 자료가 없다.",
+    "en": "A newly assigned role comes with no handover notes to refer to."
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.remote_call_quality",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "원격 회의 중 소리가 끊겨 같은 말을 여러 번 반복한다.",
+    "en": "Dropping audio in remote meetings forces repeating the same points."
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.workspace_temperature",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사무 공간의 냉난방 온도가 맞지 않아 일에 집중하기 어렵다.",
+    "en": "Unsuitable heating or cooling in the workspace makes focus difficult."
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.approval_bottleneck",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "결재가 한 사람에게 몰려 일이 멈춰 있다.",
+    "en": "Approvals pile up with one person and work stalls."
+   },
+   "tags": [
+    "work"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.small_recurring_fees",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소액 수수료가 여러 곳에서 빠져나가 합계를 모른다.",
+    "en": "Small fees are deducted in several places and the total is unknown."
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.budget_category_overlap",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가계부 항목이 겹쳐 어디에 얼마를 썼는지 정리가 안 된다.",
+    "en": "Overlapping budget categories make spending hard to sort out."
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.sudden_large_expense",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "갑자기 큰 지출이 생기면 다른 계획이 모두 밀린다.",
+    "en": "A sudden large expense pushes back every other plan."
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.loan_terms_jargon",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대출 약관의 용어가 어려워 조건을 비교하기 힘들다.",
+    "en": "Jargon in loan terms makes comparing offers hard."
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.refund_card_delay",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카드 취소 금액이 언제 돌아오는지 알 수 없다.",
+    "en": "It is unclear when a cancelled card payment will be returned."
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.allowance_runs_out",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "용돈이 월말 전에 바닥나 친구와의 약속을 미룬다.",
+    "en": "Pocket money runs out before the month ends and plans with friends get postponed."
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.insurance_coverage_unclear",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보험이 어디까지 보장하는지 막상 필요할 때 확인하기 어렵다.",
+    "en": "What the insurance actually covers is hard to confirm when it is needed."
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.price_change_unnoticed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자주 사는 물건 값이 조금씩 올라도 알아차리지 못한다.",
+    "en": "Gradual price rises on regular purchases go unnoticed."
+   },
+   "tags": [
+    "money"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.posture_desk_pain",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오래 앉아 있으면 허리와 목이 뻐근해진다.",
+    "en": "Sitting for long periods leaves the back and neck stiff."
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.eye_strain_screens",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화면을 오래 보면 눈이 쉽게 피로해진다.",
+    "en": "Long screen sessions tire the eyes quickly."
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.irregular_meals",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일정이 들쭉날쭉해 식사 시간을 지키기 어렵다.",
+    "en": "An irregular schedule makes regular mealtimes hard to keep."
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.clinic_booking_full",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가까운 병원의 예약이 몇 주 뒤까지 차 있다.",
+    "en": "Nearby clinic appointments are booked up for weeks."
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.allergy_label_reading",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "음식 성분표의 글씨가 작아 알레르기 성분을 찾기 어렵다.",
+    "en": "Small ingredient labels make allergens hard to find."
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.seasonal_fatigue",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "계절이 바뀔 때마다 몸이 무겁고 쉽게 지친다.",
+    "en": "Every change of season brings heaviness and quick tiredness."
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.exercise_motivation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운동을 시작해도 몇 주를 넘기지 못한다.",
+    "en": "New exercise routines never last beyond a few weeks."
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.night_snacking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "늦은 밤 군것질을 줄이고 싶지만 잘 안 된다.",
+    "en": "Cutting down late-night snacking keeps failing."
+   },
+   "tags": [
+    "health"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.sick_child_workday",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아이가 갑자기 아프면 그날 일정을 모두 바꿔야 한다.",
+    "en": "A child falling ill suddenly rearranges the whole day."
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {
+    "age_min": 25,
+    "age_max": 59
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.care_paperwork",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돌봄 지원을 받으려면 준비할 서류가 너무 많다.",
+    "en": "Applying for care support requires too much paperwork."
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.pet_sitter_trust",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여행 중 반려동물을 맡길 믿을 만한 곳을 찾기 어렵다.",
+    "en": "Finding a trustworthy pet sitter for trips is hard."
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.caregiver_rest",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돌보는 사람이 쉴 수 있는 시간이 거의 없다.",
+    "en": "The person giving care has almost no time to rest."
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.after_school_gap",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교가 끝난 뒤 보호자가 올 때까지 빈 시간이 생긴다.",
+    "en": "There is a gap between the end of school and when a guardian arrives."
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.family_medicine_list",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족이 먹는 약이 많아 누가 언제 먹는지 헷갈린다.",
+    "en": "Many household medications make it confusing who takes what and when."
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.long_distance_check_in",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "멀리 사는 가족의 안부를 자주 확인하기 어렵다.",
+    "en": "Checking in on family who live far away is hard to do often."
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.care_cost_sharing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "형제자매끼리 돌봄 비용을 나누는 기준을 정하기 어렵다.",
+    "en": "Siblings struggle to agree how to split care costs."
+   },
+   "tags": [
+    "care"
+   ],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.study_plan_drift",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세운 공부 계획이 일주일을 넘기지 못하고 흐트러진다.",
+    "en": "Study plans fall apart within a week."
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.course_choice_overload",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비슷한 강좌가 너무 많아 무엇을 들을지 고르기 어렵다.",
+    "en": "Too many similar courses make choosing one hard."
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.forgetting_after_class",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배운 내용이 며칠 지나면 기억나지 않는다.",
+    "en": "What was learned is forgotten within a few days."
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.textbook_cost",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "교재 값이 비싸 필요한 책을 다 사기 어렵다.",
+    "en": "Textbooks are too expensive to buy all of them."
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.group_project_freeloading",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조별 과제에서 일이 몇 사람에게만 몰린다.",
+    "en": "Group project work falls on only a few members."
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {
+    "age_min": 13,
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.self_study_isolation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "혼자 공부하다 보면 질문할 곳이 없어 막힌다.",
+    "en": "Studying alone stalls when there is nobody to ask."
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.exam_anxiety",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시험이 다가오면 긴장해서 실력만큼 풀지 못한다.",
+    "en": "Nerves before exams lead to results below actual ability."
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.skill_progress_invisible",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "실력이 늘고 있는지 스스로 확인하기 어렵다.",
+    "en": "It is hard to tell whether skills are actually improving."
+   },
+   "tags": [
+    "learning"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.identity_check_steps",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "본인 확인 단계가 많아 간단한 신청도 오래 걸린다.",
+    "en": "Many identity checks make even simple applications slow."
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.office_hours_conflict",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "관공서 운영 시간이 근무 시간과 겹쳐 방문하기 어렵다.",
+    "en": "Public office hours overlap with working hours and make visits hard."
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.benefit_eligibility_unclear",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "받을 수 있는 지원 제도가 있는지 알기 어렵다.",
+    "en": "It is hard to know which support programmes apply."
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.form_reentry_after_error",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "입력 중 오류가 나면 처음부터 다시 써야 한다.",
+    "en": "An error during an online form forces starting over."
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.notice_by_post_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중요한 안내가 우편으로만 와서 놓치기 쉽다.",
+    "en": "Important notices arrive only by post and are easy to miss."
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.certificate_issue_cost",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "증명서를 뗄 때마다 수수료가 들어 부담된다.",
+    "en": "Fees for each certificate add up."
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.multi_agency_same_info",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기관마다 같은 정보를 따로 제출해야 한다.",
+    "en": "Every agency asks for the same information separately."
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.appointment_reschedule_hard",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "예약 날짜를 바꾸려면 전화로만 가능해 번거롭다.",
+    "en": "Changing an appointment date is only possible by phone."
+   },
+   "tags": [
+    "admin"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.weekend_crowds",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주말마다 가고 싶은 곳이 붐벼 여유롭게 즐기기 어렵다.",
+    "en": "Favourite places are crowded every weekend and hard to enjoy."
+   },
+   "tags": [
+    "leisure"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.ticket_sellout_fast",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보고 싶은 공연 표가 몇 분 만에 매진된다.",
+    "en": "Tickets for desired shows sell out within minutes."
+   },
+   "tags": [
+    "leisure"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.hobby_space_shortage",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "취미 활동을 할 공간이 집에 없다.",
+    "en": "There is no room at home for a hobby."
+   },
+   "tags": [
+    "leisure"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.leisure_cost_rising",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여가 활동 비용이 계속 올라 자주 즐기기 어렵다.",
+    "en": "Rising leisure costs make regular outings hard."
+   },
+   "tags": [
+    "leisure"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.club_schedule_mismatch",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동호회 모임 시간이 내 일정과 맞지 않는다.",
+    "en": "Club meeting times never fit the personal schedule."
+   },
+   "tags": [
+    "leisure"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.rainy_day_plans",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "날씨가 궂으면 갈 만한 실내 장소가 마땅치 않다.",
+    "en": "Bad weather leaves few good indoor places to go."
+   },
+   "tags": [
+    "leisure"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.streaming_choice_fatigue",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "볼거리가 너무 많아 고르다가 시간이 다 간다.",
+    "en": "Choosing what to watch takes up the free time itself."
+   },
+   "tags": [
+    "leisure"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.equipment_rental_scarce",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가끔 쓰는 여가 장비를 빌릴 곳이 없다.",
+    "en": "There is nowhere to rent leisure gear that is only used occasionally."
+   },
+   "tags": [
+    "leisure"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.morning_rush",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아침마다 준비할 것이 많아 늘 서두르게 된다.",
+    "en": "Mornings are always rushed by too many things to prepare."
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.household_supplies_run_out",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "생활용품이 다 떨어진 뒤에야 알게 된다.",
+    "en": "Household supplies are noticed only after they run out."
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.remote_control_lost",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "리모컨이나 열쇠를 어디에 뒀는지 자주 찾는다.",
+    "en": "Remotes and keys are frequently misplaced."
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.appliance_noise",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오래된 가전제품 소음이 신경 쓰인다.",
+    "en": "Noise from an old appliance is bothersome."
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.fridge_expiry_tracking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "냉장고 속 음식의 유통기한을 놓친다.",
+    "en": "Expiry dates of food in the fridge get missed."
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.too_many_notifications",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "휴대전화 알림이 너무 많아 중요한 것을 놓친다.",
+    "en": "So many phone notifications cause important ones to be missed."
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.chores_unequal",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집안일이 한 사람에게만 몰린다.",
+    "en": "Household chores fall on one person."
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "pain_point",
+   "option_id": "pain_point.weekend_errands_pile",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주중에 못 한 일이 주말에 몰려 쉴 틈이 없다.",
+    "en": "Errands postponed during the week pile up on weekends."
+   },
+   "tags": [
+    "daily"
+   ],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

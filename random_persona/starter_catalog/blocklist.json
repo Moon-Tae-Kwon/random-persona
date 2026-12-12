@@ -1,0 +1,21 @@
+{
+ "version": "0.1.0",
+ "description": "Blocklist that keeps real people out of the dictionary. terms = case-insensitive substrings (add your own), patterns = regular expressions, forbidden_fields = fields an option record may not have. No list of real names is shipped; instead, patterns reject the forms of expression that point at a real person.",
+ "forbidden_fields": [
+  "name",
+  "real_name",
+  "full_name",
+  "person_name",
+  "celebrity",
+  "based_on"
+ ],
+ "terms": [],
+ "patterns": [
+  "(?i)\\b(mr|mrs|ms|dr|prof|sir)\\.?\\s+[A-Z][a-z]+\\s+[A-Z][a-z]+",
+  "(?i)\\b(real|actual)\\s+person\\b",
+  "(?i)\\bbased on\\s+(the\\s+)?(life|profile)\\s+of\\b",
+  "(실존|실제)\\s*인물",
+  "(대통령|총리|회장|의원|장관|대표이사)\\s+[가-힣]{2,4}(\\s|$)",
+  "[가-힣]{2,4}\\s+(대통령|총리|회장|의원|장관)(\\s|$)"
+ ]
+}

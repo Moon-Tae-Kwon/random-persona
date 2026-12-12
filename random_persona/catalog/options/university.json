@@ -1,0 +1,329 @@
+{
+ "dimension_id": "university",
+ "options": [
+  {
+   "dimension_id": "university",
+   "option_id": "university.national_research",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "국공립 연구중심 대학(유형)",
+    "en": "Public research university (category)"
+   },
+   "tags": [
+    "public"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.national_regional",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지방 거점 국공립 대학(유형)",
+    "en": "Regional public university (category)"
+   },
+   "tags": [
+    "public"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.private_research",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사립 연구중심 대학(유형)",
+    "en": "Private research university (category)"
+   },
+   "tags": [
+    "private"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.private_teaching",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사립 교육중심 대학(유형)",
+    "en": "Private teaching-focused university (category)"
+   },
+   "tags": [
+    "private"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.liberal_arts_college",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소규모 교양 중심 대학(유형)",
+    "en": "Liberal arts college (category)"
+   },
+   "tags": [
+    "private"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.institute_of_technology",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공과 특성화 대학(유형)",
+    "en": "Institute of technology (category)"
+   },
+   "tags": [
+    "specialized"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.arts_college",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "예술 대학(유형)",
+    "en": "Arts college or conservatory (category)"
+   },
+   "tags": [
+    "specialized"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.teachers_college",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "교육 대학(유형)",
+    "en": "Teacher-training college (category)"
+   },
+   "tags": [
+    "specialized"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.medical_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "의과·보건 계열 대학(유형)",
+    "en": "Medical or health sciences university (category)"
+   },
+   "tags": [
+    "specialized"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.agricultural_college",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농업·생명 계열 대학(유형)",
+    "en": "Agricultural university (category)"
+   },
+   "tags": [
+    "specialized"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.maritime_college",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해양·수산 계열 대학(유형)",
+    "en": "Maritime university (category)"
+   },
+   "tags": [
+    "specialized"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.community_college",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전문대·커뮤니티 칼리지(유형)",
+    "en": "Community or junior college (category)"
+   },
+   "tags": [
+    "short_cycle"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.polytechnic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "폴리텍·응용과학 대학(유형)",
+    "en": "Polytechnic or university of applied sciences (category)"
+   },
+   "tags": [
+    "short_cycle"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.open_university",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "방송통신·개방 대학(유형)",
+    "en": "Open or distance university (category)"
+   },
+   "tags": [
+    "distance"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.online_university",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인 대학(유형)",
+    "en": "Online university (category)"
+   },
+   "tags": [
+    "distance"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.military_academy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사관학교·경찰 계열 대학(유형)",
+    "en": "Military or police academy (category)"
+   },
+   "tags": [
+    "specialized"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.religious_university",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "종교 재단 대학(유형)",
+    "en": "Faith-based university (category)"
+   },
+   "tags": [
+    "private"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "university",
+   "option_id": "university.overseas_branch_campus",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해외 분교 캠퍼스(유형)",
+    "en": "International branch campus (category)"
+   },
+   "tags": [
+    "private"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

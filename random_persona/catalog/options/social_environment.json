@@ -1,0 +1,701 @@
+{
+ "dimension_id": "social_environment",
+ "options": [
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.tight_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족 중심의 끈끈한 관계",
+    "en": "Close-knit family circle"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.big_extended_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "친척이 많은 대가족",
+    "en": "Large extended family"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.few_close_friends",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소수의 친한 친구",
+    "en": "A few close friends"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.wide_network",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "넓고 얕은 인맥",
+    "en": "Wide, loose network"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.school_friends",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교 친구 중심",
+    "en": "Mostly school friends"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 24
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.work_colleagues",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직장 동료 중심",
+    "en": "Mostly work colleagues"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.online_communities",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인 커뮤니티 중심",
+    "en": "Mostly online communities"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.neighborhood_ties",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이웃과 가까운 동네",
+    "en": "Close neighbourhood ties"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.religious_community",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "종교 공동체 중심",
+    "en": "Faith community"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.hobby_club",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동호회 중심",
+    "en": "Hobby club circle"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.newcomer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새로 이사 와 아는 사람이 적음",
+    "en": "Newcomer with few local contacts"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.mostly_alone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대부분 혼자 지냄",
+    "en": "Mostly on their own"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.caregiver_circle",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돌봄 대상 위주의 관계",
+    "en": "Relationships centred on those they care for"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.diaspora_community",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같은 출신지 이주민 공동체",
+    "en": "Diaspora community"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.multicultural_circle",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다문화·다국적 지인",
+    "en": "Multicultural circle"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.alumni_network",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동문 모임 중심",
+    "en": "Alumni network"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.professional_association",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직능 단체·협회 중심",
+    "en": "Professional association ties"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.sports_teammates",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운동팀 동료 중심",
+    "en": "Sports teammates"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.volunteer_group",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "봉사 모임 중심",
+    "en": "Volunteer group"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.school_parents",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자녀 친구 부모들과의 관계",
+    "en": "Other parents from their children's school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25,
+    "age_max": 60
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.gaming_friends",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "함께 게임하는 친구들",
+    "en": "Gaming friends"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.study_group",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스터디 모임",
+    "en": "Study group"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.housemates",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "함께 사는 룸메이트",
+    "en": "Housemates"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.faraway_old_friends",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "멀리 떨어져 사는 오랜 친구들",
+    "en": "Old friends who live far away"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.regular_shopkeepers",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "단골 가게 사람들과 친함",
+    "en": "Friendly with regular shopkeepers"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.community_centre",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동네 주민센터·복지관 모임",
+    "en": "Community centre groups"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.residents_association",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아파트 주민 모임",
+    "en": "Residents' association"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.coworking_neighbours",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공유 사무실 이웃",
+    "en": "Co-working space neighbours"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.trusted_mentor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "믿고 따르는 멘토가 있음",
+    "en": "Has a trusted mentor"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.pen_pals",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "편지로 사귄 친구",
+    "en": "Pen pals"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.siblings_closest",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "형제자매와 가장 가까움",
+    "en": "Closest to siblings"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.small_quiet_household",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족이 적고 조용한 집",
+    "en": "Small, quiet household"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.frequent_mover",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자주 이사해 관계가 자주 바뀜",
+    "en": "Moves often, so circles keep changing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.small_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "서로 다 아는 작은 마을",
+    "en": "Small village where everyone knows each other"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.anonymous_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이웃을 거의 모르는 도시 생활",
+    "en": "City life without knowing the neighbours"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.mutual_support_group",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "서로 돕는 자조 모임",
+    "en": "Mutual support group"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.shared_studio",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "예술가 공동 작업실 동료",
+    "en": "Shared studio artists"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.tutoring_friends",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학원에서 사귄 친구들",
+    "en": "Mostly friends from tutoring classes"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.dog_walking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반려동물 산책 모임",
+    "en": "Dog-walking acquaintances"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "social_environment",
+   "option_id": "social_environment.family_business",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족 사업으로 얽힌 관계",
+    "en": "Ties through a family business"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "random-persona"
+version = "0.2.0"
+description = "Draw random fictional personas from a 66-dimension attribute dictionary - library, CLI, MCP server and Claude Code plugin. Standard library only."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+license = { text = "MIT" }
+authors = [{ name = "Moon-Tae-Kwon" }]
+keywords = ["persona", "random", "diversity", "user-research", "llm", "agents", "mcp", "claude-code"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/Moon-Tae-Kwon/random-persona"
+Issues = "https://github.com/Moon-Tae-Kwon/random-persona/issues"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+random-persona = "random_persona.cli:main"
+
+[tool.setuptools]
+packages = ["random_persona"]
+
+[tool.setuptools.package-data]
+random_persona = [
+    "schema/*.json",
+    "catalog/*.json", "catalog/options/*.json",
+    "starter_catalog/*.json", "starter_catalog/options/*.json",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

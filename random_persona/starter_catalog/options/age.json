@@ -1,0 +1,120 @@
+{
+ "dimension_id": "age",
+ "options": [
+  {
+   "dimension_id": "age",
+   "option_id": "age.b07_12",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "7~12세",
+    "en": "Age 7-12"
+   },
+   "tags": [
+    "band",
+    "child"
+   ],
+   "applicability_rules": {},
+   "range": {
+    "min": 7,
+    "max": 12
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "age",
+   "option_id": "age.b13_18",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "13~18세",
+    "en": "Age 13-18"
+   },
+   "tags": [
+    "band",
+    "teen"
+   ],
+   "applicability_rules": {},
+   "range": {
+    "min": 13,
+    "max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "age",
+   "option_id": "age.b19_34",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "19~34세",
+    "en": "Age 19-34"
+   },
+   "tags": [
+    "band",
+    "adult"
+   ],
+   "applicability_rules": {},
+   "range": {
+    "min": 19,
+    "max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "age",
+   "option_id": "age.b35_59",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "35~59세",
+    "en": "Age 35-59"
+   },
+   "tags": [
+    "band",
+    "adult"
+   ],
+   "applicability_rules": {},
+   "range": {
+    "min": 35,
+    "max": 59
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "age",
+   "option_id": "age.b60_90",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "60~90세",
+    "en": "Age 60-90"
+   },
+   "tags": [
+    "band",
+    "senior"
+   ],
+   "applicability_rules": {},
+   "range": {
+    "min": 60,
+    "max": 90
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

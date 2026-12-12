@@ -1,0 +1,1757 @@
+{
+ "dimension_id": "life_goal",
+ "options": [
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.do_well_at_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교생활을 잘 해내기",
+    "en": "Do well at school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.make_good_friends",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "좋은 친구 사귀기",
+    "en": "Make good friends"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 24
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.get_into_desired_school",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "원하는 학교에 진학하기",
+    "en": "Get into the school they want"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "age_max": 24
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.find_what_i_like",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "좋아하는 일 찾기",
+    "en": "Find out what they love"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.first_job",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "첫 일자리 구하기",
+    "en": "Land a first job"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.stable_job",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "안정적인 일자리 얻기",
+    "en": "Get a stable job"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 59
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.career_growth",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직장에서 성장하기",
+    "en": "Grow in their career"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 59
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.change_career",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 일로 전환하기",
+    "en": "Switch to a different line of work"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.start_business",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "내 사업 시작하기",
+    "en": "Start their own business"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.grow_business",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운영 중인 일을 키우기",
+    "en": "Grow the business they run"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22,
+    "requires_tags": {
+     "employment_type": [
+      "owner"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.buy_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "내 집 마련하기",
+    "en": "Buy a home"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.pay_off_debt",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "빚 갚기",
+    "en": "Pay off debt"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.build_savings",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비상금 모으기",
+    "en": "Build up savings"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.raise_children_well",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아이를 잘 키우기",
+    "en": "Raise children well"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.care_for_parents",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부모님 잘 모시기",
+    "en": "Take good care of parents"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30,
+    "age_max": 74
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.find_partner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마음 맞는 짝 찾기",
+    "en": "Find a partner"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.get_healthier",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "건강 되찾기",
+    "en": "Get healthier"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.stay_independent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스스로 생활을 유지하기",
+    "en": "Stay independent in daily life"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 60
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.learn_language",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새 언어 익히기",
+    "en": "Learn a new language"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.master_skill",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한 가지 기술을 깊이 익히기",
+    "en": "Master one skill"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.finish_degree",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학위 마치기",
+    "en": "Finish a degree"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "requires_tags": {
+     "education_stage": [
+      "in_progress"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.travel_more",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "더 많은 곳을 다녀 보기",
+    "en": "See more places"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.move_abroad",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 나라에서 살아 보기",
+    "en": "Live in another country"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.return_hometown",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고향으로 돌아가기",
+    "en": "Move back to their hometown"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.publish_work",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "작품을 세상에 내놓기",
+    "en": "Publish their own work"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.win_competition",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대회에서 좋은 성적 내기",
+    "en": "Do well in a competition"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.help_community",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지역 사회에 보탬 되기",
+    "en": "Contribute to the community"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.more_family_time",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족과 더 많은 시간 보내기",
+    "en": "Spend more time with family"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.slow_down",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "삶의 속도 늦추기",
+    "en": "Slow life down"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.retire_comfortably",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "편안한 은퇴 준비하기",
+    "en": "Prepare a comfortable retirement"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 40
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.pass_on_knowledge",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아는 것을 물려주기",
+    "en": "Pass on what they know"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 45
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.keep_pet_happy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반려동물과 오래 함께하기",
+    "en": "Give a pet a long happy life"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.household_emergency_plan",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집에서 긴급 상황이 생겼을 때의 대처 순서 정해 두기",
+    "en": "Establish a household emergency response plan"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.reduce_disposable_use",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일회용품 사용 줄이기",
+    "en": "Reduce disposable product use"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.record_personal_memories",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "나중에 돌아볼 생활 기록 남기기",
+    "en": "Keep a personal record to revisit later"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.preserve_family_photos",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오래된 가족 사진을 보존 가능한 형태로 정리하기",
+    "en": "Preserve old family photos in a lasting format"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.agree_household_tasks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "함께 사는 사람들과 집안일 분담 합의하기",
+    "en": "Agree on sharing household tasks with housemates"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.regular_rest_day",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일정에 쉬는 날을 정기적으로 확보하기",
+    "en": "Reserve regular days off in the schedule"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.finish_abandoned_project",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중간에 멈춘 개인 프로젝트 마무리하기",
+    "en": "Complete an unfinished personal project"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.protect_personal_data",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "내 개인정보가 공개되는 범위 줄이기",
+    "en": "Limit public exposure of personal information"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.organise_important_documents",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중요 서류를 필요할 때 바로 찾을 수 있게 보관하기",
+    "en": "Keep important documents ready to retrieve"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.prepare_move_checklist",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이사 준비를 빠뜨림 없이 끝내기",
+    "en": "Complete preparations for moving without omissions"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.reduce_unused_purchases",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사 놓고 쓰지 않는 물건 줄이기",
+    "en": "Reduce purchases that go unused"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.maintain_borrowing_records",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "빌리고 빌려준 물건을 약속한 때 돌려주고 받기",
+    "en": "Return and recover borrowed items on agreed dates"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.resolve_old_disagreement",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오래 미뤄 둔 의견 차이를 대화로 풀기",
+    "en": "Resolve a longstanding disagreement through conversation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.set_contact_boundaries",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연락받을 수 있는 시간의 경계 정하기",
+    "en": "Set boundaries on times for receiving messages"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.communicate_needs",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도움이 필요한 일을 구체적으로 말하기",
+    "en": "Express specific needs when asking for help"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.make_room_for_play",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성과를 따지지 않고 노는 시간 갖기",
+    "en": "Make time for play without performance goals"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.keep_small_promises",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일상의 작은 약속을 꾸준히 지키기",
+    "en": "Follow through on small everyday promises"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.complete_reading_list",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미뤄 둔 책 목록 끝까지 읽기",
+    "en": "Finish a postponed reading list"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.connect_with_local_culture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사는 곳의 문화 활동에 정기적으로 참여하기",
+    "en": "Take part regularly in local cultural activities"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.choose_personal_priorities",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "내 시간을 어디에 쓸지 우선순위 정하기",
+    "en": "Choose priorities for how to spend personal time"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.extend_possession_lifespan",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쓰던 물건을 관리해 오래 사용하기",
+    "en": "Extend the useful life of possessions through upkeep"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.lower_household_energy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집에서 쓰는 에너지 줄이기",
+    "en": "Reduce household energy use"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.keep_digital_backup",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중요한 디지털 자료의 복구 가능한 사본 유지하기",
+    "en": "Maintain recoverable copies of important digital files"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.document_shared_agreements",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "함께 정한 약속을 기록해 오해 줄이기",
+    "en": "Record shared agreements to reduce misunderstandings"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.reconnect_old_friend",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연락이 뜸해진 친구와 다시 연락하기",
+    "en": "Reconnect with an old friend"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.mark_personal_milestones",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지나치기 쉬운 개인의 성취를 기념하기",
+    "en": "Mark personal milestones that might otherwise pass unnoticed"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.practice_considered_refusal",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "감당하기 어려운 부탁을 정중하게 거절하기",
+    "en": "Decline requests that exceed personal capacity politely"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.make_accessible_gatherings",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모임을 준비할 때 참여에 필요한 조건을 먼저 확인하기",
+    "en": "Check participation needs when arranging gatherings"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.4",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.get_driving_licence",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운전면허 따기",
+    "en": "Get a driving licence"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.live_independently_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "처음으로 혼자 살아 보기",
+    "en": "Live on their own for the first time"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 39
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.pass_certification",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "목표한 자격시험에 합격하기",
+    "en": "Pass a target certification exam"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.build_portfolio",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "작업물을 모아 포트폴리오 만들기",
+    "en": "Build a portfolio of their work"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.run_full_course",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장거리 달리기 대회를 완주하기",
+    "en": "Finish a long-distance running event"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.learn_to_swim",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수영을 제대로 배우기",
+    "en": "Learn to swim properly"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.read_hundred_books",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한 해에 책 백 권 읽어 보기",
+    "en": "Read a hundred books in one year"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.cook_family_recipes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집안 대대로 내려온 요리를 배워 두기",
+    "en": "Learn the dishes passed down in the family"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.plant_garden",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "작은 텃밭을 꾸려 직접 길러 먹기",
+    "en": "Grow their own food in a small garden plot"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.own_workshop",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "나만의 작업 공간 갖기",
+    "en": "Have a workspace of their own"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.get_promoted",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "맡은 분야에서 승진하기",
+    "en": "Earn a promotion in their field"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22,
+    "age_max": 64
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.become_expert_reference",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동료들이 찾아와 묻는 전문가 되기",
+    "en": "Become the expert colleagues come to for advice"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.mentor_newcomer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "후배 한 명을 꾸준히 이끌어 주기",
+    "en": "Mentor a newcomer steadily"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.work_shorter_hours",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "근무 시간을 줄여 여유 만들기",
+    "en": "Cut working hours to gain breathing room"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.side_income",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "본업 외에 작은 부수입 만들기",
+    "en": "Create a small side income"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.financial_independence",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부모에게서 경제적으로 독립하기",
+    "en": "Become financially independent from parents"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 39
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.emergency_fund_six_months",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여섯 달 생활비를 비상금으로 모으기",
+    "en": "Save six months of living costs"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.invest_regularly",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "매달 꾸준히 투자하는 습관 들이기",
+    "en": "Build a habit of investing monthly"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.renovate_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "살고 있는 집을 원하는 모습으로 고치기",
+    "en": "Renovate their home the way they want"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.move_to_nature",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자연 가까운 곳으로 거처 옮기기",
+    "en": "Move somewhere closer to nature"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.quit_smoking_habit",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오래된 나쁜 습관 하나 끊기",
+    "en": "Break one long-standing bad habit"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.regular_sleep",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "규칙적인 수면 습관 되찾기",
+    "en": "Regain a regular sleep routine"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.lose_stress_weight",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몸을 가볍게 만들어 체력 키우기",
+    "en": "Get lighter and build stamina"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.annual_checkup_routine",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해마다 건강검진을 빠짐없이 받기",
+    "en": "Never miss an annual health checkup"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.family_trip_yearly",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해마다 가족 여행 한 번 다녀오기",
+    "en": "Take one family trip every year"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.host_family_gathering",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족이 모이는 자리를 직접 마련하기",
+    "en": "Host family gatherings themselves"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.teach_child_skill",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아이에게 평생 쓸 기술 하나 가르치기",
+    "en": "Teach a child a lifelong skill"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 28
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.volunteer_regularly",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정기적으로 봉사 활동하기",
+    "en": "Volunteer on a regular basis"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.start_local_group",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동네 모임을 하나 만들어 이끌기",
+    "en": "Start and lead a neighbourhood group"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.write_memoir",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "살아온 이야기를 글로 남기기",
+    "en": "Write down their life story"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 50
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.learn_instrument_late",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "늦었지만 악기 하나 배우기",
+    "en": "Take up an instrument later in life"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 40
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.make_school_team",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교 대표 팀에 들어가기",
+    "en": "Make the school team"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.make_parents_proud",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족에게 성장한 모습 보여 주기",
+    "en": "Show their family how much they have grown"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 24
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.choose_major_confidently",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "확신을 갖고 전공 고르기",
+    "en": "Choose a field of study with confidence"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 15,
+    "age_max": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.study_abroad_goal",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해외에서 공부해 보기",
+    "en": "Study abroad for a while"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 15,
+    "age_max": 34
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.second_act_career",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "은퇴 뒤 새로운 일 시작하기",
+    "en": "Begin a new line of work after retiring"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 55
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.digital_skills_catch_up",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새로운 디지털 도구를 익혀 혼자 해결하기",
+    "en": "Learn new digital tools to manage things alone"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 45
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.reunite_relatives",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연락이 끊긴 친척과 다시 이어지기",
+    "en": "Reconnect with relatives they lost touch with"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.earn_respect_at_work",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일터에서 실력으로 인정받기",
+    "en": "Earn recognition at work through skill"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_goal",
+   "option_id": "life_goal.live_debt_free",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "빚 없이 사는 삶 유지하기",
+    "en": "Keep living free of debt"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

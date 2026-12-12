@@ -1,0 +1,9 @@
+{
+ "dictionary_version": "0.2.0",
+ "schema_version": "1",
+ "locales": [
+  "ko",
+  "en"
+ ],
+ "notice": "Dictionary for assembling fictional personas. It does not model real population distributions and contains no real people or real personal profiles."
+}

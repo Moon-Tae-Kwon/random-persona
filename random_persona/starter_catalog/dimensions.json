@@ -1,0 +1,169 @@
+{
+ "groups": [
+  {
+   "group_id": "basics",
+   "labels_by_locale": {
+    "ko": "기본",
+    "en": "Basics"
+   }
+  },
+  {
+   "group_id": "life",
+   "labels_by_locale": {
+    "ko": "생활",
+    "en": "Life"
+   }
+  },
+  {
+   "group_id": "mind",
+   "labels_by_locale": {
+    "ko": "생각",
+    "en": "Mind"
+   }
+  }
+ ],
+ "dimensions": [
+  {
+   "dimension_id": "age",
+   "group_id": "basics",
+   "labels_by_locale": {
+    "ko": "나이",
+    "en": "Age"
+   },
+   "value_type": "range",
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 0,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true,
+   "range": {
+    "min": 7,
+    "max": 90
+   }
+  },
+  {
+   "dimension_id": "living_environment",
+   "group_id": "basics",
+   "labels_by_locale": {
+    "ko": "거주 환경",
+    "en": "Living environment"
+   },
+   "value_type": "categorical",
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 10,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "job_family",
+   "group_id": "basics",
+   "labels_by_locale": {
+    "ko": "직군",
+    "en": "Job family"
+   },
+   "value_type": "categorical",
+   "parent_dimension": null,
+   "nullable": true,
+   "null_weight": 0.1,
+   "sampling_order": 20,
+   "prompt_priority": 1,
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "daily_pattern",
+   "group_id": "life",
+   "labels_by_locale": {
+    "ko": "일과 패턴",
+    "en": "Daily pattern"
+   },
+   "value_type": "categorical",
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 30,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "hobby",
+   "group_id": "life",
+   "labels_by_locale": {
+    "ko": "취미",
+    "en": "Hobby"
+   },
+   "value_type": "categorical",
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 40,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "group_id": "mind",
+   "labels_by_locale": {
+    "ko": "디지털 숙련도",
+    "en": "Digital proficiency"
+   },
+   "value_type": "categorical",
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 50,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "thinking_style",
+   "group_id": "mind",
+   "labels_by_locale": {
+    "ko": "사고 스타일",
+    "en": "Thinking style"
+   },
+   "value_type": "categorical",
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 60,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  },
+  {
+   "dimension_id": "value_priority",
+   "group_id": "mind",
+   "labels_by_locale": {
+    "ko": "가치 우선순위",
+    "en": "Value priority"
+   },
+   "value_type": "categorical",
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 70,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.1.0",
+   "active": true
+  }
+ ]
+}

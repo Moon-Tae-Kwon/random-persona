@@ -1,0 +1,95 @@
+{
+ "dimension_id": "living_environment",
+ "options": [
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.big_city",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대도시 도심",
+    "en": "Big-city centre"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.suburb",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도시 외곽 주거지",
+    "en": "Suburb"
+   },
+   "tags": [
+    "urban"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.small_town",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소도시",
+    "en": "Small town"
+   },
+   "tags": [
+    "town"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.rural_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농촌 마을",
+    "en": "Rural village"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "living_environment",
+   "option_id": "living_environment.coastal_village",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바닷가 마을",
+    "en": "Coastal village"
+   },
+   "tags": [
+    "rural"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

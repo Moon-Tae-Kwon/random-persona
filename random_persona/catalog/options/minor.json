@@ -1,0 +1,1605 @@
+{
+ "dimension_id": "minor",
+ "options": [
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.second_language",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "제2외국어",
+    "en": "Second foreign language"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.statistics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "통계",
+    "en": "Statistics"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.programming",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "프로그래밍",
+    "en": "Programming"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.data_analysis",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "데이터 분석",
+    "en": "Data analysis"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.business_basics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "경영 기초",
+    "en": "Business fundamentals"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.entrepreneurship",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "창업학",
+    "en": "Entrepreneurship"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.psychology",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "심리학",
+    "en": "Psychology"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.philosophy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "철학",
+    "en": "Philosophy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.design_thinking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "디자인 사고",
+    "en": "Design thinking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.visual_design",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시각 디자인",
+    "en": "Visual design"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.creative_writing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "문예 창작",
+    "en": "Creative writing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.media_production",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영상 제작",
+    "en": "Media production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.music_performance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "음악 연주",
+    "en": "Music performance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.education_studies",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "교직 과정",
+    "en": "Education studies"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.environmental_studies",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "환경학",
+    "en": "Environmental studies"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.public_policy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공공 정책",
+    "en": "Public policy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.regional_studies",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지역학",
+    "en": "Regional studies"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.gender_studies",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "젠더 연구",
+    "en": "Gender studies"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.history",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "역사",
+    "en": "History"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.economics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "경제학",
+    "en": "Economics"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.law_basics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "법학 기초",
+    "en": "Introductory law"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.health_science",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보건 과학",
+    "en": "Health science"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.sports_coaching",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스포츠 코칭",
+    "en": "Sports coaching"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.cognitive_science",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인지과학",
+    "en": "Cognitive science"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.urban_studies",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도시학",
+    "en": "Urban studies"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.accounting_basics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "회계 원리",
+    "en": "Principles of accounting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.marketing_basics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마케팅 입문",
+    "en": "Introduction to marketing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.finance_basics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "금융 기초",
+    "en": "Basics of finance"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.international_business",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "국제 경영",
+    "en": "International business"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.human_resources_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인사·조직",
+    "en": "People and organisations"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.project_management",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "프로젝트 관리",
+    "en": "Project management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.supply_logistics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물류·유통",
+    "en": "Logistics and distribution"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.real_estate_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "부동산 이해",
+    "en": "Understanding property markets"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.mathematics_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수학",
+    "en": "Mathematics"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.physics_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물리",
+    "en": "Physics"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.chemistry_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화학",
+    "en": "Chemistry"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.biology_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "생명과학",
+    "en": "Life sciences"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.earth_space",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지구·우주",
+    "en": "Earth and space"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.ecology_conservation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "생태 보전",
+    "en": "Conservation ecology"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.neuroscience_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "뇌와 행동",
+    "en": "Brain and behaviour"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.artificial_intelligence_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인공지능 응용",
+    "en": "Applied artificial intelligence"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.cybersecurity_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사이버 보안",
+    "en": "Cybersecurity"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.web_services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "웹 서비스 개발",
+    "en": "Building web services"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.digital_humanities",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "디지털 인문학",
+    "en": "Digital humanities"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.game_design",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "게임 기획",
+    "en": "Game design"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.ux_design",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사용자 경험 설계",
+    "en": "User experience design"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.interaction_design",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인터랙션 디자인",
+    "en": "Interaction design"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.illustration",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일러스트레이션",
+    "en": "Illustration"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.photography_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사진",
+    "en": "Photography"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.film_studies",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영화 이론",
+    "en": "Film theory"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.theatre_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "연극 실습",
+    "en": "Theatre practice"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.dance_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무용 실기",
+    "en": "Dance practice"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.art_history_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미술의 역사",
+    "en": "History of painting and sculpture"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.music_theory",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "음악 이론",
+    "en": "Music theory"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.sound_production",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "음향 제작",
+    "en": "Sound production"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.journalism_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "저널리즘 글쓰기",
+    "en": "Journalistic writing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.translation_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "번역 실무",
+    "en": "Translation practice"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.linguistics_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "언어의 구조",
+    "en": "Structure of language"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.ethics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "윤리학",
+    "en": "Ethics"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.logic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "논리학",
+    "en": "Logic"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.classics_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고전 읽기",
+    "en": "Reading the classics"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.archaeology_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고고 유적 탐구",
+    "en": "Archaeological fieldwork"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.cultural_heritage",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "문화유산 관리",
+    "en": "Cultural heritage management"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.museum_studies",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "박물관학",
+    "en": "Museum studies"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.international_relations_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "국제 관계",
+    "en": "Global affairs"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.development_cooperation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "국제 개발 협력",
+    "en": "International development cooperation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.human_rights",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인권",
+    "en": "Human rights"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.peace_studies",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "평화·분쟁 연구",
+    "en": "Peace and conflict studies"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.sociology_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사회학 이해",
+    "en": "Understanding society"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.anthropology_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "문화인류학",
+    "en": "Cultural anthropology"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.geography_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지리 정보",
+    "en": "Geographic information"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.demography",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인구학",
+    "en": "Population studies"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.social_welfare_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사회복지 실천",
+    "en": "Social welfare practice"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.counseling_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "상담 기초",
+    "en": "Counselling fundamentals"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.child_development_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아동 발달",
+    "en": "Child development"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.aging_studies",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고령화 연구",
+    "en": "Ageing studies"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.public_health_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공중보건",
+    "en": "Population health"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.nutrition_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "영양학",
+    "en": "Nutrition science"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.sports_medicine",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운동 처방",
+    "en": "Exercise prescription"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.outdoor_leadership",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "야외 활동 지도",
+    "en": "Outdoor leadership"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.tourism_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "관광 기획",
+    "en": "Tourism planning"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.food_culture",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "음식 문화",
+    "en": "Food culture"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.fashion_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "패션 이해",
+    "en": "Fashion studies"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.interior_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공간 연출",
+    "en": "Spatial styling"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.architecture_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "건축 이해",
+    "en": "Understanding architecture"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.sustainability",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지속가능성",
+    "en": "Sustainability"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.energy_policy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "에너지 정책",
+    "en": "Energy policy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.climate_science",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기후 과학",
+    "en": "Climate science"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.science_communication",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "과학 커뮤니케이션",
+    "en": "Science communication"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.technology_policy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기술 정책",
+    "en": "Technology policy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.intellectual_property_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지식재산 기초",
+    "en": "Intellectual property basics"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.labor_studies",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "노동학",
+    "en": "Labour studies"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.cooperative_economy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사회적 경제",
+    "en": "Social economy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.consumer_studies_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소비 생활",
+    "en": "Consumer life"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.ux_research",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사용자 조사",
+    "en": "User research"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.data_visualization",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "데이터 시각화",
+    "en": "Data visualisation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.speech_debate",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "토론과 스피치",
+    "en": "Speech and debate"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.leadership",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "리더십",
+    "en": "Leadership"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.sign_language_minor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수어",
+    "en": "Sign language"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "minor",
+   "option_id": "minor.service_learning",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "봉사 학습",
+    "en": "Service learning"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.7",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "dimension_id": "digital_proficiency",
+ "options": [
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.beginner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기본 기능만 사용",
+    "en": "Uses basic features only"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.everyday",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일상 앱을 무리 없이 사용",
+    "en": "Comfortable with everyday apps"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.advanced",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새 도구를 스스로 익힘",
+    "en": "Learns new tools independently"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "digital_proficiency",
+   "option_id": "digital_proficiency.builder",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직접 도구를 만들거나 자동화함",
+    "en": "Builds or automates own tools"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

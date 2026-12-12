@@ -1,0 +1,852 @@
+{
+ "dimension_id": "resource_constraint",
+ "options": [
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.none_major",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "큰 제약 없음",
+    "en": "No major constraint"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.tight_budget",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "예산이 빠듯함",
+    "en": "Tight budget"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.allowance_limit",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "용돈이 한정됨",
+    "en": "Limited allowance"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_credit_card",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카드·온라인 결제 수단이 없음",
+    "en": "No card or online payment method"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.limited_data",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "데이터 요금제가 작음",
+    "en": "Small mobile data plan"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.slow_internet",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인터넷이 느림",
+    "en": "Slow internet"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.old_device",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기기가 낡고 느림",
+    "en": "Old, slow device"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.small_living_space",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공간이 좁음",
+    "en": "Limited living space"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_car",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "차가 없음",
+    "en": "No car"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_quiet_place",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조용히 집중할 곳이 없음",
+    "en": "No quiet place to focus"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.limited_energy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "체력이 한정됨",
+    "en": "Limited physical energy"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_local_network",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도움 청할 지인이 없음",
+    "en": "No local support network"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.guardian_permission",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보호자 허락이 필요함",
+    "en": "Needs a guardian's permission"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.language_limit",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쓸 수 있는 언어가 제한됨",
+    "en": "Limited by the languages they know"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.limited_tools",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장비·도구가 부족함",
+    "en": "Lacks tools and equipment"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.unstable_power",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전기 공급이 불안정함",
+    "en": "Unstable electricity"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.shared_resources",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족과 기기·공간을 나눠 씀",
+    "en": "Shares devices and space with family"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_savings_buffer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비상금이 없음",
+    "en": "No savings buffer"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.remote_location",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가까운 가게·시설이 멀리 있음",
+    "en": "Far from shops and facilities"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_computer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "컴퓨터가 없음",
+    "en": "No computer at home"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.shared_phone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "휴대전화를 가족과 함께 씀",
+    "en": "Shares a phone with family"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.public_wifi_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공공 와이파이에 의존",
+    "en": "Relies on public wifi"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_bank_account",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "은행 계좌가 없음",
+    "en": "No bank account"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.debt_repayment",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "빚을 갚느라 여유가 없음",
+    "en": "Money tied up in debt repayment"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.irregular_income",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수입이 들쭉날쭉함",
+    "en": "Irregular income"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_childcare",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아이를 맡길 곳이 없음",
+    "en": "No childcare available"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 20,
+    "age_max": 55
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_storage",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물건 보관할 곳이 없음",
+    "en": "Nowhere to store things"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_kitchen",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "제대로 된 부엌이 없음",
+    "en": "No proper kitchen"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.infrequent_transit",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대중교통이 드묾",
+    "en": "Infrequent public transport"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_driving_licence",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운전면허가 없음",
+    "en": "No driving licence"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_printer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "프린터·스캐너를 쓸 수 없음",
+    "en": "No access to a printer or scanner"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.small_screen_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "작은 휴대전화 화면만 씀",
+    "en": "Only a small phone screen"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.charging_access",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "충전할 곳이 마땅치 않음",
+    "en": "Hard to find places to charge devices"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.irregular_water",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물 공급이 일정하지 않음",
+    "en": "Irregular water supply"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.poor_heating_cooling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "냉난방이 부족함",
+    "en": "Poor heating or cooling"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_outdoor_space",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바깥 놀 곳·쉴 곳이 없음",
+    "en": "No outdoor space nearby"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.document_access",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "서류·증명서 발급이 어려움",
+    "en": "Hard to obtain official documents"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.unpaid_time_off",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쉬면 수입이 끊김",
+    "en": "Losing pay whenever they take time off"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_insurance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보험이 없음",
+    "en": "No insurance cover"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.single_income",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "혼자 버는 수입에 가족이 기댐",
+    "en": "Family relies on a single income"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.student_loan",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학자금 대출 상환 중",
+    "en": "Repaying a student loan"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_advisor",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조언해 줄 사람이 없음",
+    "en": "No one to ask for advice"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.far_public_services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도서관·공공시설이 멀다",
+    "en": "Libraries and public services are far away"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.noisy_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집이 시끄러움",
+    "en": "Noisy home"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_desk",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "책상이 없음",
+    "en": "No desk of their own"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_paid_software",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "유료 프로그램을 쓸 수 없음",
+    "en": "Cannot afford paid software"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.few_learning_chances",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "배울 기회가 가까이 없음",
+    "en": "Few learning opportunities nearby"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.no_pocket_money",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "용돈이 없음",
+    "en": "No pocket money"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.seasonal_income",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "계절에 따라 수입이 끊김",
+    "en": "Income stops in the off-season"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "resource_constraint",
+   "option_id": "resource_constraint.care_costs",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돌봄 비용 부담이 큼",
+    "en": "Heavy cost of care"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.1.6",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}
