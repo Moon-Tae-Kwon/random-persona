@@ -341,8 +341,35 @@ def _check_parent(opt: dict, dim: dict, catalog: Catalog) -> list[str]:
 
 
 def age_dimension(catalog: Catalog) -> str:
-    """ID of the dimension that the age rules (age_min, age_max) and the age guards are based on."""
-    return catalog.sampling.get("age_dimension", AGE_DIMENSION)
+    """ID of the dimension that the age rules (age_min, age_max) and the age guards are based on.
+
+    Rule evaluation asks this millions of times, so the answer is remembered on the catalog object: what a dictionary
+    declares does not change once it is loaded. Catalog-like objects that cannot hold the note are simply asked again."""
+    try:
+        return catalog._age_dimension_id
+    except AttributeError:
+        pass
+    value = catalog.sampling.get("age_dimension", AGE_DIMENSION)
+    try:
+        catalog._age_dimension_id = value
+    except (AttributeError, TypeError):
+        pass
+    return value
+
+
+def declared_age_guards(catalog: Catalog):
+    """The age guards the dictionary declares (sampling.age_guards), or None when it declares none. Remembered on the
+    catalog object for the same reason as age_dimension()."""
+    try:
+        return catalog._declared_age_guards
+    except AttributeError:
+        pass
+    guards = catalog.sampling.get("age_guards")
+    try:
+        catalog._declared_age_guards = guards
+    except (AttributeError, TypeError):
+        pass
+    return guards
 
 
 def _has_age_dimension(catalog: Catalog) -> bool:

@@ -6,7 +6,7 @@ If the dictionary declares sampling.age_guards in manifest.json, the declared gu
 """
 from __future__ import annotations
 
-from .catalog import Catalog
+from .catalog import Catalog, declared_age_guards
 
 from .rules import age_dimension, age_of, rules_ok
 
@@ -121,13 +121,15 @@ def _tags(attrs: dict, dimension_id: str, catalog: Catalog) -> set[str]:
 def _hard_guards(attrs: dict, age: int | None, catalog: Catalog) -> list[str]:
     if age is None:
         return []
-    declared = catalog.sampling.get("age_guards")
+    try:
+        declared = catalog._declared_age_guards   # remembered by declared_age_guards(); read directly on this hot path
+    except AttributeError:
+        declared = declared_age_guards(catalog)
     if declared is not None:
         return _declared_guards(declared, attrs, age, catalog)
     errors = []
-    edu = _tags(attrs, "education_stage", catalog)
     if age < ADULT_AGE:
-        if edu & {"tertiary", "tertiary_completed"}:
+        if _tags(attrs, "education_stage", catalog) & {"tertiary", "tertiary_completed"}:   # looked up only when it can matter
             errors.append(f"guard: age {age} with tertiary education stage")
         for did in TERTIARY_DIMENSIONS:
             if attrs.get(did) is not None:
@@ -148,7 +150,7 @@ def _hard_guards(attrs: dict, age: int | None, catalog: Catalog) -> list[str]:
 def declared_guard_errors(attrs: dict, catalog: Catalog) -> list[str]:
     """List of violations of the age guards declared by the dictionary (sampling.age_guards).
     Always an empty list when nothing is declared (the sampler uses this while drawing)."""
-    declared = catalog.sampling.get("age_guards")
+    declared = declared_age_guards(catalog)
     age = age_of(attrs, catalog)
     return [] if declared is None or age is None else _declared_guards(declared, attrs, age, catalog)
 

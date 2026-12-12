@@ -22,7 +22,7 @@ from .policy import SamplingPolicy
 from .render import render_text
 from .sampler import SamplingError, meaningful_relaxations, sample_cohort
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 __all__ = [
     "Catalog", "CatalogError", "Issue", "SamplingError", "SamplingPolicy", "check_constraints", "default_locale", "draw",
     "load_catalog", "meaningful_relaxations", "panelists", "persona_card", "render_agent_prompt", "render_lens",

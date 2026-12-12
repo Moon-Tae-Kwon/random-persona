@@ -29,7 +29,7 @@ test('the package exports the documented names', () => {
     'panelists', 'personaCard', 'renderAgentPrompt', 'defaultLocale', 'meaningfulRelaxations']) {
     assert.equal(typeof api[name], 'function', name);
   }
-  assert.equal(api.VERSION, '0.2.0');
+  assert.equal(api.VERSION, '0.2.1');
   const pkg = JSON.parse(fs.readFileSync(path.join(REPO, 'package.json'), 'utf8'));
   assert.equal(pkg.version, api.VERSION);
   assert.equal(pkg.dependencies, undefined);
@@ -143,7 +143,7 @@ test('defaultLocale()', () => {
 });
 
 test('CLI: version, usage errors, Python-only commands', () => {
-  assert.deepEqual(runCli(['--version']), { code: 0, stdout: 'random-persona 0.2.0\n', stderr: '' });
+  assert.deepEqual(runCli(['--version']), { code: 0, stdout: 'random-persona 0.2.1\n', stderr: '' });
   assert.equal(runCli([]).code, 2);
   assert.equal(runCli(['nonsense']).code, 2);
   assert.equal(runCli(['sample', '--locale', 'fr']).code, 2);

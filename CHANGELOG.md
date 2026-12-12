@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1
+
+- Engine: rule evaluation no longer re-reads the dictionary's declarations on every call, and the education-stage
+  guard is looked up only for ages where it can apply. Same results, less CPU (about 5% on a rule-heavy workload).
+- Panel: panelists answer in the language of the topic.
+
 ## 0.2.0 - first public release
 
 - Engine: random persona sampler with applicability rules, cohort diversity, history-aware exploration and a

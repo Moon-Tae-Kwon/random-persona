@@ -1,6 +1,6 @@
 {
   "name": "random-persona",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Draw random fictional personas from a 66-dimension attribute dictionary - a dependency-free library and CLI. The same engine as the Python package: same seed, same people.",
   "type": "module",
   "license": "MIT",

@@ -27,7 +27,7 @@ export { PyRandom } from './pyrandom.mjs';
 export { renderText } from './render.mjs';
 export { meaningfulRelaxations, normalizeSeed, sampleCohort } from './sampler.mjs';
 
-export const VERSION = '0.2.0';
+export const VERSION = '0.2.1';
 
 /** A new seed for a draw without one: 53 random bits, so it is always an exact JavaScript number. */
 function newSeed() {

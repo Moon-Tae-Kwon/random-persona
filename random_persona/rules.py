@@ -7,7 +7,11 @@ NULL_LABEL = {"ko": "해당 없음", "en": "Not applicable"}
 
 
 def age_of(attributes: dict, catalog: Catalog) -> int | None:
-    value = attributes.get(age_dimension(catalog))
+    try:
+        age_id = catalog._age_dimension_id       # remembered by age_dimension(); read directly on this hot path
+    except AttributeError:
+        age_id = age_dimension(catalog)
+    value = attributes.get(age_id)
     if isinstance(value, dict) and isinstance(value.get("min"), int):
         return value["min"]
     return None
