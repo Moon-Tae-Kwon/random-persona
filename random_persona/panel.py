@@ -29,6 +29,7 @@ _TEXT = {
         "extra": [
             "Let the persona show in what each panelist notices and worries about, not in recited attributes.",
             "A panelist who has nothing at stake in the topic says so instead of inventing an opinion.",
+            "Every panelist speaks in the language of the topic, whatever languages the persona lists.",
         ],
         "dictionary": "dictionary",
     },
@@ -46,6 +47,7 @@ _TEXT = {
         "extra": [
             "페르소나는 속성을 읊는 것이 아니라 무엇을 눈여겨보고 걱정하는지에서 드러나게 한다.",
             "주제와 이해관계가 없는 패널은 의견을 지어내지 않고 없다고 말한다.",
+            "모든 패널은 페르소나의 사용 언어와 상관없이 주제가 쓰인 언어로 말한다.",
         ],
         "dictionary": "사전 버전",
     },

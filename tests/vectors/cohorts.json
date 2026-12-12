@@ -184,7 +184,7 @@
     "text": "d3d691063be7980017703eb99e778927304c8209003f179872b48128fc6224b3",
     "lens_brief": "4786b7f0f0ea2ef2c81e4dbe9e2c950777f44143ca3178d3f87c1d98f8340535",
     "lens_full": "d3ae487be34f02d8a8917a88ab1c2cd1f63d818483ccd0950179a432131c55ce",
-    "panel": "9e2473e7e8d41a1da085b019a7f0a76c063c83d89a3951fc7d253b0141743813",
+    "panel": "d0d6b3e9d37b98b2ba23b793abe7ec025e7442b6f2b83f935de1ce6fe0f4f3fa",
     "agent_prompt": "907e5e44e9aa9499f3be22448f829d31a2250be63a5eea9d3d21a919d776b8e5"
    }
   },
@@ -366,7 +366,7 @@
     "text": "c83825bd5e3501f1417b56759948ac3fe18c2043cd99ed7316a552f15df7a43f",
     "lens_brief": "20216898fe7903406e2a09b2943adb519454beee23e0c638d3ef56d894a99f41",
     "lens_full": "e9d2c71d12adfcd08db7698ce70d3f3418ef924e84792c5675b72865c054f32e",
-    "panel": "f71fadb0e51a2ae85df0398e7660464703c99cca8772565277708a7fa3b11fd4",
+    "panel": "5f89af838ebd99fc3a46434b60852573aa14ff3c90cb76f7b0d3312ee359ec29",
     "agent_prompt": "2253b0f709345ae74645938a5512102b46cea0d7d0d28c5ab06a700c233d4041"
    }
   },
@@ -554,7 +554,7 @@
     "text": "7d3376fe3a16e0d2d4626ca9a78d88e48473918a0062f5d68089310cec82129d",
     "lens_brief": "3c34afb25ba6e591c907efaa4ffe5e8669b9f7c268e355775fe30c7a4ef4963e",
     "lens_full": "97f62fe91c271ab0a827f645ad5e4b8f60112e3f5af99d436f2bd7fa30263f94",
-    "panel": "f1d21e4e24ac4e79babbcaec61e28786f3c443eb6eac04affac3936869616669",
+    "panel": "5cf63b76bb764617f07abf0eca75754bf5dec5f5b9783b272fd6e155c4aa2a12",
     "agent_prompt": "2f729032344c62a08a9665895fc6f500a685b76e2be4c883aae99aa64ca722d3"
    }
   },
@@ -745,7 +745,7 @@
     "text": "6c69ee4dec2f37d046a5e7070f6d9c3c912fc6998330767d9923be7f58d5645e",
     "lens_brief": "c01ee490f451be313f2c459bb33c3da6be60f9049ea58bb5d5ab92353306daeb",
     "lens_full": "54eead8808b6442ac5f8472b37de49d612e2206ed1ab3c970327206efa23fae3",
-    "panel": "2ba5dae43171b2d7115d3714d7d9b5a03529afde3d01cadda1ebcaff27bb4dc6",
+    "panel": "2be595c23c33ffa13a2696f5c297f9032b147343cad3ed5c19a461da83d7c169",
     "agent_prompt": "b019f0e09c71a371e332aa9a44e4b1366d7ec4dd5795c095172000dacb6d760e"
    }
   },
@@ -929,7 +929,7 @@
     "text": "c9607c155c2e2bae0f1ab0b5eaedd5de3ae04effc51cbd30ca4f7748e45230c1",
     "lens_brief": "557ed5b4c36f9890d8bdf4058c8523b125070894e21acf7eb120a016d9a994f9",
     "lens_full": "e7f90f3f73279945050e82485b2ca5d532f07ec61da4632bb31a9f1a0601229b",
-    "panel": "2a0dfe2a0432221e7ebea327bad8c6a5749a2011526234c0f6bd9a4cf732b6c5",
+    "panel": "f445ac4b254cf1cdd0038fd9697cc3ef10c72edb8fe8da788cf41f6914c21f4f",
     "agent_prompt": "32016c662d84d102beb0a441df01845f17017ed1ce033c92c2cb4d8a94720e87"
    }
   },
@@ -1110,7 +1110,7 @@
     "text": "1d5ca147d8568732042eb0cd46b2e17233e09528d0dd116e7fcd1b43e58fae8c",
     "lens_brief": "cd59e63e6e08b9fa9201d9b0ff36e685ef22ee4c9491fad9bc06cfc1b83d7a49",
     "lens_full": "327ce4a46e7ba12dfd7b15482471aaa85f59bf87c7975e09660cf66b55297fd8",
-    "panel": "a64b0a4ae83aaf60c004bf3f38a02dd3bb8c6e3c557bc731714b75e895e9034b",
+    "panel": "de3aa521224bb46bbba3bc0a739b04118875aea2d7361563a5514a818db061b4",
     "agent_prompt": "146c63cf82645ea466feaf35231c815c80526e4fa2b5991ed54c82ea584a6710"
    }
   },
@@ -1290,7 +1290,7 @@
     "text": "700896d21fac21fdc630cebbcb9f2712a71da0c859a783dceae517fdddbe7675",
     "lens_brief": "1815f4e9df6dded901cf27e3aff8999d26be90ff3390f29700e44153623e2a26",
     "lens_full": "e72d85036d0152d192f0e791b037b8b94ccc1254a668c41c9ed66c36908ef1c4",
-    "panel": "0787caee85fb0b725ed6145acf699b5599054f6eef3976e4e40ea011f487d6c1",
+    "panel": "702368a6423ed19d4fa0a2d8cf32c58cd3dd3d02a8f5e5a4a2964df5580f04ad",
     "agent_prompt": "f700f9b4377060b831bbafa3f02241f5f4b31f8b4e5d27d0c8fbfbf69b70902b"
    }
   },
@@ -1476,7 +1476,7 @@
     "text": "144b5f43de30ec5f843686e4a9fe2b61e7b7a5ad31af136735ea81c22b503e88",
     "lens_brief": "7858437b87b235873797265783d089a574d4170cc6ad09e0114607a00f2d9e5c",
     "lens_full": "8e78492ede09775333b9ac468fc7b99e763582ff327459f10abd5f3301e019ce",
-    "panel": "b14dc2d8f40cf883a948e9c2fb316db86db633f72ef0e3ed3cb407a602a38328",
+    "panel": "dfa1f03739035ff266c51ec6558d935c1e01c974bc336fb5238f38c520eba034",
     "agent_prompt": "4cc9042840b578420cf3cfcb014f5c09a97b5d60726c73ee7c790167c2d493fb"
    }
   },
@@ -1658,7 +1658,7 @@
     "text": "bd04e27f1fd64154e8f623ab6baac596e3aefb0cad5684db48d6c47aa51ca80a",
     "lens_brief": "ffec7e6e0c3330007fcbe78e858a5dd6226ed6ae80664051ab9a469794b75037",
     "lens_full": "f087379cf95ab6fcbe946db3cc1d49bef0bf48c4f1586b17e759f7d62c063fc1",
-    "panel": "287e5759b7b720e24cfff3ed110e9674db0a4a5b83f8291ebfe4dac7a88ba7d6",
+    "panel": "b2d7660f98a9facb522662ce2ce87f87a0d22002a87c05a187b66d85a64e1823",
     "agent_prompt": "5f9356b8fae30da52fe65ae30f71992ef314e4ebb7822979f2b1e060e7ef7e8f"
    }
   },
@@ -1841,7 +1841,7 @@
     "text": "d848be35f82aade853b2ef900f34b9532d51a27f83389cf7eda477f57f766160",
     "lens_brief": "8412580533a8f3cebfe1067841706d2eb83c0c08759f7c66ae38f09880fcb6d2",
     "lens_full": "00d865df61a44aad2cf22250fcb73e18c726c4f9f70cb2cc7d5ad7c8a5a987cb",
-    "panel": "336f72a6e456d0746de397e6e40ea6f834329c207b24d2c10a1950c733ab95ee",
+    "panel": "d497b4efac33505f9a1cf96594ca9cbd1d5281783bf0fde7028823221066ef16",
     "agent_prompt": "63d2489a2adf43c3d921922f47fa9d227c96e5d5bd73e78071c34bc1b88ec232"
    }
   },
@@ -2032,7 +2032,7 @@
     "text": "0a3a9e53860caa0890e56356d870a31b3d24105a66a387c73d16a45c4c0611f5",
     "lens_brief": "41724b8201fbde25e734704419ed8c1a361c8f809465d6b8fb65d3e1a09e835e",
     "lens_full": "2dbe4f93deb2cd07ab96d91ccee37857e71c9eb7d7393cf519433795b3e9dba5",
-    "panel": "3cb5d37b1a1c0954945ce52c77c139d6e7f4ccd79cf3633ab4c27c2458f2ce37",
+    "panel": "b30fd4036ad09057e45cea310db46520a9d8ef138a1658ba3b45714be0688384",
     "agent_prompt": "559a3c5174a55e4b64af229fcb9254ae40b87326110b1831e8680590a345e43c"
    }
   },
@@ -2216,7 +2216,7 @@
     "text": "27cc884c5865ab5fb0fb34b736d309c41bcb26678586ff711724c54ce0d1477f",
     "lens_brief": "27d45466bb5b1fc6da26bdd206908229be10e21f6098c17afba5d43896473320",
     "lens_full": "bf61746c0cac6fa09b2b3bb00b18827c4958f2b12d54bd8267585f68b21521c2",
-    "panel": "2fc0082f77f9fd84db7eb213fc604a115b61f728309f8b6e03e9df3bf46f0fc6",
+    "panel": "faeadcbe1241213a69ff92cd8d5d06b436e37269a4287fbb9893643e767ac228",
     "agent_prompt": "e93ff2b67fb98fc29379da94f8309fdd4c3dc60840b9b9301cb28d5706533222"
    }
   },
@@ -2397,7 +2397,7 @@
     "text": "c4a0237ded9e23cc44566bead013e689f8a71734d3cdf1e588495cc7090ffe2a",
     "lens_brief": "35628f3467216f73992aec973d339b371892612d879b71beb6b55ff46f21a6cc",
     "lens_full": "2107c83c1e493c15d76998bb8828edc19b7270995c071f16d8a843c19518add7",
-    "panel": "11d6c415077b258a3f40be9b838f6dc746a1590d8997c3669089a8032b1b7c80",
+    "panel": "e2cc6179364de03b2e74c8c1f3ba5f21b1cf4fee8b67b747294b7cfb35a7f91d",
     "agent_prompt": "dbf1bb70e2090ec40d7c912559c59b1b7117b737e30be590ac6e0b145a63e667"
    }
   },
@@ -2582,7 +2582,7 @@
     "text": "8a6c06f62c20c25996cfcde756aa9881e96357deea84a787c64a359f8e353955",
     "lens_brief": "7598215d02c4f31a1bd3bd3870d85efc421fe0a51f54e19ff1c5bbe4a9f3d90b",
     "lens_full": "9d05f2f323e82556d557425fb4fa3b5b1824d7f81ffd427f8abbe20ea6d2a22a",
-    "panel": "f60e47c5560534739daf1d9dccad290f1826994e69326ae60b6bd10a2e9b33a5",
+    "panel": "1ba5273f7351ff016c95de0fc563a4af7f7989e9fd6eed088ba8fff5d3b85173",
     "agent_prompt": "d88be8fa11fb70634bfe2f4a090ee552aff7c9cefc807b972af17fb6f3ee7e64"
    }
   },
@@ -2641,7 +2641,7 @@
     "text": "fb7a776bfdb5bfa7e6e67b5fdc1fb8d51c91cb53d98764644759c2b20224e6cf",
     "lens_brief": "e4f81aed172833dd064fe0b71ab0f6e6d0eeece122560538edcf867ac175d20f",
     "lens_full": "e4f81aed172833dd064fe0b71ab0f6e6d0eeece122560538edcf867ac175d20f",
-    "panel": "d3dbf04495305be14987608525212a5b463bec2a27551cc850922a85b87ca10e",
+    "panel": "96dba383e22098296d95a5b072270e8d02421ddfc3e5a035b61cfc5e968939e2",
     "agent_prompt": "74e8eb04ea9728cedf178f1d99bcb5f7a25ed5655fa5ee6679794b11fd586d7e"
    }
   },
@@ -2700,7 +2700,7 @@
     "text": "809e8daae471e240422c3fd030db922ab2e7fb0826ea83d98c7929fb3951e8eb",
     "lens_brief": "a850be9dae20fa54b4334b4bc628bdf8e84a0ef94d5eafa98cf58d9af1cf2a72",
     "lens_full": "a850be9dae20fa54b4334b4bc628bdf8e84a0ef94d5eafa98cf58d9af1cf2a72",
-    "panel": "deacc654dd1b50e8754b18c0dc925f39259985b307fbdfb46427e66e83129bdb",
+    "panel": "b7bc0c9190b89c4ec11a8f5120fbbc899cd39db627ffada37808e382249230de",
     "agent_prompt": "5bdb23aa22031e4914d807995f4161e2a187aba16dcc7560f705724ea25d9827"
    }
   },
@@ -2761,7 +2761,7 @@
     "text": "04a3780b97fa315b54baef862e388739e9d617abd591470e7e103758b710f9bd",
     "lens_brief": "26bc5dd182e238121dfd8855bc179e43b1d5a88697fb64ac6d5b7e78d5c6dd65",
     "lens_full": "26bc5dd182e238121dfd8855bc179e43b1d5a88697fb64ac6d5b7e78d5c6dd65",
-    "panel": "eae602e6b40e2bfd7543630859aef3d593d5d51e29bcfff4106a79ed746a3d4a",
+    "panel": "22fa3c7d53bac2aad2a9eb951ca0dd75ffabfea4029d21598d86cb79ed9b1de3",
     "agent_prompt": "e0088e28cccaa88aa03f8e425dd225c05d6990e23de912872ec2d0c92a7d2fe6"
    }
   },
@@ -2827,7 +2827,7 @@
     "text": "73c6f5c0674dd828bc59d83f314db6acab2c0f6e77a863e585f80a3b9e49e311",
     "lens_brief": "4dc795eacd604bb6798109cad29a68672f71e0a6486cbccbfaf9cbe7c67a18b5",
     "lens_full": "4dc795eacd604bb6798109cad29a68672f71e0a6486cbccbfaf9cbe7c67a18b5",
-    "panel": "c85b88d6aa8fa866b8b38ab80112b7cb8eecf5babed1a4ba75c359c03f206dbe",
+    "panel": "247b2842f0102a020e4f163ba97e13ceb641ed9562641142b37a89150eedd7c1",
     "agent_prompt": "6909f84b3bef0b4f96b916b3f16a028530faa991a0e5c53a91c79f1d73916384"
    }
   },
@@ -2888,7 +2888,7 @@
     "text": "bf19dfee5bcce52f046e75735842f7acb36dcd7ca06d7267f2389bbeaabb77b8",
     "lens_brief": "0b28d9e699fb019e201c87552dbe2ec82b82d0a8c61deeb9bf7882eda450dffd",
     "lens_full": "0b28d9e699fb019e201c87552dbe2ec82b82d0a8c61deeb9bf7882eda450dffd",
-    "panel": "f1fbe4635eba547d3a6fc7457a7b4aa544748fbb794ef1120e0195fe7bc4061f",
+    "panel": "0832851ded7616506a05a17c6263c576a0f8c9a9b7a9ac39129dbeee55b79a11",
     "agent_prompt": "0227fbc6a8271fad34f69e44e0eed68f44214d9db56e132b63098b6fa954404a"
    }
   },
@@ -2947,7 +2947,7 @@
     "text": "e3e3f7a99600d18babdae8da66cefe166250456b9be6c275970e28ea6ad4d331",
     "lens_brief": "166f1f744da778866cec2cb0fc2070d8073b66a2fb1933ff25fde3fe3a8de734",
     "lens_full": "166f1f744da778866cec2cb0fc2070d8073b66a2fb1933ff25fde3fe3a8de734",
-    "panel": "da38c52367301c84c50842a776e2119050b8c0ea0f5c08227195c4aaf72c7839",
+    "panel": "767d25bb0959eadc685f097e4a8a28081f9d01bb867497ae0330aa772ab67266",
     "agent_prompt": "7e753603ba858a08c3811f3fd62523fea48c3e5b1f592e3df7300ff09df67720"
    }
   },
@@ -3007,7 +3007,7 @@
     "text": "53a9633ae157a74b8312195d58098a2417a6ad14c4b848a668e9d3856895c84b",
     "lens_brief": "0ce240bd24a4dc23fd56a0244a78e3b827ab3dff749152f3d28762ec4d80f806",
     "lens_full": "0ce240bd24a4dc23fd56a0244a78e3b827ab3dff749152f3d28762ec4d80f806",
-    "panel": "8f5df1742f6c92233123b4fdf73e9cbaa105ce02d5395ecc228cead62150036d",
+    "panel": "7a10d252e1771809eef96493ba503ac4110f7f25d200b42cdadd5e0b0b269b1c",
     "agent_prompt": "1fd6f46f935ffbff2aea97a0260db8947184411f62f0a4e49eee5cd69c19568f"
    }
   },
@@ -3066,7 +3066,7 @@
     "text": "0378f769d4df76fd7055d3234d6c865fee428a810fb65f5f0fcca2cdad913d13",
     "lens_brief": "7c4b2e5b04d9559658314b5bde24f2389f1f4265525b00f7cdd425f2eab4c630",
     "lens_full": "7c4b2e5b04d9559658314b5bde24f2389f1f4265525b00f7cdd425f2eab4c630",
-    "panel": "5368c52e237b34ecfc7faeb09c036638952ba4dbeadb8af833a11085c1a15396",
+    "panel": "a72829e7905b056cbe49c3dc81776bda11a227d7a8aa2d5455a34034f680c443",
     "agent_prompt": "88c64a4c8c6c2559c40238c5de46bcd2ae8c8ac71f78a691eee9572f457dc03a"
    }
   },
@@ -3125,7 +3125,7 @@
     "text": "073b70b52593fc5b3885e79c2720dc65fab5512f9c806273c24825c545d4b796",
     "lens_brief": "e67b414de429b6a37e08dd56df81208e2caf57045e4ad376e022f74bc892a8dc",
     "lens_full": "e67b414de429b6a37e08dd56df81208e2caf57045e4ad376e022f74bc892a8dc",
-    "panel": "a809d4a249276ee95a4b17833ebfdb38a7d551a464ae08d21982e3a0aa95ed28",
+    "panel": "855538a37d8317fe9c934c87123365f1b1fb17a5108c49ff46a9a135ff9af0ce",
     "agent_prompt": "da95b72730c700483e441522356c5e5e93ab7593e56bac17dabf33a1c1d92e76"
    }
   },
@@ -3186,7 +3186,7 @@
     "text": "f7af3bba8f96259def37e746e3f43d32eab622fd7f09703252f1d62a14db5ff7",
     "lens_brief": "18b5fe697628489ea2f8d573402812a9b7bf6b90fa6005310b78a670cacf3901",
     "lens_full": "18b5fe697628489ea2f8d573402812a9b7bf6b90fa6005310b78a670cacf3901",
-    "panel": "ac3e9478e0ee3a9b152014b97ebb8816783d5dd3cc5798ecf03c3a8a0a30eb75",
+    "panel": "43e12389922a7def482871d527c75f6dda541d29b6c75e2f6b339f2d5911815a",
     "agent_prompt": "131a27ee3cc73d13f411f45d02c31cae3a1b41d5b054fdebb47bf1d6956ea6d6"
    }
   },
@@ -3252,7 +3252,7 @@
     "text": "5d89f73815b5caa058408b0c495921e0059c6aa7686dbdcd18d8af4925ce5957",
     "lens_brief": "316b6f78353c7412172dfbb89d45fee057914df5d97cc763c6b794b3150b6fdc",
     "lens_full": "316b6f78353c7412172dfbb89d45fee057914df5d97cc763c6b794b3150b6fdc",
-    "panel": "65cb17e33f554d31cfc0c3407c33925a238e9e53169190a6dc6bde056952ff9d",
+    "panel": "ce0be837b2b869a59a92a01b5089d4baf21ea7cbd66ff7362255f5879e7bd440",
     "agent_prompt": "ad99d30471d96b16d83434e071a526c29276bd2febe31755e1d6d2bd50f6c0bb"
    }
   },
@@ -3313,39 +3313,39 @@
     "text": "f3e93cef3c42b85e82869a82808858b20f8c149b775d6dffb0293016712cbc94",
     "lens_brief": "98a9002bfbd7af79111160b71b29d742ac7d3bd0c53200386b4e474a899c11d9",
     "lens_full": "98a9002bfbd7af79111160b71b29d742ac7d3bd0c53200386b4e474a899c11d9",
-    "panel": "9015ed181e952978a96e13a407f6461eb2110a851db725e2550e0b7be8538a3c",
+    "panel": "43a97d353fdeb8ca70e7c4dd4b92d2484eebd86a150f751484a2a589f301f40f",
     "agent_prompt": "b846e299dbff2712b3ebb6334666f82e5a27a7419824112d3808597194e88ef7"
    }
   },
   {
    "catalog": "starter",
-   "seed": "9223372036854777783",
+   "seed": "9223372036854776783",
    "count": 1,
    "locale": "ko",
    "topic": "Should the sign-up form ask for a phone number?",
    "dictionary_version": "0.1.0",
-   "cohort_sha256": "1047cc8712916c4aab7954e7806a8cba455affd0aef00b1827435ff576f19972",
-   "json_sha256": "0e4cecabf7d28419949b57382191c6b53c771fefffe94f4043a43585c6e78be1",
+   "cohort_sha256": "5c006a0b151149ee44ef5e20128129ef98c9aa7efcc81d7901809810686b9fa6",
+   "json_sha256": "d28e591ece8013a9cfad4aa587058841523091c3358dbdba59be9d50eba17dfe",
    "persona_ids": [
-    "p_b216d4b4f7380528"
+    "p_bfbc60a79f5e5d57"
    ],
    "first_persona": {
-    "persona_id": "p_b216d4b4f7380528",
-    "seed": "9223372036854777783",
+    "persona_id": "p_bfbc60a79f5e5d57",
+    "seed": "9223372036854776783",
     "dictionary_version": "0.1.0",
     "prompt_version": "persona-v1",
     "attributes": {
      "age": {
-      "min": 17,
-      "max": 17
+      "min": 32,
+      "max": 32
      },
-     "living_environment": "living_environment.rural_village",
-     "job_family": "job_family.logistics",
-     "daily_pattern": "daily_pattern.early_bird",
-     "hobby": "hobby.outdoor.cycling",
+     "living_environment": "living_environment.suburb",
+     "job_family": "job_family.arts",
+     "daily_pattern": "daily_pattern.fixed_routine",
+     "hobby": "hobby.making.cooking",
      "digital_proficiency": "digital_proficiency.builder",
-     "thinking_style": "thinking_style.practical",
-     "value_priority": "value_priority.relationships"
+     "thinking_style": "thinking_style.detail_oriented",
+     "value_priority": "value_priority.contribution"
     },
     "prompt_attributes": [
      "age",
@@ -3358,22 +3358,22 @@
      "value_priority"
     ],
     "labels": {
-     "age": "17세",
-     "living_environment": "농촌 마을",
-     "job_family": "물류·운송",
-     "daily_pattern": "아침형",
-     "hobby": "자전거 타기",
+     "age": "32세",
+     "living_environment": "도시 외곽 주거지",
+     "job_family": "예술·창작",
+     "daily_pattern": "규칙적인 일과",
+     "hobby": "요리",
      "digital_proficiency": "직접 도구를 만들거나 자동화함",
-     "thinking_style": "실용형",
-     "value_priority": "관계"
+     "thinking_style": "꼼꼼형",
+     "value_priority": "기여"
     }
    },
    "text_sha256": {
-    "text": "c77436fb1fafb66eec2bffee2472c88189e7df7a019d26f8c1213d0e2eeb3312",
-    "lens_brief": "2ccd001c92b0a4b378c7b10152e627d9e74cee3c6002136967ab45d179a59e22",
-    "lens_full": "2ccd001c92b0a4b378c7b10152e627d9e74cee3c6002136967ab45d179a59e22",
-    "panel": "a49be9cf055435a6111a3fc798f598b7c7b5c14a628d2cfbd24db3bb92e67c4c",
-    "agent_prompt": "e0ae8b1d2d91a4c2da5bc71a37578a734d453089844e721ee084bde1569bf649"
+    "text": "7ca0d905eb5e3a8033375ea4f5f06611aa060213c116caf37e9801685c9a3668",
+    "lens_brief": "ed55f0eb8879b3008c52d765e625b1145d47f5cd8c36dd5f8faa35aa15e3bb62",
+    "lens_full": "ed55f0eb8879b3008c52d765e625b1145d47f5cd8c36dd5f8faa35aa15e3bb62",
+    "panel": "1e24260107ac0398d1edd3ee85ae26b282a76d79aba23a079d9808a4e68b7321",
+    "agent_prompt": "79bca39232adcf27fcb37ede7007c646ddf807b0a71fde1a28868134df9bf3d2"
    }
   },
   {
@@ -3432,7 +3432,7 @@
     "text": "5e0490207a99faca204cd0c62da8dade57149381da925aba4d90a6959d198a29",
     "lens_brief": "1a5439da17a7f6ef8a311a08e8cebc1cc7cba3d74f457f44892cc063b297bb3c",
     "lens_full": "1a5439da17a7f6ef8a311a08e8cebc1cc7cba3d74f457f44892cc063b297bb3c",
-    "panel": "5376884abecda58c4cba0730da22d1f03a011194ea25580e7c578f9db7743f2b",
+    "panel": "06d64806d562ee5c060fcc1eb9522783103165cbfe6d26af77f272591c1a3e31",
     "agent_prompt": "9290f846cffdb4c5d6b67776a402c62332b20e6f8f0d3ac8a906e690c61f5269"
    }
   }
