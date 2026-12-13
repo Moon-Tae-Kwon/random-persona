@@ -100,12 +100,13 @@
     "en": "Relies on public devices and wifi such as libraries or schools"
    },
    "tags": [
-    "shared"
+    "shared",
+    "public"
    ],
    "applicability_rules": {},
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.2.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -174,10 +175,16 @@
    "tags": [
     "offline"
    ],
-   "applicability_rules": {},
+   "applicability_rules": {
+    "excludes_tags": {
+     "ai_familiarity": [
+      "ai:heavy"
+     ]
+    }
+   },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.2.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   }

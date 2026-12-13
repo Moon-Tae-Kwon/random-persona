@@ -15,7 +15,7 @@ blocklist.json                 (선택)
 모든 파일은 UTF-8 JSON 입니다. 아래 표에서 '필수'인 필드는 값이 없어도 반드시 적습니다(`null`, `[]`, `{}`).
 표에 없는 필드는 넣을 수 없습니다.
 
-패키지에는 사전 두 개가 함께 들어 있습니다: `random_persona/catalog`(이름 `full`, 기본 사전, 분류 66개)와 `random_persona/starter_catalog`(이름 `starter`, 복사해서 쓰는 작은 예시 사전, 분류 8개).
+패키지에는 사전 두 개가 함께 들어 있습니다: `random_persona/catalog`(이름 `full`, 기본 사전, 분류 85개)와 `random_persona/starter_catalog`(이름 `starter`, 복사해서 쓰는 작은 예시 사전, 분류 8개).
 `--catalog`(별칭 `--catalog-dir`)에는 디렉터리나 이 이름을 줍니다. 주지 않으면 환경 변수 `RANDOM_PERSONA_CATALOG`, 그것도 없으면 `full` 입니다.
 선택지·분류를 추가하는 방법은 [CONTRIBUTING.ko.md](../CONTRIBUTING.ko.md) 에 있습니다.
 
@@ -125,7 +125,7 @@ blocklist.json                 (선택)
 | `dimension_id` | 예 | 파일 이름과 같은 분류 ID. |
 | `option_id` | 예 | `<dimension_id>.<이름>` 꼴. 사전 전체에서 중복 불가. 이름에는 영문·숫자·`_`·`.`·`-`. |
 | `parent_id` | 예 | 부모 선택지의 `option_id` 또는 `null`. ① 분류에 `parent_dimension` 이 있으면 그 분류의 선택지(필수) ② 없으면 같은 분류 안의 묶음 선택지. 같은 분류 안에서 누군가의 부모인 선택지는 **묶음 제목**이라 뽑히지 않는다. |
-| `labels_by_locale` | 예 | 표시 이름. `ko`, `en` 필수. |
+| `labels_by_locale` | 예 | 표시 이름. `ko`, `en` 필수. 라벨은 한 줄이어야 합니다. 줄바꿈과 제어 문자는 거부됩니다(라벨은 프롬프트에 한 줄씩 들어갑니다). |
 | `tags` | 예 | 문자열 목록. 규칙이 참조한다. 없으면 `[]`. |
 | `applicability_rules` | 예 | 이 선택지를 고를 수 있는 조건. 없으면 `{}`. |
 | `range` | `range` 형 분류면 예 | `{"min": 7, "max": 12}` — 구간. 활성 구간들은 분류 범위를 빈틈·겹침 없이 덮어야 한다. 범주형 분류에는 쓸 수 없다. |

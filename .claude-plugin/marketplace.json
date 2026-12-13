@@ -1,6 +1,6 @@
 {
   "name": "random-persona",
-  "description": "Random persona lens for AI coding agents",
+  "description": "Random persona: a stranger's point of view for AI coding agents",
   "owner": {
     "name": "Moon-Tae-Kwon",
     "url": "https://github.com/Moon-Tae-Kwon"
@@ -8,8 +8,8 @@
   "plugins": [
     {
       "name": "random-persona",
-      "description": "A randomly drawn fictional persona in every new session, /persona and /persona-panel commands, and an MCP server.",
-      "version": "0.2.1",
+      "description": "Now and then a randomly drawn fictional persona joins a new session as a second point of view. /persona draws one on demand; an MCP server exposes the same engine.",
+      "version": "0.3.0",
       "source": "./",
       "author": {
         "name": "Moon-Tae-Kwon",

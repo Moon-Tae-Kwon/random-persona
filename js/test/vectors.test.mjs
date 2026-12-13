@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 
 import {
-  checkConstraints, draw, dumps, meaningfulRelaxations, renderAgentPrompt, renderLens, renderPanel, renderText,
+  checkConstraints, draw, dumps, meaningfulRelaxations, renderAgentPrompt, renderLens, renderText,
   sampleCohort,
 } from '../src/index.mjs';
 import { catalog, runCli, sha256, vectors } from './helpers.mjs';
@@ -46,7 +46,6 @@ for (const c of cohortCases) {
     assert.equal(sha256(renderText(cohort, cat, c.locale)), c.text_sha256.text, 'renderText');
     assert.equal(sha256(renderLens(cohort, cat, c.locale, 'brief')), c.text_sha256.lens_brief, 'renderLens brief');
     assert.equal(sha256(renderLens(cohort, cat, c.locale, 'full')), c.text_sha256.lens_full, 'renderLens full');
-    assert.equal(sha256(renderPanel(cohort, cat, c.topic, c.locale, 'brief')), c.text_sha256.panel, 'renderPanel');
     assert.equal(sha256(renderAgentPrompt(first, cat, c.locale)), c.text_sha256.agent_prompt, 'renderAgentPrompt');
     for (const p of cohort.personas) assert.deepEqual(checkConstraints(p, cat), []);
     const printed = { ...cohort, relaxations: meaningfulRelaxations(cohort) };

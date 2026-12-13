@@ -9,13 +9,16 @@
     "ko": "전화·문자 정도만 사용",
     "en": "Uses only calls and texts"
    },
-   "tags": [],
+   "tags": [
+    "dp:low",
+    "dp:none"
+   ],
    "applicability_rules": {
-    "age_min": 40
+    "age_min": 16
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -27,11 +30,13 @@
     "ko": "새 기능은 주변 도움을 받아 사용",
     "en": "Needs help with new features"
    },
-   "tags": [],
+   "tags": [
+    "dp:low"
+   ],
    "applicability_rules": {},
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -77,13 +82,15 @@
     "ko": "단축키·자동화까지 활용",
     "en": "Uses shortcuts and automation"
    },
-   "tags": [],
+   "tags": [
+    "dp:high"
+   ],
    "applicability_rules": {
     "age_min": 13
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -95,13 +102,15 @@
     "ko": "주변 사람의 기기 문제를 해결해 줌",
     "en": "Fixes devices for people around them"
    },
-   "tags": [],
+   "tags": [
+    "dp:high"
+   ],
    "applicability_rules": {
     "age_min": 13
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -113,13 +122,15 @@
     "ko": "직접 도구·스크립트를 만들어 씀",
     "en": "Builds own tools and scripts"
    },
-   "tags": [],
+   "tags": [
+    "dp:high"
+   ],
    "applicability_rules": {
     "age_min": 13
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -131,13 +142,15 @@
     "ko": "IT를 직업으로 다룸",
     "en": "Works with IT professionally"
    },
-   "tags": [],
+   "tags": [
+    "dp:high"
+   ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -167,13 +180,15 @@
     "ko": "보호자 관리 아래 제한적으로 사용",
     "en": "Uses devices under guardian supervision"
    },
-   "tags": [],
+   "tags": [
+    "dp:low"
+   ],
    "applicability_rules": {
     "age_max": 15
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -185,13 +200,15 @@
     "ko": "오랜 공백 뒤 다시 배우는 중",
     "en": "Relearning digital basics after a long break"
    },
-   "tags": [],
+   "tags": [
+    "dp:low"
+   ],
    "applicability_rules": {
     "age_min": 30
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -219,11 +236,13 @@
     "ko": "알려 준 순서를 메모해 따라 함",
     "en": "Writes down steps others show and follows them"
    },
-   "tags": [],
+   "tags": [
+    "dp:low"
+   ],
    "applicability_rules": {},
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -253,13 +272,15 @@
     "ko": "보안 설정을 꼼꼼히 챙김",
     "en": "Carefully manages security settings"
    },
-   "tags": [],
+   "tags": [
+    "dp:secure"
+   ],
    "applicability_rules": {
     "age_min": 13
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -271,13 +292,15 @@
     "ko": "사진·파일을 클라우드에 정리해 둠",
     "en": "Keeps photos and files organised in the cloud"
    },
-   "tags": [],
+   "tags": [
+    "dp:cloud"
+   ],
    "applicability_rules": {
     "age_min": 13
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -375,11 +398,13 @@
     "ko": "설정 화면은 건드리지 않음",
     "en": "Never touches the settings screen"
    },
-   "tags": [],
+   "tags": [
+    "dp:low"
+   ],
    "applicability_rules": {},
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -407,13 +432,15 @@
     "ko": "새 기능이 나오면 먼저 만져 봄",
     "en": "Tries new features as soon as they appear"
    },
-   "tags": [],
+   "tags": [
+    "dp:early"
+   ],
    "applicability_rules": {
     "age_min": 13
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -425,13 +452,15 @@
     "ko": "추적 차단·광고 차단을 직접 설정",
     "en": "Sets up tracker and ad blocking"
    },
-   "tags": [],
+   "tags": [
+    "dp:secure"
+   ],
    "applicability_rules": {
     "age_min": 16
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -443,13 +472,15 @@
     "ko": "집 인터넷 공유기를 직접 관리",
     "en": "Manages the home router"
    },
-   "tags": [],
+   "tags": [
+    "dp:high"
+   ],
    "applicability_rules": {
     "age_min": 16
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },

@@ -13,11 +13,16 @@
     "relative"
    ],
    "applicability_rules": {
-    "age_max": 24
+    "age_max": 24,
+    "excludes_tags": {
+     "employment_type": [
+      "working"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -30,14 +35,20 @@
     "en": "Currently no income"
    },
    "tags": [
-    "relative"
+    "relative",
+    "inc:low"
    ],
    "applicability_rules": {
-    "age_min": 19
+    "age_min": 19,
+    "excludes_tags": {
+     "employment_type": [
+      "working"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -71,14 +82,15 @@
     "en": "Lower band for their area"
    },
    "tags": [
-    "relative"
+    "relative",
+    "inc:low"
    ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -131,14 +143,15 @@
     "en": "Upper-middle band for their area"
    },
    "tags": [
-    "relative"
+    "relative",
+    "inc:high"
    ],
    "applicability_rules": {
     "age_min": 22
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -151,14 +164,15 @@
     "en": "Upper band for their area"
    },
    "tags": [
-    "relative"
+    "relative",
+    "inc:high"
    ],
    "applicability_rules": {
     "age_min": 25
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -171,14 +185,15 @@
     "en": "Irregular income"
    },
    "tags": [
-    "relative"
+    "relative",
+    "inc:unstable"
    ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -211,14 +226,15 @@
     "en": "Income mainly from family or public support"
    },
    "tags": [
-    "relative"
+    "relative",
+    "inc:low"
    ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -252,14 +268,15 @@
     "en": "Around the minimum wage level"
    },
    "tags": [
-    "relative"
+    "relative",
+    "inc:low"
    ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.7",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -452,14 +469,15 @@
     "en": "Income has recently dropped sharply"
    },
    "tags": [
-    "relative"
+    "relative",
+    "inc:unstable"
    ],
    "applicability_rules": {
     "age_min": 22
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.7",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -532,14 +550,15 @@
     "en": "Earns far more than most people nearby"
    },
    "tags": [
-    "relative"
+    "relative",
+    "inc:high"
    ],
    "applicability_rules": {
     "age_min": 30
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.7",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },

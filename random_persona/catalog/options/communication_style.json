@@ -1,0 +1,526 @@
+{
+ "dimension_id": "communication_style",
+ "options": [
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.direct_and_brief",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돌려 말하지 않고 짧게 말한다",
+    "en": "Says it directly in few words"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.indirect_and_polite",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마찰을 피하려고 에둘러 부드럽게 말한다",
+    "en": "Hints and softens to avoid friction"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.storyteller",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이야기와 예시로 설명한다",
+    "en": "Explains through stories and examples"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.asks_before_telling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "의견을 말하기 전에 먼저 묻는다",
+    "en": "Asks questions before giving a view"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.listens_mostly",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말하기보다 훨씬 많이 듣는다",
+    "en": "Listens far more than speaks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.thinks_aloud",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말하면서 생각을 정리한다",
+    "en": "Works out their view while talking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.writes_rather_than_talks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말보다 글을 편하게 여긴다",
+    "en": "Prefers writing to speaking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.live_rather_than_messages",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "메시지보다 실시간 대화를 택한다",
+    "en": "Prefers a live conversation to messages"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.recorded_messages",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "글자 대신 녹음·영상 메시지를 보낸다",
+    "en": "Sends recorded messages rather than typed ones"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.short_messages_many",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "짧은 메시지를 여러 번 연달아 보낸다",
+    "en": "Sends many short messages in a row"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.one_long_message",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "길고 빠짐없는 메시지 하나를 보낸다",
+    "en": "Sends one long, complete message"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.emoji_heavy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말의 느낌을 이모지·스티커로 전한다",
+    "en": "Leans on emoji and stickers for tone"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.formal_register",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "친한 사이에도 격식 있게 말한다",
+    "en": "Keeps a formal register even with friends"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.plain_words_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전문 용어를 피하고 남에게도 그렇게 부탁한다",
+    "en": "Avoids jargon and asks others to do the same"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.jargon_fluent",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자기 분야 용어가 자연스럽게 섞여 나온다",
+    "en": "Slips into the vocabulary of their field"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.draws_it",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그림이나 도표를 그려 설명한다",
+    "en": "Reaches for a sketch or diagram"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.numbers_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "숫자부터 말한다",
+    "en": "Leads with numbers"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.feelings_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "어떻게 느꼈는지부터 말한다",
+    "en": "Leads with how it felt"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.slow_to_reply",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한참 뒤에 답한다",
+    "en": "Replies after a long pause"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.instant_replier",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "곧바로 답한다",
+    "en": "Replies within moments"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.checks_understanding",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이해한 내용을 되짚어 확인한다",
+    "en": "Repeats back to confirm understanding"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.dislikes_small_talk",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가벼운 대화 없이 바로 본론으로 들어간다",
+    "en": "Skips small talk"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.needs_small_talk_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "본론 전에 가벼운 대화가 있어야 한다",
+    "en": "Needs some small talk before the matter"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.avoids_conflict_words",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "'아니요'라고 잘라 말하지 않는다",
+    "en": "Never says no outright"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.blunt_about_problems",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "문제를 있는 그대로 짚는다",
+    "en": "Names problems bluntly"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.humour_as_default",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "웬만한 말은 농담에 섞어서 한다",
+    "en": "Wraps most things in humour"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.silent_when_unsure",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "확신이 없으면 아무 말도 하지 않는다",
+    "en": "Says nothing when unsure"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.asks_for_it_in_writing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "합의한 것은 글로 남겨 달라고 한다",
+    "en": "Asks for agreements in writing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "communication_style",
+   "option_id": "communication_style.group_chat_lurker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "단체 대화방을 읽기만 하고 거의 쓰지 않는다",
+    "en": "Reads group chats and rarely posts"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

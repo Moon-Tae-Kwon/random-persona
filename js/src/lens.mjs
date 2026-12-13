@@ -1,7 +1,7 @@
-// Persona "lens": a drawn persona handed to an AI agent as a perspective to consult — not a role to play.
+// Persona "lens": a drawn persona handed to an AI agent as a second point of view in the conversation.
 //
-// The point is to keep a working session from narrowing to the people it already has in mind. The agent keeps
-// working as itself and checks plans, designs and wording against one (or a few) randomly drawn fictional people.
+// The point is to offset the lean of one's own data and habits of thought. The agent keeps working as itself; the
+// randomly drawn fictional person looks at plans, designs and wording with it and says what it sees.
 // No model is called here; this only builds text.
 import { ValueError } from './errors.mjs';
 import { DISCLAIMER, DISCLAIMER_EN } from './prompt_rules.mjs';
@@ -44,7 +44,7 @@ export function renderLens(cohort, catalog, locale = 'en', detail = 'brief', foo
   const personas = cohort.personas;
   const who = personas.length === 1 ? text.one : text.many.split('{n}').join(String(personas.length));
   const lines = [`# ${text.title}  (seed ${cohort.seed} · ${text.dictionary} ${cohort.dictionary_version})`, '',
-    text.why.split('{who}').join(who), ''];
+    text.why.split('{who}').join(who).split('{joins}').join(personas.length === 1 ? text.joins_one : text.joins_many), ''];
   personas.forEach((persona, i) => {
     const head = personas.length === 1 ? text.persona : `${text.persona} ${i + 1}`;
     lines.push(`## ${head}  [${persona.persona_id}]`);

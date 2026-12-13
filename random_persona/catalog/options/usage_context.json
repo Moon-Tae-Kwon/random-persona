@@ -1,0 +1,657 @@
+{
+ "dimension_id": "usage_context",
+ "options": [
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.crowded_transport_one_hand",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "붐비는 대중교통 안에서 한 손으로",
+    "en": "One-handed on crowded public transport"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.between_tasks_two_minutes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일과 일 사이의 2분 틈에",
+    "en": "In two-minute gaps between tasks"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.late_night_in_bed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "늦은 밤 침대에서 화면을 어둡게 하고",
+    "en": "Late at night in bed with the screen dimmed"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.with_child_on_lap",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "어린아이를 무릎에 앉힌 채",
+    "en": "With a small child on their lap"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 18,
+    "excludes_tags": {
+     "household_composition": [
+      "solo",
+      "shared",
+      "facility"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.while_cooking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요리하면서, 손이 젖었거나 바쁜 채로",
+    "en": "While cooking, with wet or busy hands"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.outdoors_bright_sun",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "햇빛이 강한 바깥에서",
+    "en": "Outdoors in bright sunlight"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.noisy_workplace",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시끄러운 일터에서",
+    "en": "In a noisy workplace"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.quiet_desk_long_session",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조용한 책상에서 오래",
+    "en": "At a quiet desk for long stretches"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.shared_family_computer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "거실의 가족 공용 컴퓨터로",
+    "en": "On a shared family computer in the living room"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "household_composition": [
+      "solo"
+     ],
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.at_a_public_terminal",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시간 제한이 있는 공용 단말기로",
+    "en": "On a public terminal with a time limit"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "digital_access": [
+      "public"
+     ]
+    },
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.poor_signal_area",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "신호가 잡혔다 끊겼다 하는 곳에서",
+    "en": "Where the signal comes and goes"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_access": [
+      "full"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.offline_then_sync",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "하루 대부분 오프라인이다가 나중에 몰아서",
+    "en": "Offline for most of the day, catching up later"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_access": [
+      "full"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.while_walking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "걸으면서",
+    "en": "While walking"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.in_a_parked_vehicle",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일과 일 사이, 세워 둔 차 안에서",
+    "en": "In a parked vehicle between jobs"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 18,
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.during_class_breaks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수업 사이 쉬는 시간에",
+    "en": "In breaks between classes"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "employment_type": [
+      "student"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.during_night_shift",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "야간 근무 중에",
+    "en": "During a night shift"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.in_a_waiting_room",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대기실과 줄에서",
+    "en": "In waiting rooms and queues"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.with_someone_reading_along",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "옆에서 누군가 같이 보는 채로",
+    "en": "With someone beside them reading along"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.with_someone_helping",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기기를 대신 다뤄 주는 사람과 함께",
+    "en": "With a helper who operates the device"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:high"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.big_screen_and_keyboard",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "큰 화면과 키보드로",
+    "en": "On a large screen with a full keyboard"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.small_cracked_phone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화면이 깨진 작은 휴대전화로",
+    "en": "On a small phone with a cracked screen"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.old_slow_device",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "느리게 도는 오래된 기기로",
+    "en": "On an old device that runs slowly"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.hands_free",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손을 쓸 수 없어 화면을 만지지 않고",
+    "en": "Hands-free, without touching the screen"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.sound_off_always",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "항상 소리를 끈 채로",
+    "en": "Always with the sound off"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.low_battery_often",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자주 배터리가 거의 없는 채로",
+    "en": "Often with the battery nearly empty"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.gloves_or_cold_hands",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "장갑을 꼈거나 손이 언 채로",
+    "en": "Wearing gloves or with cold hands"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.interrupted_constantly",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몇 분마다 방해를 받으면서",
+    "en": "Interrupted every few minutes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.once_a_month_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한 달에 한 번, 방법을 잊은 채로",
+    "en": "Only once a month, having forgotten how"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:high"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.under_supervision",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보호자가 정한 시간 제한 안에서",
+    "en": "Under a guardian's time limit"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 17
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.travelling_abroad",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여행 중에 로밍이나 빌린 와이파이로",
+    "en": "While travelling, on roaming or borrowed wifi"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "excludes_tags": {
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.at_the_counter_with_customer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "손님이 기다리는 계산대에서",
+    "en": "At a counter with a customer waiting"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.during_care_duties",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돌봄이 필요한 사람을 돌보면서",
+    "en": "While looking after someone who needs care"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "requires_tags": {
+     "family_care": [
+      "giving"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "usage_context",
+   "option_id": "usage_context.early_morning_before_others_wake",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "식구들이 깨기 전 이른 아침에",
+    "en": "Early in the morning before the household wakes"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "household_composition": [
+      "solo"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

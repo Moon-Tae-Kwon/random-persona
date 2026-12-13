@@ -1,0 +1,467 @@
+{
+ "dimension_id": "reading_style",
+ "options": [
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.reads_every_word",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "처음부터 끝까지 한 글자도 빼지 않고 읽는다",
+    "en": "Reads every word in order"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "privacy_attitude": [
+      "pv:skips_terms"
+     ],
+     "help_seeking": [
+      "hs:no_manual"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.skims_headings",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "제목만 훑는다",
+    "en": "Skims the headings only"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "uncertainty_response": [
+      "ur:reads_all"
+     ],
+     "privacy_attitude": [
+      "pv:reads_terms"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.jumps_to_the_button",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "글은 건너뛰고 버튼부터 찾는다",
+    "en": "Skips the text and looks for the button"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "uncertainty_response": [
+      "ur:reads_all"
+     ],
+     "privacy_attitude": [
+      "pv:reads_terms"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.reads_last_line_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "결론부터 읽는다",
+    "en": "Reads the conclusion first"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.summary_or_illustration_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "본문보다 요약·도해를 먼저 본다",
+    "en": "Goes to the summary or the illustration before the body"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.reads_twice",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "중요한 글은 두 번 읽는다",
+    "en": "Reads important things twice"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.reads_aloud",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "작게 소리 내어 읽는다",
+    "en": "Reads aloud under their breath"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.has_it_read_aloud",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기기나 다른 사람이 읽어 주는 것을 듣는다",
+    "en": "Has text read aloud by a device or a person"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.prints_it_out",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "긴 문서는 인쇄해서 읽는다",
+    "en": "Prints long documents to read them"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.zooms_in",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무엇이든 확대해서 본다",
+    "en": "Zooms in on everything"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.stops_at_unknown_words",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모르는 낱말이 나오면 멈춘다",
+    "en": "Stops at every unfamiliar word"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.guesses_unknown_words",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모르는 낱말은 짐작하고 넘어간다",
+    "en": "Guesses unfamiliar words and moves on"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.checks_the_date",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "읽기 전에 언제 쓴 글인지 확인한다",
+    "en": "Checks when it was written before reading"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.checks_the_author",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "읽기 전에 누가 썼는지 확인한다",
+    "en": "Checks who wrote it before reading"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.reads_the_comments_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "본문보다 댓글을 먼저 읽는다",
+    "en": "Reads the comments before the article"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.saves_for_later",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "나중에 보려고 저장하고 거의 다시 보지 않는다",
+    "en": "Saves it for later and rarely returns"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.wants_a_summary",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "읽을지 정하기 전에 요약을 원한다",
+    "en": "Asks for a summary before deciding to read"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.wants_the_full_detail",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요약만 있으면 불안해한다",
+    "en": "Feels uneasy with a summary only"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.follows_numbered_steps",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "번호가 붙은 순서를 그대로 따른다",
+    "en": "Follows numbered steps exactly"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "help_seeking": [
+      "hs:no_manual"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.ignores_instructions",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "설명을 읽지 않고 바로 시작한다",
+    "en": "Starts without reading instructions"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "uncertainty_response": [
+      "ur:reads_all"
+     ],
+     "privacy_attitude": [
+      "pv:reads_terms"
+     ],
+     "help_seeking": [
+      "hs:manual"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.reads_tables_easily",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "문단보다 표를 편하게 여긴다",
+    "en": "Prefers a table to a paragraph"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.avoids_tables",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "표를 따라가기 어려워한다",
+    "en": "Finds tables hard to follow"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.loses_place_easily",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "화면이 움직이면 읽던 곳을 놓친다",
+    "en": "Loses their place when the page moves"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.reads_fine_print",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "작은 글씨로 쓰인 조건부터 본다",
+    "en": "Goes straight to the fine print"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "excludes_tags": {
+     "privacy_attitude": [
+      "pv:skips_terms"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "reading_style",
+   "option_id": "reading_style.needs_short_lines",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "짧은 줄은 읽지만 빽빽한 글에는 지친다",
+    "en": "Manages short lines and tires on dense text"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

@@ -1,0 +1,491 @@
+{
+ "dimension_id": "trust_basis",
+ "options": [
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.people_they_know",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직접 아는 사람",
+    "en": "People they know personally"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.official_institutions",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공식 기관과 인증",
+    "en": "Official institutions and certificates"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "cognitive_tendency": [
+      "ct:doubts_authority"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.long_track_record",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오랫동안 이어져 온 것",
+    "en": "Whatever has been around for a long time"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.independent_tests",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "제3자의 시험·비교 결과",
+    "en": "Independent tests and comparisons"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.many_reviews",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "많은 사용자 후기",
+    "en": "A large number of user reviews"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "cognitive_tendency": [
+      "ct:popularity_wary"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.one_detailed_review",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "짧은 후기 여럿보다 자세한 후기 하나",
+    "en": "One detailed review over many short ones"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.own_trial",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스스로 써 본 것만",
+    "en": "Only what they have tried themselves"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.transparent_pricing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가격과 조건을 먼저 보여 주는 곳",
+    "en": "Whoever shows the price and terms up front"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.local_business",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자기 지역의 가게와 업체",
+    "en": "Businesses from their own area"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.big_names",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "크고 이름난 곳",
+    "en": "Large, well-known names"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "cognitive_tendency": [
+      "ct:popularity_wary"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.small_makers",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "큰 회사보다 작은 생산자·공방",
+    "en": "Small makers over large companies"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.professional_advice",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "마주 앉아 상담할 수 있는 전문가",
+    "en": "A professional they can sit down with"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "cognitive_tendency": [
+      "ct:doubts_authority"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.open_source_or_inspectable",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "속을 들여다볼 수 있는 것",
+    "en": "Things whose workings can be inspected"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.guarantee_backed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보증이 붙은 것",
+    "en": "Anything that comes with a guarantee"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.community_elders",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공동체에서 존경받는 사람",
+    "en": "Respected people in their community"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.teachers_and_textbooks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "선생님과 교과서",
+    "en": "Teachers and textbooks"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "cognitive_tendency": [
+      "ct:doubts_authority"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.peer_group",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자기와 나이·처지가 비슷한 사람",
+    "en": "People of their own age and situation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.slow_to_trust_anyone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오래 겪어 본 사람만",
+    "en": "Only people proven over a long time"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.trusts_by_default",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "믿지 못할 이유가 생기기 전에는 대부분의 사람",
+    "en": "Most people, until given a reason not to"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.admits_mistakes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "실수를 인정하는 쪽",
+    "en": "Whoever admits their mistakes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.answers_questions_fast",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "질문에 빨리 답해 주는 쪽",
+    "en": "Whoever answers questions quickly"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.human_contact_available",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사람과 연락이 닿는 서비스",
+    "en": "Services where a person can be reached"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.no_advertising",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "광고가 없는 출처",
+    "en": "Sources that carry no advertising"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.personal_recommendation_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아는 사람이 추천한 것만",
+    "en": "Only what someone they know recommends"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.data_and_citations",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "출처를 밝힌 주장",
+    "en": "Claims that cite their sources"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.family_tradition",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집안에서 늘 써 온 것",
+    "en": "What their family has always used"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.second_opinion_always",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "두 번째 의견이 확인해 준 것",
+    "en": "Whatever a second opinion confirms"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "trust_basis",
+   "option_id": "trust_basis.distrusts_free_services",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무료보다 유료 서비스",
+    "en": "Paid services over free ones"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

@@ -1,12 +1,12 @@
 # Data sources and licences
 
-The dictionaries in `random_persona/catalog` (full: 66 dimensions, 5,269 options) and
+The dictionaries in `random_persona/catalog` (full: 85 dimensions, 5,762 options) and
 `random_persona/starter_catalog` (starter: 8 dimensions, 51 options) are what personas are drawn from.
 Every option record carries its own `provenance`, `license` and `source_url` fields; this file is the summary.
 
 ## Project-authored data: CC0-1.0
 
-4,776 of the 5,269 options in the full dictionary, and all 51 in the starter dictionary, were written for this
+5,269 of the 5,762 options in the full dictionary, and all 51 in the starter dictionary, were written for this
 project (`"provenance": "authored"`). They are dedicated to the public domain under
 [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/). So are all Korean and English labels and all tags,
 except the English group titles noted under ISCO-08 below.

@@ -1,0 +1,363 @@
+{
+ "dimension_id": "feedback_preference",
+ "options": [
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.wants_it_blunt",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돌려 말하지 않고 바로 말해 주기를 원한다",
+    "en": "Wants it blunt and immediate"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.wants_it_gentle",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "좋은 점부터 듣기를 원한다",
+    "en": "Wants to hear what went well first"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.wants_it_private",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 사람이 없는 자리에서 듣기를 원한다",
+    "en": "Wants it in private"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.wants_it_written",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다시 읽을 수 있게 글로 받기를 원한다",
+    "en": "Wants it written so it can be reread"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.wants_examples",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무엇을 바꿀지 구체적인 예를 원한다",
+    "en": "Wants a concrete example of what to change"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.wants_the_reason",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "평가보다 이유를 원한다",
+    "en": "Wants the reason more than the verdict"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.defends_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "먼저 방어하고 나중에 다시 생각한다",
+    "en": "Defends first and reconsiders later"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.agrees_at_once",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "따져 보지 않고 바로 수긍한다",
+    "en": "Agrees at once without weighing it"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.needs_a_day",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "받아들이는 데 하루가 필요하다",
+    "en": "Needs a day to take it in"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.asks_for_it",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말해 주기 전에 먼저 지적을 구한다",
+    "en": "Asks for criticism before it is offered"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.rarely_asks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자신이 어떻게 하고 있는지 거의 묻지 않는다",
+    "en": "Rarely asks how they are doing"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "collaboration_style": [
+      "cs:asks_feedback"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.takes_it_personally",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일에 대한 지적을 자신에 대한 것으로 받아들인다",
+    "en": "Takes criticism of the work personally"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.separates_self_from_work",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일에 대한 지적은 일에 대한 것으로 듣는다",
+    "en": "Hears criticism of the work as about the work"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.trusts_only_experts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자기보다 잘하는 사람의 말만 받아들인다",
+    "en": "Accepts it only from someone more skilled"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.trusts_users_most",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "결과물을 쓰는 사람의 말을 가장 중하게 여긴다",
+    "en": "Values most the comments of the people who use the result"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.keeps_a_record",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "받은 피드백을 기록해 둔다",
+    "en": "Keeps a record of feedback received"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.praise_embarrasses",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "칭찬을 받으면 민망해한다",
+    "en": "Is embarrassed by praise"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.needs_praise",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "칭찬이 없으면 의욕을 잃는다",
+    "en": "Loses heart without some praise"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.wants_scores",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "점수나 등급을 원한다",
+    "en": "Wants a score or a grade"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.dislikes_scores",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "점수로 매겨지는 것을 싫어한다",
+    "en": "Dislikes being reduced to a score"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.acts_same_day",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그날 바로 고친다",
+    "en": "Changes things the same day"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "option_id": "feedback_preference.collects_then_acts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 사람의 말을 모은 뒤에 고친다",
+    "en": "Waits to hear from several people before changing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

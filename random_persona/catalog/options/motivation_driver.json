@@ -1,0 +1,437 @@
+{
+ "dimension_id": "motivation_driver",
+ "options": [
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.mastery",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "실력이 느는 것 자체",
+    "en": "Getting better at something for its own sake"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.recognition",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "알아봐 주고 고마워해 주는 것",
+    "en": "Being noticed and thanked"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.security",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기본이 안정돼 있다는 확신",
+    "en": "Knowing that the basics are secure"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.autonomy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "방식을 스스로 정하는 것",
+    "en": "Deciding how to do things themselves"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.belonging",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "어떤 무리에 속해 있는 것",
+    "en": "Being part of a group"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.curiosity",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "어떻게 돌아가는지 알아내는 것",
+    "en": "Finding out how things work"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.helping_one_person",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "특정한 한 사람의 하루를 편하게 해 주는 것",
+    "en": "Making one particular person's day easier"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.fairness",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "불공평해 보이는 것을 바로잡는 것",
+    "en": "Putting right something that seems unfair"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.finishing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "할 일을 다 끝냈을 때의 느낌",
+    "en": "The feeling of a finished list"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.competition",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지난번이나 경쟁 상대보다 잘하는 것",
+    "en": "Doing better than last time or than a rival"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.duty",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이미 한 약속을 지키는 것",
+    "en": "Keeping a promise already made"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.play",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일을 놀이처럼 느끼게 하는 것",
+    "en": "Whatever makes the task feel like a game"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.money_reward",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "분명한 보수나 절약",
+    "en": "A clear payment or saving"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.avoiding_trouble",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "곤란한 일에 휘말리지 않는 것",
+    "en": "Staying out of trouble"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.legacy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오래 남는 것을 남기는 것",
+    "en": "Leaving something that lasts"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.family_pride",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족이 자랑스러워하는 것",
+    "en": "Making the family proud"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.quiet_life",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조용하고 별일 없는 하루를 지키는 것",
+    "en": "Protecting a calm and uneventful day"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.proving_doubters_wrong",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "안 될 거라던 사람이 틀렸음을 보이는 것",
+    "en": "Proving a doubter wrong"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.beauty",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보기 좋고 듣기 좋은 것을 만드는 것",
+    "en": "Making something that looks or sounds right"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.teaching",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 사람이 마침내 이해하는 모습을 보는 것",
+    "en": "Seeing someone else finally understand"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.health",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몸이 잘 움직이는 상태를 유지하는 것",
+    "en": "Keeping the body working well"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.faith_or_conviction",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "깊이 지닌 신념대로 행동하는 것",
+    "en": "Acting in line with a deeply held conviction"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.novel_experience",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "처음 해 보는 일을 해냈다는 것",
+    "en": "Having done something for the first time"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.tidy_order",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모든 것이 제자리에 있는 것",
+    "en": "Having everything in its place"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.small_wins",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "날마다 눈에 보이는 작은 진전",
+    "en": "Small visible progress every day"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.being_needed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "누군가 자신에게 의지한다는 사실",
+    "en": "Knowing someone depends on them"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "option_id": "motivation_driver.free_time",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자기만의 시간을 되찾는 것",
+    "en": "Winning back time for themselves"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

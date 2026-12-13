@@ -1,0 +1,527 @@
+{
+ "dimension_id": "money_attitude",
+ "options": [
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.tracks_every_coin",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지출을 빠짐없이 기록한다",
+    "en": "Records every expense"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "spending_capacity": [
+      "sp:impulse"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.never_checks_balance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "잔액 보기를 피한다",
+    "en": "Avoids looking at the balance"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.price_compares_always",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무엇을 사든 먼저 가격을 비교한다",
+    "en": "Compares prices before any purchase"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "excludes_tags": {
+     "spending_capacity": [
+      "sp:carefree"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.pays_for_convenience",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수고를 덜려고 돈을 더 낸다",
+    "en": "Pays extra to save effort"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "excludes_tags": {
+     "spending_capacity": [
+      "sp:tight"
+     ],
+     "income_band": [
+      "inc:low"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.buys_once_buys_well",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한 번 살 때 오래 쓸 것을 산다",
+    "en": "Buys once and buys to last"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.cheapest_that_works",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쓸 만한 것 중 가장 싼 것을 산다",
+    "en": "Buys the cheapest that does the job"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "spending_capacity": [
+      "sp:carefree"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.subscription_averse",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "매달 나가는 요금은 피한다",
+    "en": "Avoids anything billed monthly"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.subscription_comfortable",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "작은 구독이 여러 개여도 개의치 않는다",
+    "en": "Is comfortable with many small subscriptions"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.debt_averse",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무엇을 위해서도 빚을 지지 않는다",
+    "en": "Will not borrow for anything"
+   },
+   "tags": [
+    "no_debt"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "excludes_tags": {
+     "spending_capacity": [
+      "sp:debt"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.credit_comfortable",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "신용카드·대출을 평범한 수단으로 여긴다",
+    "en": "Treats credit as a normal tool"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "excludes_tags": {
+     "spending_capacity": [
+      "sp:cash"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.saves_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쓰기 전에 저축부터 떼어 둔다",
+    "en": "Sets savings aside before spending"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "spending_capacity": [
+      "sp:impulse"
+     ],
+     "cognitive_tendency": [
+      "ct:present"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.generous_with_others",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자신보다 남에게 더 쉽게 쓴다",
+    "en": "Spends more easily on others than on themselves"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.money_is_private",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돈 얘기는 하지 않는다",
+    "en": "Never discusses money"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.money_is_openly_discussed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가격과 급여를 터놓고 말한다",
+    "en": "Talks about prices and pay openly"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.haggles",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가능한 곳이면 어디서든 흥정한다",
+    "en": "Negotiates wherever it is possible"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13,
+    "excludes_tags": {
+     "spending_capacity": [
+      "sp:carefree"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.hates_haggling",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "흥정을 피하려고 부르는 값을 낸다",
+    "en": "Pays the asking price to avoid bargaining"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.suspects_hidden_fees",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "숨은 수수료부터 찾는다",
+    "en": "Looks for the hidden fee"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.rounds_up_and_forgets",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "반복되는 소액 결제를 알아채지 못한다",
+    "en": "Does not notice small recurring charges"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.free_trial_canceller",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무료 체험을 해지하려고 알림을 맞춰 둔다",
+    "en": "Sets a reminder to cancel free trials"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.shared_purse",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지출을 가족과 함께 정한다",
+    "en": "Decides spending together with the household"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "household_composition": [
+      "solo"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.asks_guardian_to_pay",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "결제는 보호자에게 부탁해야 한다",
+    "en": "Has to ask a guardian to pay"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 17
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.invests_small_amounts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "적은 돈을 꾸준히 투자한다",
+    "en": "Puts small sums into investments regularly"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "excludes_tags": {
+     "spending_capacity": [
+      "sp:tight"
+     ],
+     "income_band": [
+      "inc:low"
+     ],
+     "cognitive_tendency": [
+      "ct:present"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.keeps_cash_at_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "만일을 위해 집에 현금을 둔다",
+    "en": "Keeps some cash at home just in case"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.sends_money_to_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족에게 보낼 돈을 따로 떼어 둔다",
+    "en": "Sets aside money to send to family"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.treats_as_score",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돈을 성적표처럼 여긴다",
+    "en": "Sees money as a way of keeping score"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "money_attitude",
+   "option_id": "money_attitude.enough_is_enough",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "필요한 만큼 채워지면 더 바라지 않는다",
+    "en": "Stops wanting more once needs are met"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

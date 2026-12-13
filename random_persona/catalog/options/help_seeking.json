@@ -1,0 +1,523 @@
+{
+ "dimension_id": "help_seeking",
+ "options": [
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.searches_alone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "될 때까지 혼자 찾아본다",
+    "en": "Searches alone until it works"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "stress_response": [
+      "sr:asks_early"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.asks_a_family_member",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족에게 묻는다",
+    "en": "Asks a family member"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.asks_a_friend_who_knows",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그런 걸 잘 아는 친구에게 묻는다",
+    "en": "Asks the friend who knows such things"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.calls_the_support_line",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고객센터에 전화한다",
+    "en": "Calls the support line"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.uses_chat_support",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전화는 피하고 채팅 상담을 쓴다",
+    "en": "Uses chat support and avoids calls"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.visits_in_person",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "창구에 직접 찾아간다",
+    "en": "Goes to a counter in person"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.reads_the_manual",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "설명서부터 읽는다",
+    "en": "Reads the manual first"
+   },
+   "tags": [
+    "hs:manual"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.never_reads_the_manual",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "설명서를 펴 보지 않는다",
+    "en": "Never opens the manual"
+   },
+   "tags": [
+    "hs:no_manual"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.watches_a_video",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보여 주는 영상을 찾는다",
+    "en": "Looks for a video that shows it"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.asks_an_ai_assistant",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "AI 도우미에게 먼저 묻는다",
+    "en": "Asks an AI assistant first"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "ai_familiarity": [
+      "ai:none"
+     ],
+     "digital_proficiency": [
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    },
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.posts_in_a_forum",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "온라인 커뮤니티에 질문을 올린다",
+    "en": "Posts the question in an online community"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.reads_forums_silently",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "글은 올리지 않고 예전 게시글을 읽는다",
+    "en": "Reads old forum threads without posting"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.asks_a_colleague",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "같이 일하는 사람에게 묻는다",
+    "en": "Asks a colleague"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.asks_a_teacher",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "선생님이나 강사에게 묻는다",
+    "en": "Asks a teacher or instructor"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.asks_a_neighbour",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이웃에게 묻는다",
+    "en": "Asks a neighbour"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.works_around_it",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "포기하고 다른 길로 돌아간다",
+    "en": "Gives up and finds a way around it"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.restarts_everything",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "껐다 켜 보고 되기를 바란다",
+    "en": "Turns it off and on again and hopes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.pays_someone",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "돈을 내고 해결을 맡긴다",
+    "en": "Pays someone to sort it out"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "excludes_tags": {
+     "spending_capacity": [
+      "sp:tight"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.waits_for_it_to_fix_itself",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "저절로 나아지는지 기다린다",
+    "en": "Waits to see if it fixes itself"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.tries_every_button",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무슨 일이 일어날 때까지 버튼을 다 눌러 본다",
+    "en": "Tries every button until something happens"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.writes_a_complaint",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자세한 항의 글을 쓴다",
+    "en": "Writes a detailed complaint"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.embarrassed_to_ask",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "묻기가 민망해 미룬다",
+    "en": "Is embarrassed to ask and delays"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "stress_response": [
+      "sr:asks_early"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.asks_at_once",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해 보기 전에 바로 묻는다",
+    "en": "Asks at once without trying first"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "stress_response": [
+      "sr:asks_late"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.keeps_own_notes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지난번에 적어 둔 메모를 확인한다",
+    "en": "Checks notes from the last time it happened"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.asks_someone_to_do_it",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 사람에게 대신 해 달라고 한다",
+    "en": "Asks someone else to do it for them"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "stress_response": [
+      "sr:asks_late"
+     ],
+     "digital_proficiency": [
+      "dp:high"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "help_seeking",
+   "option_id": "help_seeking.goes_to_a_public_helpdesk",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도서관이나 지역 공공 도움 창구를 찾는다",
+    "en": "Goes to a library or community help desk"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

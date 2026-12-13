@@ -1,0 +1,593 @@
+{
+ "dimension_id": "privacy_attitude",
+ "options": [
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.shares_freely",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시간이 절약된다면 정보를 쉽게 내준다",
+    "en": "Shares details freely if it saves time"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:secure"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.shares_minimum",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "필수 항목만 채운다",
+    "en": "Fills in only the required fields"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.gives_false_details",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가능하면 지어낸 정보를 넣는다",
+    "en": "Enters made-up details where possible"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.reads_the_policy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "약관과 개인정보 처리방침을 읽는다",
+    "en": "Reads the terms and the privacy policy"
+   },
+   "tags": [
+    "pv:reads_terms"
+   ],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.never_reads_the_policy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "약관과 개인정보 처리방침을 읽지 않고 동의한다",
+    "en": "Accepts the terms and the privacy policy without reading"
+   },
+   "tags": [
+    "pv:skips_terms"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.refuses_phone_number",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "전화번호는 주지 않는다",
+    "en": "Will not give a phone number"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.refuses_location",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "위치 공유를 꺼 둔다",
+    "en": "Keeps location sharing off"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.refuses_camera",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "카메라를 가려 둔다",
+    "en": "Keeps a cover over the camera"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.separate_email_for_signups",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가입용 메일 주소를 따로 쓴다",
+    "en": "Uses a separate address for sign-ups"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.one_password_everywhere",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "거의 모든 곳에 같은 비밀번호를 쓴다",
+    "en": "Uses one password almost everywhere"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:secure"
+     ]
+    },
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.password_manager",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모든 비밀번호를 비밀번호 관리 도구에 넣어 둔다",
+    "en": "Keeps every password in a password manager"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:low"
+     ]
+    },
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.passwords_on_paper",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비밀번호를 종이 수첩에 적어 둔다",
+    "en": "Keeps passwords in a paper notebook"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.family_knows_passwords",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족에게 비밀번호를 알려 준다",
+    "en": "Shares passwords with family"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:secure"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.guardian_manages_accounts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보호자가 계정을 관리한다",
+    "en": "A guardian manages their accounts"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 17
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.self_hosts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "스스로 운영하는 장비에 데이터를 둔다",
+    "en": "Keeps data on equipment they run themselves"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "digital_proficiency": [
+      "dp:high"
+     ]
+    },
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.avoids_cloud",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "클라우드 저장을 피한다",
+    "en": "Avoids cloud storage"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none",
+      "dp:cloud"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.no_social_media",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "공개 SNS 프로필을 두지 않는다",
+    "en": "Keeps no public social media profile"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.public_by_default",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기본적으로 공개로 올린다",
+    "en": "Posts publicly by default"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:low",
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.worries_about_children_data",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족 중 아이들의 정보를 가장 걱정한다",
+    "en": "Worries most about data on children in the family"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.burned_before",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "계정이 도용된 뒤로 더 조심한다",
+    "en": "More careful since an account was misused"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.nothing_to_hide_view",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "숨길 것이 없다고 말한다",
+    "en": "Says they have nothing to hide"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.trades_data_for_discounts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "할인을 받으려고 정보를 준다",
+    "en": "Gives data in exchange for discounts"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.checks_app_permissions",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "앱 권한을 하나하나 살핀다",
+    "en": "Reviews app permissions one by one"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:low"
+     ]
+    },
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.pays_to_avoid_tracking",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "추적을 피하려고 돈을 더 낸다",
+    "en": "Pays more to avoid tracking"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "excludes_tags": {
+     "spending_capacity": [
+      "sp:tight"
+     ],
+     "digital_proficiency": [
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.cash_for_privacy",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기록을 남기지 않으려고 현금을 쓴다",
+    "en": "Pays in cash to leave no record"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.wary_of_ai_training",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자기 글이 AI 학습에 쓰이는 것을 원하지 않는다",
+    "en": "Does not want their words used to train AI"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.shares_health_data_reluctantly",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "건강 정보는 얼굴을 보고서만 말한다",
+    "en": "Gives health details only face to face"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "option_id": "privacy_attitude.deletes_accounts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "쓰지 않는 계정은 지운다",
+    "en": "Deletes accounts they no longer use"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

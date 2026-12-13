@@ -1,0 +1,494 @@
+{
+ "dimension_id": "change_attitude",
+ "options": [
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.first_day_adopter",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새 도구가 나온 날 바로 써 본다",
+    "en": "Tries new tools on the day they come out"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:low",
+      "dp:none"
+     ],
+     "cognitive_tendency": [
+      "ct:status_quo"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.waits_for_second_version",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "두 번째 버전이 나올 때까지 기다린다",
+    "en": "Waits for the second version"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:early"
+     ],
+     "cognitive_tendency": [
+      "ct:novelty"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.adopts_when_peers_do",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "주변 사람들이 바꾸면 따라 바꾼다",
+    "en": "Switches when people around them have"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:early"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.keeps_until_broken",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고장 날 때까지 쓴다",
+    "en": "Keeps things until they break"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:early"
+     ],
+     "cognitive_tendency": [
+      "ct:novelty"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.reads_reviews_for_weeks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바꾸기 전에 몇 주씩 후기를 읽는다",
+    "en": "Reads reviews for weeks before switching"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.tries_then_returns",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새것을 써 보고는 자주 예전 것으로 돌아간다",
+    "en": "Tries the new thing and often goes back"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.runs_old_and_new_together",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한동안 옛것과 새것을 같이 쓴다",
+    "en": "Runs old and new side by side for a while"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.enjoys_relearning",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "바뀐 화면을 다시 익히는 것을 즐긴다",
+    "en": "Enjoys relearning a changed interface"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.resents_moved_buttons",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "익숙한 버튼의 위치가 바뀌면 언짢아한다",
+    "en": "Is upset when a familiar button moves"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.asks_what_it_replaces",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새것 덕분에 무엇을 안 해도 되는지 묻는다",
+    "en": "Asks what the new thing lets them stop doing"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.tries_new_ai_tools",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "새 AI 도구가 나오면 가입해 본다",
+    "en": "Signs up for new AI tools as they appear"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "ai_familiarity": [
+      "ai:none"
+     ],
+     "cognitive_tendency": [
+      "ct:status_quo"
+     ],
+     "digital_proficiency": [
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    },
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.skips_updates",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "업데이트를 최대한 미룬다",
+    "en": "Postpones updates for as long as possible"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:early"
+     ],
+     "cognitive_tendency": [
+      "ct:novelty"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.updates_at_once",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "업데이트가 오면 바로 설치한다",
+    "en": "Installs updates the moment they arrive"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "cognitive_tendency": [
+      "ct:status_quo"
+     ],
+     "digital_proficiency": [
+      "dp:none"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.needs_a_person_to_show",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "누군가 직접 보여 주면 받아들인다",
+    "en": "Adopts something once a person has shown them"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:early",
+      "dp:high"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.wants_proof_of_savings",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시간이나 돈이 절약된다는 증거를 원한다",
+    "en": "Wants proof that it saves time or money"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.loyal_to_one_brand",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "무엇이 바뀌어도 한 회사 제품을 쓴다",
+    "en": "Stays with one maker through every change"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.switches_freely",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "망설임 없이 다른 업체로 갈아탄다",
+    "en": "Switches providers without a second thought"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "excludes_tags": {
+     "cognitive_tendency": [
+      "ct:status_quo"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.keeps_paper_backup",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "디지털로 바꿔도 종이본을 같이 둔다",
+    "en": "Keeps a paper version alongside anything digital"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.champions_change",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 사람에게 새것을 써 보라고 권한다",
+    "en": "Talks others into trying new things"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "cognitive_tendency": [
+      "ct:status_quo"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.suspicious_of_hype",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "광고를 많이 하는 것일수록 깎아서 본다",
+    "en": "Discounts anything heavily advertised"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "cognitive_tendency": [
+      "ct:novelty"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.likes_beta_versions",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미완성 베타 버전을 자청해서 써 본다",
+    "en": "Volunteers for unfinished test versions"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:low",
+      "dp:none"
+     ],
+     "cognitive_tendency": [
+      "ct:status_quo"
+     ],
+     "digital_access": [
+      "offline"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.one_change_at_a_time",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "한 번에 한 가지 변화만 받아들인다",
+    "en": "Takes on only one change at a time"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "change_attitude",
+   "option_id": "change_attitude.ritual_keeper",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도구를 바꾼 뒤에도 예전 습관을 유지한다",
+    "en": "Keeps old habits even after switching tools"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

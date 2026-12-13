@@ -1,0 +1,573 @@
+{
+ "dimension_id": "life_event",
+ "options": [
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.moved_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 이사했다",
+    "en": "Recently moved home"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.started_studying",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 새 학교나 과정을 시작했다",
+    "en": "Recently started at a new school or course"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "education_stage": [
+      "in_progress"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.graduated",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 학업을 마쳤다",
+    "en": "Recently finished their studies"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 21,
+    "age_max": 40,
+    "requires_tags": {
+     "education_stage": [
+      "tertiary_completed"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.first_job",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 첫 직장을 다니기 시작했다",
+    "en": "Recently started a first job"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ],
+     "career_stage": [
+      "years:0",
+      "years:1"
+     ]
+    },
+    "excludes_tags": {
+     "employment_type": [
+      "owner"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.changed_job",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 직장을 옮겼다",
+    "en": "Recently changed jobs"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 20,
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.lost_job",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 일자리를 잃었다",
+    "en": "Recently lost a job"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "age_max": 64,
+    "excludes_tags": {
+     "employment_type": [
+      "working",
+      "retired",
+      "student",
+      "unpaid",
+      "on_leave"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.started_a_business",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 사업을 시작했다",
+    "en": "Recently opened a business"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "employment_type": [
+      "owner"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.retired_recently",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 은퇴했다",
+    "en": "Recently retired"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "employment_type": [
+      "retired"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.new_baby",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 가족에 아기가 생겼다",
+    "en": "A baby recently joined the family"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "household_composition": [
+      "solo",
+      "shared",
+      "facility"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.child_left_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 자녀가 독립했다",
+    "en": "A child recently left home"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 40
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.started_caring",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 가족 돌봄을 시작했다",
+    "en": "Recently began caring for a relative"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "requires_tags": {
+     "family_care": [
+      "giving"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.bereavement",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 가까운 사람을 떠나보냈다",
+    "en": "Recently lost someone close"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.new_partner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 배우자·연인과 함께 살기 시작했다",
+    "en": "Recently began living with a partner"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "excludes_tags": {
+     "household_composition": [
+      "solo",
+      "shared",
+      "facility"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.separated",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 배우자·연인과 헤어졌다",
+    "en": "Recently separated from a partner"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.moved_country",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 다른 나라로 옮겨 왔다",
+    "en": "Recently moved to another country"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "migration_experience": [
+      "abroad"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.returned_home_country",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "여러 해 외국에서 지내다 최근 고국으로 돌아왔다",
+    "en": "Recently returned to their home country after years abroad"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "requires_tags": {
+     "migration_experience": [
+      "abroad"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.new_diagnosis",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 병을 진단받았다",
+    "en": "Recently received a medical diagnosis"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.recovering",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "병이나 수술에서 회복하는 중이다",
+    "en": "Recovering from an illness or operation"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.new_pet",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 반려동물을 들였다",
+    "en": "Recently took in a pet"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.first_own_device",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 처음으로 자기 기기를 갖게 되었다",
+    "en": "Recently got a first device of their own"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:high"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.learning_to_drive",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운전을 배우는 중이다",
+    "en": "Learning to drive"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "excludes_tags": {
+     "transport_mode": [
+      "drives"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.paid_off_debt",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 빚을 다 갚았다",
+    "en": "Recently finished paying off a debt"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22,
+    "excludes_tags": {
+     "financial_pressure": [
+      "fp:debt"
+     ],
+     "spending_capacity": [
+      "sp:debt"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.big_exam_ahead",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "큰 시험을 앞두고 있다",
+    "en": "A major exam is coming up"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 12
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.joined_a_community",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 새 모임에 들어갔다",
+    "en": "Recently joined a new club or community"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.started_new_language",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 새 언어를 배우기 시작했다",
+    "en": "Recently began learning a new language"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.home_renovation",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집을 수리하는 중이다",
+    "en": "Having their home repaired"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "life_event",
+   "option_id": "life_event.changed_shift_pattern",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최근 근무 시간이 바뀌었다",
+    "en": "Working hours recently changed"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

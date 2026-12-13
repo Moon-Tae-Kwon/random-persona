@@ -69,6 +69,34 @@
     "ko": "세대·디지털",
     "en": "Generation & digital"
    }
+  },
+  {
+   "group_id": "mindset",
+   "labels_by_locale": {
+    "ko": "판단·성향",
+    "en": "Mindset & judgement"
+   }
+  },
+  {
+   "group_id": "interaction",
+   "labels_by_locale": {
+    "ko": "소통·협업",
+    "en": "Communication & collaboration"
+   }
+  },
+  {
+   "group_id": "trust_money",
+   "labels_by_locale": {
+    "ko": "신뢰·돈·프라이버시",
+    "en": "Trust, money & privacy"
+   }
+  },
+  {
+   "group_id": "situation",
+   "labels_by_locale": {
+    "ko": "사용 상황·삶의 국면",
+    "en": "Situation of use & life stage"
+   }
   }
  ],
  "dimensions": [
@@ -124,10 +152,16 @@
    "parent_dimension": "country",
    "nullable": true,
    "null_weight": 0.0,
-   "sampling_order": 2,
+   "sampling_order": 4,
    "prompt_priority": 2,
-   "applicability_rules": {},
-   "version": "0.1.0",
+   "applicability_rules": {
+    "excludes_tags": {
+     "living_environment": [
+      "rural"
+     ]
+    }
+   },
+   "version": "0.3.0",
    "active": true
   },
   {
@@ -160,10 +194,10 @@
    "parent_dimension": null,
    "nullable": false,
    "null_weight": 0.0,
-   "sampling_order": 4,
+   "sampling_order": 2,
    "prompt_priority": 2,
    "applicability_rules": {},
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true
   },
   {
@@ -1303,6 +1337,350 @@
    "prompt_priority": 2,
    "applicability_rules": {},
    "version": "0.2.0",
+   "active": true
+  },
+  {
+   "dimension_id": "cognitive_tendency",
+   "group_id": "mindset",
+   "labels_by_locale": {
+    "ko": "판단 습관",
+    "en": "Judgement habit"
+   },
+   "value_type": "categorical",
+   "target_count": 36,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 100,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "group_id": "mindset",
+   "labels_by_locale": {
+    "ko": "불확실할 때의 반응",
+    "en": "Response to uncertainty"
+   },
+   "value_type": "categorical",
+   "target_count": 24,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 101,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "time_orientation",
+   "group_id": "mindset",
+   "labels_by_locale": {
+    "ko": "시간 관점",
+    "en": "Time orientation"
+   },
+   "value_type": "categorical",
+   "target_count": 17,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 102,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "motivation_driver",
+   "group_id": "mindset",
+   "labels_by_locale": {
+    "ko": "움직이게 하는 것",
+    "en": "What moves them"
+   },
+   "value_type": "categorical",
+   "target_count": 27,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 103,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "stress_response",
+   "group_id": "mindset",
+   "labels_by_locale": {
+    "ko": "압박을 받을 때",
+    "en": "Under pressure"
+   },
+   "value_type": "categorical",
+   "target_count": 24,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 104,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "change_attitude",
+   "group_id": "mindset",
+   "labels_by_locale": {
+    "ko": "새것을 받아들이는 태도",
+    "en": "Attitude to new things"
+   },
+   "value_type": "categorical",
+   "target_count": 23,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 105,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "communication_style",
+   "group_id": "interaction",
+   "labels_by_locale": {
+    "ko": "소통 방식",
+    "en": "Communication style"
+   },
+   "value_type": "categorical",
+   "target_count": 29,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 110,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "conflict_style",
+   "group_id": "interaction",
+   "labels_by_locale": {
+    "ko": "의견이 부딪칠 때",
+    "en": "When views clash"
+   },
+   "value_type": "categorical",
+   "target_count": 22,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 111,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "group_id": "interaction",
+   "labels_by_locale": {
+    "ko": "함께 일하는 방식",
+    "en": "Collaboration style"
+   },
+   "value_type": "categorical",
+   "target_count": 27,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 112,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "feedback_preference",
+   "group_id": "interaction",
+   "labels_by_locale": {
+    "ko": "피드백을 받는 방식",
+    "en": "How they take feedback"
+   },
+   "value_type": "categorical",
+   "target_count": 22,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 113,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "help_seeking",
+   "group_id": "interaction",
+   "labels_by_locale": {
+    "ko": "막혔을 때 하는 행동",
+    "en": "What they do when stuck"
+   },
+   "value_type": "categorical",
+   "target_count": 26,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 114,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "trust_basis",
+   "group_id": "trust_money",
+   "labels_by_locale": {
+    "ko": "무엇을 믿는가",
+    "en": "What they trust"
+   },
+   "value_type": "categorical",
+   "target_count": 28,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 120,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "privacy_attitude",
+   "group_id": "trust_money",
+   "labels_by_locale": {
+    "ko": "개인정보를 대하는 태도",
+    "en": "Attitude to personal data"
+   },
+   "value_type": "categorical",
+   "target_count": 28,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 121,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "money_attitude",
+   "group_id": "trust_money",
+   "labels_by_locale": {
+    "ko": "돈을 대하는 태도",
+    "en": "Attitude to money"
+   },
+   "value_type": "categorical",
+   "target_count": 26,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 122,
+   "prompt_priority": 3,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "group_id": "trust_money",
+   "labels_by_locale": {
+    "ko": "지금의 돈 걱정",
+    "en": "Current money worry"
+   },
+   "value_type": "categorical",
+   "target_count": 25,
+   "parent_dimension": null,
+   "nullable": true,
+   "null_weight": 0.0,
+   "sampling_order": 123,
+   "prompt_priority": 2,
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "usage_context",
+   "group_id": "situation",
+   "labels_by_locale": {
+    "ko": "주로 쓰는 상황",
+    "en": "Typical conditions of use"
+   },
+   "value_type": "categorical",
+   "target_count": 33,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 130,
+   "prompt_priority": 1,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "reading_style",
+   "group_id": "situation",
+   "labels_by_locale": {
+    "ko": "글·화면을 읽는 방식",
+    "en": "How they read text and screens"
+   },
+   "value_type": "categorical",
+   "target_count": 25,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 131,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "group_id": "situation",
+   "labels_by_locale": {
+    "ko": "주된 분야에서의 깊이",
+    "en": "Depth in their main field"
+   },
+   "value_type": "categorical",
+   "target_count": 24,
+   "parent_dimension": null,
+   "nullable": false,
+   "null_weight": 0.0,
+   "sampling_order": 132,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.3.0",
+   "active": true
+  },
+  {
+   "dimension_id": "life_event",
+   "group_id": "situation",
+   "labels_by_locale": {
+    "ko": "최근 삶의 변화",
+    "en": "Recent change in life"
+   },
+   "value_type": "categorical",
+   "target_count": 27,
+   "parent_dimension": null,
+   "nullable": true,
+   "null_weight": 0.35,
+   "sampling_order": 133,
+   "prompt_priority": 2,
+   "applicability_rules": {},
+   "version": "0.3.0",
    "active": true
   }
  ]

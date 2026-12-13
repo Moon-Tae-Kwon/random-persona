@@ -333,14 +333,16 @@
     "ko": "혼자서 자녀를 키움",
     "en": "Raising children alone"
    },
-   "tags": [],
+   "tags": [
+    "giving"
+   ],
    "applicability_rules": {
     "age_min": 20,
     "age_max": 64
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.6",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -388,13 +390,15 @@
     "ko": "성인 형제자매를 돌봄",
     "en": "Caring for an adult sibling"
    },
-   "tags": [],
+   "tags": [
+    "giving"
+   ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.6",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -406,14 +410,16 @@
     "ko": "자녀 양육을 번갈아 맡음",
     "en": "Shares parenting across two households"
    },
-   "tags": [],
+   "tags": [
+    "giving"
+   ],
    "applicability_rules": {
     "age_min": 22,
     "age_max": 64
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.6",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -477,14 +483,16 @@
     "ko": "아픈 자녀를 간병 중",
     "en": "Caring for a sick child"
    },
-   "tags": [],
+   "tags": [
+    "giving"
+   ],
    "applicability_rules": {
     "age_min": 22,
     "age_max": 70
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.6",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -496,13 +504,15 @@
     "ko": "수술 후 회복 중인 가족 돌봄",
     "en": "Caring for family recovering from surgery"
    },
-   "tags": [],
+   "tags": [
+    "giving"
+   ],
    "applicability_rules": {
     "age_min": 16
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.6",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -514,13 +524,15 @@
     "ko": "기억이 흐려진 가족을 돌봄",
     "en": "Looks after a relative with dementia"
    },
-   "tags": [],
+   "tags": [
+    "giving"
+   ],
    "applicability_rules": {
     "age_min": 25
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.6",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -532,14 +544,16 @@
     "ko": "형제들과 부모 돌봄을 나눠 맡음",
     "en": "Shares parent care with siblings"
    },
-   "tags": [],
+   "tags": [
+    "giving"
+   ],
    "applicability_rules": {
     "age_min": 30,
     "age_max": 74
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.6",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -551,11 +565,13 @@
     "ko": "조부모를 곁에서 도움",
     "en": "Helps out grandparents nearby"
    },
-   "tags": [],
+   "tags": [
+    "giving"
+   ],
    "applicability_rules": {},
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.6",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -567,13 +583,15 @@
     "ko": "손주 등하원을 맡음",
     "en": "Handles grandchildren's school runs"
    },
-   "tags": [],
+   "tags": [
+    "giving"
+   ],
    "applicability_rules": {
     "age_min": 50
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.6",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   }

@@ -1,0 +1,1 @@
+I am building a tool-lending app for my neighbourhood. Plan the sign-up form: which fields, in what order, and how we verify people. Keep it under 150 words.

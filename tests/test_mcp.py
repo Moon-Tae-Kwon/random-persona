@@ -35,10 +35,10 @@ def test_notifications_get_no_response_and_unknown_methods_get_an_error():
 
 def test_tools_are_listed_with_schemas():
     tools = {t["name"]: t for t in rpc("tools/list")["result"]["tools"]}
-    assert set(tools) == {"draw_persona", "persona_panel", "list_dimensions"}
+    assert set(tools) == {"draw_persona", "list_dimensions"}
     for spec in tools.values():
         assert spec["description"] and spec["inputSchema"]["type"] == "object"
-    assert "maximum" not in tools["draw_persona"]["inputSchema"]["properties"]["count"]
+    assert tools["draw_persona"]["inputSchema"]["properties"]["count"]["maximum"] == mcp_server.MAX_COUNT
 
 
 def test_draw_persona_formats():
@@ -48,26 +48,32 @@ def test_draw_persona_formats():
     text, _ = tool("draw_persona", {"seed": 11, "format": "text", "locale": "ko"})
     assert text == rp.render_text(rp.draw(catalog, 11, 1, "ko"), catalog, "ko")
     roleplay, _ = tool("draw_persona", {"seed": 11, "format": "roleplay", "locale": "en"})
-    assert roleplay.startswith("From now on, you converse as") and roleplay.endswith("(seed 11 · dictionary 0.2.0)")
+    assert roleplay.startswith("From now on, you converse as") and roleplay.endswith("(seed 11 · dictionary 0.3.0)")
     data = json.loads(tool("draw_persona", {"seed": 11, "format": "json", "catalog": "starter"})[0])
     assert data["seed"] == 11 and data["dictionary_version"] == "0.1.0" and len(data["personas"]) == 1
     a, b = tool("draw_persona")[0], tool("draw_persona")[0]
     assert a != b
 
 
-def test_persona_panel_and_list_dimensions():
-    catalog = rp.load_catalog()
-    panel, error = tool("persona_panel", {"topic": "pricing", "count": 3, "seed": 4, "locale": "en"})
-    assert not error and panel == rp.render_panel(rp.draw(catalog, 4, 3, "en"), catalog, "pricing", "en")
-    assert tool("persona_panel", {"seed": 4, "locale": "en"})[0].count("### P") == 5
+def test_draw_persona_chance():
+    always, error = tool("draw_persona", {"seed": 11, "chance": "always", "locale": "en"})
+    assert not error and always == tool("draw_persona", {"seed": 11, "locale": "en"})[0]
+    never, error = tool("draw_persona", {"chance": "never"})
+    assert not error and never == mcp_server.NO_PERSONA
+    results = [tool("draw_persona", {"chance": "1/2", "catalog": "starter"})[0] for _ in range(60)]
+    assert 8 <= results.count(mcp_server.NO_PERSONA) <= 52
+    assert tool("draw_persona", {"chance": "now and then"})[1]
+
+
+def test_list_dimensions():
     listing, error = tool("list_dimensions", {"locale": "en"})
-    assert not error and listing.startswith("dictionary 0.2.0: 66 dimensions, ") and listing.count("\n- ") == 66
+    assert not error and listing.startswith("dictionary 0.3.0: 85 dimensions, ") and listing.count("\n- ") == 85
 
 
 def test_bad_arguments_come_back_as_tool_errors_not_crashes():
     for name, arguments in [("draw_persona", {"count": 0}), ("draw_persona", {"count": "many"}), ("draw_persona", {"seed": "x"}),
                             ("draw_persona", {"format": "pdf"}), ("draw_persona", {"locale": "fr"}), ("draw_persona", {"catalog": "/no/such/dir"}),
-                            ("persona_panel", {"count": 1}), ("no_such_tool", {})]:
+                            ("persona_panel", {"count": 3}), ("no_such_tool", {})]:
         text, error = tool(name, arguments)
         assert error and text, (name, arguments)
     assert rpc("tools/call", {"name": "draw_persona", "arguments": [1]})["error"]["code"] == -32602
@@ -75,9 +81,10 @@ def test_bad_arguments_come_back_as_tool_errors_not_crashes():
 
 def test_prompts():
     names = {p["name"] for p in rpc("prompts/list")["result"]["prompts"]}
-    assert names == {"persona_lens", "persona_panel"}
-    message = rpc("prompts/get", {"name": "persona_panel", "arguments": {"topic": "naming", "count": "3"}})["result"]["messages"][0]
-    assert message["role"] == "user" and "**Topic:** naming" in message["content"]["text"] and message["content"]["text"].count("### P") == 3
+    assert names == {"persona_lens"}
+    message = rpc("prompts/get", {"name": "persona_lens", "arguments": {"count": "2"}})["result"]["messages"][0]
+    assert message["role"] == "user" and message["content"]["text"].count("## Persona ") == 2
+    assert "error" in rpc("prompts/get", {"name": "persona_panel"})
     assert "error" in rpc("prompts/get", {"name": "nope"})
 
 

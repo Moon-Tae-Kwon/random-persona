@@ -1,0 +1,393 @@
+{
+ "dimension_id": "uncertainty_response",
+ "options": [
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.waits_for_clarity",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "상황이 분명해질 때까지 기다린다",
+    "en": "Waits until things become clear"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.acts_then_adjusts",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "먼저 움직이고 가면서 고친다",
+    "en": "Acts first and adjusts along the way"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.asks_many_questions",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모르는 것이 무엇인지 드러날 때까지 묻는다",
+    "en": "Asks questions until the unknowns are named"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.makes_a_plan_b",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시작하기 전에 두 번째 계획을 마련한다",
+    "en": "Prepares a second plan before starting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.seeks_reassurance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "괜찮을 거라는 말을 누군가에게 듣고 싶어 한다",
+    "en": "Wants someone to say it will be fine"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.reads_everything",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "구할 수 있는 자료를 다 읽고 나서 움직인다",
+    "en": "Reads all the material available before moving"
+   },
+   "tags": [
+    "ur:reads_all"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.avoids_the_topic",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "불분명한 일은 머릿속에서 밀어 둔다",
+    "en": "Puts the unclear matter out of mind"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.splits_into_steps",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모르는 부분을 작게 쪼개 하나씩 확인한다",
+    "en": "Breaks the unknown into small testable steps"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.trusts_routine",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "확신이 없으면 늘 하던 방식으로 돌아간다",
+    "en": "Falls back on routine when unsure"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.finds_it_exciting",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "결과를 모른다는 것 자체를 즐긴다",
+    "en": "Finds not knowing the outcome exciting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.loses_sleep",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정해지지 않은 일로 밤늦게까지 걱정한다",
+    "en": "Worries late into the night over open questions"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.sets_a_deadline",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "고민에 기한을 정하고 그때 결정한다",
+    "en": "Gives the doubt a deadline and then decides"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.copies_a_peer",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "비슷한 처지의 사람이 한 대로 따라 한다",
+    "en": "Does what a person in a similar spot did"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.wants_guarantees",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "환불·보증이 있어야 진행한다",
+    "en": "Proceeds only with a refund or guarantee"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.estimates_odds",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "결과마다 대략의 확률을 매겨 본다",
+    "en": "Puts rough odds on each outcome"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.prepares_for_worst",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최악에 대비하고 더 나은 결과를 기대한다",
+    "en": "Prepares for the worst and hopes for better"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.assumes_it_works_out",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "대개는 잘 풀린다고 생각한다",
+    "en": "Assumes things usually work out"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.writes_it_down",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "아는 것과 모르는 것을 적어서 정리한다",
+    "en": "Writes down what is known and unknown"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.talks_it_through",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "누군가와 말로 풀어 가며 정리한다",
+    "en": "Thinks aloud with someone until it settles"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.keeps_options_open",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "선택지를 남겨 두려고 확정을 미룬다",
+    "en": "Avoids committing so options stay open"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.commits_to_end_doubt",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "불안을 끝내려고 일찍 확정해 버린다",
+    "en": "Commits early just to end the doubt"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.checks_official_source",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "소문은 넘기고 공식 출처를 확인한다",
+    "en": "Goes to the official source and ignores rumours"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.tolerates_ambiguity",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "답이 없는 채로 두어도 불편해하지 않는다",
+    "en": "Is comfortable leaving a question unanswered"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "uncertainty_response",
+   "option_id": "uncertainty_response.needs_an_example",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "구체적인 예를 보기 전에는 판단하지 못한다",
+    "en": "Cannot judge until shown a concrete example"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

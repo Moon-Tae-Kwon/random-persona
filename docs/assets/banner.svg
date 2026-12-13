@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="random-persona: a stranger's point of view, now and then">
+<style>text{font-family:-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}</style>
+<rect width="1200" height="300" rx="24" fill="#293241"/>
+<rect x="40" y="250" width="1120" height="2" fill="#3d5a80"/>
+<g opacity="0.55" fill="#98c1d9"><circle cx="110" cy="127" r="22"/><path d="M72 227a38 46 0 0 1 76 0z"/></g>
+<g opacity="0.55" fill="#98c1d9"><circle cx="200" cy="127" r="22"/><path d="M162 227a38 46 0 0 1 76 0z"/></g>
+<g opacity="0.55" fill="#98c1d9"><circle cx="290" cy="127" r="22"/><path d="M252 227a38 46 0 0 1 76 0z"/></g>
+<g opacity="1" fill="#ee6c4d"><circle cx="380" cy="112" r="22"/><path d="M342 212a38 46 0 0 1 76 0z"/></g>
+<g opacity="0.55" fill="#98c1d9"><circle cx="470" cy="127" r="22"/><path d="M432 227a38 46 0 0 1 76 0z"/></g>
+<g transform="translate(408 44) rotate(12)"><rect width="46" height="46" rx="9" fill="#fffaf0"/><circle cx="12" cy="12" r="4" fill="#293241"/><circle cx="34" cy="12" r="4" fill="#293241"/><circle cx="23" cy="23" r="4" fill="#293241"/><circle cx="12" cy="34" r="4" fill="#293241"/><circle cx="34" cy="34" r="4" fill="#293241"/></g>
+<text x="560" y="128" font-size="62" font-weight="800" fill="#fffaf0">random-persona</text>
+<text x="562" y="176" font-size="25" fill="#e0fbfc">A stranger's point of view, now and then.</text>
+<text x="562" y="212" font-size="18" fill="#98c1d9">One randomly drawn fictional person joins your AI session</text>
+<text x="562" y="238" font-size="18" fill="#98c1d9">and shows what your own data and habits of thought leave out.</text>
+<text x="110" y="282" font-size="15" fill="#98c1d9">85 dimensions · 5,762 options · Claude Code plugin · MCP server · CLI · Python and JavaScript · no dependencies</text>
+</svg>

@@ -1,0 +1,393 @@
+{
+ "dimension_id": "stress_response",
+ "options": [
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.goes_quiet",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말수가 줄고 혼자 처리한다",
+    "en": "Goes quiet and works alone"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.talks_more",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "말이 많아지고 생각을 소리 내어 한다",
+    "en": "Talks more and thinks out loud"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.makes_lists",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "목록을 만들어 통제감을 되찾는다",
+    "en": "Makes lists to regain control"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.speeds_up",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "속도를 올리고 확인을 건너뛴다",
+    "en": "Speeds up and skips checks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.slows_down",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "속도를 늦추고 두 번 확인한다",
+    "en": "Slows down and double-checks"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.jokes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농담으로 분위기를 푼다",
+    "en": "Lightens the mood with jokes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.asks_for_help_early",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일찍 도움을 청한다",
+    "en": "Asks for help early"
+   },
+   "tags": [
+    "sr:asks_early"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.asks_for_help_late",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다른 방법이 없을 때에야 도움을 청한다",
+    "en": "Asks for help only when nothing else is left"
+   },
+   "tags": [
+    "sr:asks_late"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.steps_away",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "잠시 자리를 떠났다가 돌아온다",
+    "en": "Steps away and comes back later"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.short_tempered",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가까운 사람에게 날카로워진다",
+    "en": "Gets short-tempered with those nearby"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.over_prepares",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "필요한 것보다 훨씬 많이 준비한다",
+    "en": "Prepares far more than needed"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.moves_to_another_task",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그 일을 내려놓고 다른 일로 넘어간다",
+    "en": "Drops the task and moves to another"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.focuses_sharply",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오히려 더 또렷하고 집중하게 된다",
+    "en": "Becomes sharper and more focused"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.forgets_things",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사소한 것을 잊기 시작한다",
+    "en": "Starts forgetting small things"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.eats_or_snacks",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "먹을 것이나 마실 것을 찾는다",
+    "en": "Reaches for food or a drink"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.sleeps_on_it",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그날은 멈추고 자고 나서 다시 본다",
+    "en": "Stops for the day and sleeps on it"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.blames_self",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자기 탓부터 한다",
+    "en": "Blames themselves first"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.blames_the_tool",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "도구나 시스템 탓부터 한다",
+    "en": "Blames the tool or the system first"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.sticks_to_the_rules",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "절차를 글자 그대로 따른다",
+    "en": "Follows the procedure to the letter"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.improvises",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "절차를 내려놓고 임기응변한다",
+    "en": "Drops the procedure and improvises"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.needs_quiet",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "조용하지 않으면 이어 가지 못한다",
+    "en": "Cannot continue unless it is quiet"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.exercises",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몸을 움직여 푼다",
+    "en": "Works it off through movement"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.writes_it_out",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "문제를 글로 적으며 가라앉힌다",
+    "en": "Writes the problem out to calm down"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "stress_response",
+   "option_id": "stress_response.hides_it",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "겉으로 전혀 드러내지 않는다",
+    "en": "Shows nothing on the outside"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

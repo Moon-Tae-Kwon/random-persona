@@ -1,14 +1,31 @@
 #!/bin/sh
-# Launcher used by the Claude Code plugin (hook, MCP server, /persona commands) and handy from a source checkout:
+# Launcher used by the Claude Code plugin (hook, MCP server, /persona command) and handy from a source checkout:
 # runs the Python package that sits next to this directory. Needs Python 3.9+, nothing else.
-case "$0" in
-  */*) here="${0%/*}" ;;
-  *) here="." ;;
+#
+# Python is started in isolated mode (-I): the directory it is started in and PYTHON* variables are not on the import
+# path, so a file such as secrets.py in whatever project the session is opened in can never be imported instead of
+# the standard library. Only this plugin's own directory is added, and only after checking that the package is there.
+self="$0"
+case "$self" in
+  */*) ;;
+  *) self=$(command -v -- "$self" 2>/dev/null) || self="" ;;      # started as "sh random-persona" or found on PATH
 esac
-root="$here/.."
+while [ -n "$self" ] && [ -L "$self" ]; do                        # started through a symbolic link: follow it
+  target=$(readlink "$self") || break
+  case "$target" in
+    /*) self="$target" ;;
+    *) self="${self%/*}/$target" ;;
+  esac
+done
+root="${self%/*}/.."
+if [ -z "$self" ] || [ ! -f "$root/random_persona/cli.py" ]; then
+  [ "${1:-}" = "hook" ] && exit 0      # a session-start hook must stay silent and succeed
+  echo "random-persona: cannot find the random_persona package next to this launcher" >&2
+  exit 127
+fi
 for py in python3 python; do
-  if command -v "$py" >/dev/null 2>&1 && "$py" -c 'import sys; sys.exit(0 if sys.version_info >= (3, 9) else 1)' 2>/dev/null; then
-    PYTHONPATH="$root${PYTHONPATH:+:$PYTHONPATH}" PYTHONDONTWRITEBYTECODE=1 exec "$py" -m random_persona "$@"
+  if command -v "$py" >/dev/null 2>&1 && "$py" -I -c 'import sys; sys.exit(0 if sys.version_info >= (3, 9) else 1)' 2>/dev/null; then
+    exec "$py" -I -B -c 'import sys; sys.path.insert(0, sys.argv[1]); from random_persona.cli import main; sys.exit(main(sys.argv[2:]))' "$root" "$@"
   fi
 done
 # No usable Python. A session-start hook must stay silent and succeed; everything else explains itself.

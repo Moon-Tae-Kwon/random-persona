@@ -1,0 +1,446 @@
+{
+ "dimension_id": "collaboration_style",
+ "options": [
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.solo_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "혼자 하고 끝난 뒤에 공유한다",
+    "en": "Works alone and shares when finished"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.shares_drafts_early",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "거친 초안을 일찍 공유한다",
+    "en": "Shares rough drafts early"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.needs_clear_roles",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시작 전에 역할이 정해져 있어야 한다",
+    "en": "Needs roles settled before starting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.takes_the_lead",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "어느새 모임을 이끌고 있다",
+    "en": "Ends up organising the group"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.supports_from_the_side",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "앞에 선 사람을 옆에서 돕는 쪽을 택한다",
+    "en": "Prefers to support the person in front"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.keeps_everyone_informed",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모두에게 자세히 알린다",
+    "en": "Keeps everyone updated in detail"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.reports_only_when_asked",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물어볼 때만 알린다",
+    "en": "Reports only when asked"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.pairs_up",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "딱 한 명과 짝을 이룰 때 가장 잘한다",
+    "en": "Works best with exactly one partner"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.large_group_energised",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사람이 많은 자리에서 힘을 얻는다",
+    "en": "Gains energy from a large group"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.large_group_drained",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사람이 많은 자리에서 지친다",
+    "en": "Is worn out by large groups"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.meeting_lover",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모여서 이야기해 정하기를 좋아한다",
+    "en": "Prefers to settle things by getting everyone together"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.meeting_avoider",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모이기보다 메시지를 택한다",
+    "en": "Prefers a message to getting together"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.documents_everything",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다음 사람을 위해 모든 것을 적어 둔다",
+    "en": "Writes everything down for the next person"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.keeps_it_in_head",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "요령을 머릿속에만 둔다",
+    "en": "Keeps the know-how in their head"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.asks_for_feedback_often",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "의견을 자주 구한다",
+    "en": "Asks for feedback often"
+   },
+   "tags": [
+    "cs:asks_feedback"
+   ],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.dislikes_being_watched",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "누가 지켜보면 일하지 못한다",
+    "en": "Cannot work while being watched"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.delegates_easily",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일을 쉽게 맡긴다",
+    "en": "Hands tasks over easily"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.does_it_all_personally",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "차라리 전부 직접 한다",
+    "en": "Would rather do it all personally"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.teaches_while_working",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일하면서 다른 사람을 가르친다",
+    "en": "Teaches others while working"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.learns_by_shadowing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "누가 하는 것을 보고 배운다",
+    "en": "Learns by watching someone do it"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.strict_about_deadlines",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "함께 정한 기한에 엄격하다",
+    "en": "Is strict about shared deadlines"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.flexible_about_deadlines",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "함께 정한 기한을 대략적인 것으로 여긴다",
+    "en": "Treats shared deadlines as approximate"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.across_time_zones",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시간대가 다른 사람들과 일한다",
+    "en": "Works with people in other time zones"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.credits_others",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "남의 공을 꼭 밝힌다",
+    "en": "Makes a point of crediting others"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.wants_own_credit",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자기 기여가 인정되기를 바란다",
+    "en": "Wants their own contribution acknowledged"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.peacemaker",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사람들 사이의 갈등을 누그러뜨린다",
+    "en": "Smooths things between other people"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "collaboration_style",
+   "option_id": "collaboration_style.challenger",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "모임에서 일부러 반대 입장을 맡는다",
+    "en": "Plays devil's advocate in a group"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

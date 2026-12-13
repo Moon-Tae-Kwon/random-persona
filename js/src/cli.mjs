@@ -1,19 +1,19 @@
-// Command line: random-persona <sample|lens|prompt|panel|validate>
-// Prints the same stdout as the Python CLI for the same arguments. hook / mcp / coverage exist in the Python package only.
+// Command line: random-persona <sample|lens|prompt|validate>
+// Prints the same stdout as the Python CLI for the same arguments. card / options / coverage / hook / mcp exist in the Python package only.
 import { renderAgentPrompt } from './agent_prompt.mjs';
 import { CatalogError, loadCatalog, validateDir } from './catalog.mjs';
 import { checkConstraints } from './constraints.mjs';
 import { SamplingError, ValueError } from './errors.mjs';
-import { VERSION, draw } from './index.mjs';
+import { appears, parseFrequency } from './frequency.mjs';
+import { VERSION, dailySeed, draw } from './index.mjs';
 import { DETAILS, renderLens } from './lens.mjs';
 import { LOCALES, defaultLocale } from './locale.mjs';
-import { renderPanel } from './panel.mjs';
-import { dumps } from './pyjson.mjs';
+import { dumps, pyRepr } from './pyjson.mjs';
 import { renderText } from './render.mjs';
 import { meaningfulRelaxations } from './sampler.mjs';
 
-const PYTHON_ONLY = ['coverage', 'hook', 'mcp'];
-const COMMANDS = ['sample', 'lens', 'prompt', 'panel', 'validate', ...PYTHON_ONLY];
+const PYTHON_ONLY = ['card', 'options', 'coverage', 'hook', 'mcp'];
+const COMMANDS = ['sample', 'lens', 'prompt', 'validate', ...PYTHON_ONLY];
 const USAGE = `usage: random-persona [-h] [--version] {${COMMANDS.join(',')}} ...`;
 const HELP = `${USAGE}
 
@@ -22,15 +22,18 @@ population, never a real person.
 
 commands:
   sample     draw personas and print them                     [--count/-n N] [--json] [--seed S] [--locale en|ko] [--catalog X]
-  lens       draw personas as a 'lens' for an AI agent        [--count/-n N] [--detail brief|full] [--seed S] [--locale en|ko] [--catalog X]
+  lens       draw personas as a 'lens' for an AI agent        [--count/-n N] [--detail brief|full] [--chance P] [--seed S] [--locale en|ko] [--catalog X]
   prompt     draw one persona as a role-play system prompt    [--seed S] [--locale en|ko] [--catalog X]
-  panel      draw personas and print a panel-discussion brief [topic ...] [--count/-n N] [--detail brief|full] [--seed S] [--locale en|ko] [--catalog X]
   validate   check a dictionary directory                     [--catalog X]
-  coverage, hook, mcp   Python package only (pip install random-persona)
+  card, options, coverage, hook, mcp   Python package only
 
   --catalog X   dictionary: a directory, or a bundled name - "full" (default) or "starter"; env RANDOM_PERSONA_CATALOG
   --seed S      same seed, same result (default: a new seed each run)
-  --locale L    language (default: RANDOM_PERSONA_LOCALE, else ko on a Korean system, else en)`;
+  --locale L    language (default: RANDOM_PERSONA_LOCALE, else ko on a Korean system, else en)
+  --where C     only a persona that fits, e.g. --where 'age>=60' --where generation=gen_z (repeatable; sample, lens, prompt)
+  --not D=V     rule values out, e.g. --not country=kr,us (same as --where 'country!=kr,us')
+  --daily       the persona of the day: today's date is the seed
+  --chance P    lens only: draw only some of the time - always | never | 0.25 | 25% | 1/4 (otherwise print nothing, exit 0)`;
 
 class UsageError extends Error {}
 
@@ -38,13 +41,13 @@ class UsageError extends Error {}
 const OPTIONS = {
   '--count': ['count', true], '-n': ['count', true], '--json': ['json', false], '--seed': ['seed', true],
   '--locale': ['locale', true], '--catalog': ['catalog', true], '--catalog-dir': ['catalog', true],
-  '--detail': ['detail', true],
+  '--detail': ['detail', true], '--chance': ['chance', true], '--where': ['where', true], '--not': ['where_not', true],
+  '--daily': ['daily', false],
 };
 const ALLOWED = {
-  sample: ['count', 'json', 'seed', 'locale', 'catalog'],
-  lens: ['count', 'detail', 'seed', 'locale', 'catalog'],
-  prompt: ['seed', 'locale', 'catalog'],
-  panel: ['count', 'detail', 'seed', 'locale', 'catalog'],
+  sample: ['count', 'json', 'seed', 'locale', 'catalog', 'where', 'where_not', 'daily'],
+  lens: ['count', 'detail', 'chance', 'seed', 'locale', 'catalog', 'where', 'where_not', 'daily'],
+  prompt: ['seed', 'locale', 'catalog', 'where', 'where_not', 'daily'],
   validate: ['catalog'],
 };
 
@@ -54,7 +57,7 @@ function parseInteger(name, text) {
 }
 
 function parseArgs(cmd, argv) {
-  const args = { count: cmd === 'panel' ? 5 : 1, json: false, seed: null, locale: null, catalog: null, detail: 'brief', topic: [] };
+  const args = { count: 1, json: false, seed: null, locale: null, catalog: null, detail: 'brief', chance: null, where: [], where_not: [], daily: false };
   const positional = [];
   for (let i = 0; i < argv.length; i += 1) {
     let token = argv[i];
@@ -100,12 +103,13 @@ function parseArgs(cmd, argv) {
     } else if (key === 'detail') {
       if (!DETAILS.includes(value)) throw new UsageError(`argument --detail: invalid choice: '${value}' (choose from ${DETAILS.map((d) => `'${d}'`).join(', ')})`);
       args.detail = value;
+    } else if (key === 'where' || key === 'where_not') {
+      args[key].push(value);
     } else {
       args[key] = value;
     }
   }
-  if (cmd === 'panel') args.topic = positional;
-  else if (positional.length) throw new UsageError(`unrecognized arguments: ${positional.join(' ')}`);
+  if (positional.length) throw new UsageError(`unrecognized arguments: ${positional.join(' ')}`);
   return args;
 }
 
@@ -133,7 +137,7 @@ export function main(argv = process.argv.slice(2), io = {}) {
     return usage(`argument cmd: invalid choice: '${first}' (choose from ${COMMANDS.map((c) => `'${c}'`).join(', ')})`);
   }
   if (PYTHON_ONLY.includes(first)) {
-    err(`random-persona: '${first}' is available in the Python package only - pip install random-persona, then: random-persona ${first}`);
+    err(`random-persona: '${first}' is available in the Python package only - run it with: uvx --from git+https://github.com/Moon-Tae-Kwon/random-persona random-persona ${first}`);
     return 2;
   }
   let args;
@@ -155,13 +159,34 @@ export function main(argv = process.argv.slice(2), io = {}) {
     return issues.length ? 1 : 0;
   }
 
+  if (first === 'lens' && args.chance !== null) {
+    let probability;
+    try {
+      probability = parseFrequency(args.chance);
+    } catch (error) {
+      if (!(error instanceof ValueError)) throw error;
+      err(`random-persona: ${error.message}`);
+      return 2;
+    }
+    if (!appears(probability)) {
+      err('random-persona: no persona this time');
+      return 0;
+    }
+  }
+
   let catalog;
   let cohort;
   let locale;
   try {
     catalog = loadCatalog(args.catalog);
     locale = args.locale || defaultLocale();
-    cohort = draw(catalog, { seed: args.seed, count: first === 'prompt' ? 1 : args.count, locale });
+    const where = [...args.where];
+    for (const text of args.where_not) {
+      if (!text.includes('=') || ['!=', '>=', '<='].some((op) => text.includes(op))) throw new ValueError(`--not takes DIMENSION=VALUE, got ${pyRepr(text)}`);
+      where.push(text.replace('=', '!='));
+    }
+    if (args.daily && args.seed !== null) throw new ValueError('--daily and --seed cannot be combined');
+    cohort = draw(catalog, { seed: args.daily ? dailySeed() : args.seed, count: first === 'prompt' ? 1 : args.count, locale, where });
   } catch (error) {
     if (error instanceof CatalogError) {
       for (const issue of error.issues) err(String(issue));
@@ -185,8 +210,6 @@ export function main(argv = process.argv.slice(2), io = {}) {
     err(`seed ${cohort.seed} · dictionary ${cohort.dictionary_version}`);
   } else if (first === 'lens') {
     out(renderLens(cohort, catalog, locale, args.detail));
-  } else if (first === 'panel') {
-    out(renderPanel(cohort, catalog, args.topic.join(' '), locale, args.detail));
   } else if (args.json) {
     cohort.relaxations = meaningfulRelaxations(cohort);     // records for criteria that could never be met are left out
     out(dumps(cohort, { indent: 1, cohort: true }));

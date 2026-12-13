@@ -9,11 +9,19 @@
     "ko": "AI 서비스를 써 본 적 없음",
     "en": "Has never used AI services"
    },
-   "tags": [],
-   "applicability_rules": {},
+   "tags": [
+    "ai:none"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:high"
+     ]
+    }
+   },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -25,11 +33,19 @@
     "ko": "들어만 봤음",
     "en": "Has only heard of it"
    },
-   "tags": [],
-   "applicability_rules": {},
+   "tags": [
+    "ai:none"
+   ],
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:high"
+     ]
+    }
+   },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -42,10 +58,16 @@
     "en": "Tried it a few times"
    },
    "tags": [],
-   "applicability_rules": {},
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
+   },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -59,11 +81,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_min": 10
+    "age_min": 10,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -77,11 +104,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_min": 10
+    "age_min": 10,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -93,13 +125,21 @@
     "ko": "매일 업무·생활 보조로 사용",
     "en": "Uses it daily as an assistant"
    },
-   "tags": [],
+   "tags": [
+    "ai:heavy"
+   ],
    "applicability_rules": {
-    "age_min": 16
+    "age_min": 16,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:low",
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -111,13 +151,21 @@
     "ko": "업무 흐름에 직접 연결해 사용",
     "en": "Builds it into own workflows"
    },
-   "tags": [],
+   "tags": [
+    "ai:heavy"
+   ],
    "applicability_rules": {
-    "age_min": 19
+    "age_min": 19,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:low",
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -129,13 +177,21 @@
     "ko": "AI 기능을 직접 개발",
     "en": "Develops AI features"
    },
-   "tags": [],
+   "tags": [
+    "ai:heavy"
+   ],
    "applicability_rules": {
-    "age_min": 19
+    "age_min": 19,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:low",
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -149,11 +205,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_min": 13
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -165,13 +226,15 @@
     "ko": "의도적으로 사용을 피함",
     "en": "Deliberately avoids it"
    },
-   "tags": [],
+   "tags": [
+    "ai:none"
+   ],
    "applicability_rules": {
     "age_min": 16
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -201,11 +264,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_min": 10
+    "age_min": 10,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -219,11 +287,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_min": 13
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -237,11 +310,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_min": 13
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -253,13 +331,21 @@
     "ko": "코드 작성 보조로 사용",
     "en": "Has it help write code"
    },
-   "tags": [],
+   "tags": [
+    "ai:heavy"
+   ],
    "applicability_rules": {
-    "age_min": 13
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:low",
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -273,11 +359,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_min": 13
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -291,11 +382,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_min": 16
+    "age_min": 16,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -325,13 +421,21 @@
     "ko": "새 모델 소식을 챙겨 봄",
     "en": "Follows news of new models closely"
    },
-   "tags": [],
+   "tags": [
+    "ai:heavy"
+   ],
    "applicability_rules": {
-    "age_min": 13
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:low",
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -345,11 +449,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_min": 19
+    "age_min": 19,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -363,11 +472,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_max": 14
+    "age_max": 14,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -381,11 +495,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_min": 13
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -399,11 +518,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_min": 13
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -417,11 +541,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_min": 13
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -433,13 +562,21 @@
     "ko": "주변에 사용법을 알려 줌",
     "en": "Teaches others how to use it"
    },
-   "tags": [],
+   "tags": [
+    "ai:heavy"
+   ],
    "applicability_rules": {
-    "age_min": 16
+    "age_min": 16,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:low",
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -451,13 +588,21 @@
     "ko": "질문 문장을 이리저리 바꿔 봄",
     "en": "Experiments with how questions are worded"
    },
-   "tags": [],
+   "tags": [
+    "ai:heavy"
+   ],
    "applicability_rules": {
-    "age_min": 13
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:low",
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -487,11 +632,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_min": 13
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -504,10 +654,16 @@
     "en": "Uses it as a reading and listening aid"
    },
    "tags": [],
-   "applicability_rules": {},
+   "applicability_rules": {
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
+   },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -521,11 +677,16 @@
    },
    "tags": [],
    "applicability_rules": {
-    "age_min": 13
+    "age_min": 13,
+    "excludes_tags": {
+     "digital_proficiency": [
+      "dp:none"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.5",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   }

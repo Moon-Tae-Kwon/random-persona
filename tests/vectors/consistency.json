@@ -1,0 +1,1676 @@
+{
+ "format": 1,
+ "about": "Combination-consistency contract of the bundled full dictionary. tests/test_consistency.py and js/test/consistency.test.mjs both read this file: (1) the dictionary's rules must make every listed combination impossible, (2) no drawn persona may contain one. 'never': an option of a (matched by tag or id) and an option of b never appear in the same persona. 'requires': the option appears only when the named dimension holds an option with one of the tags. 'age': the option appears only at or above min / at or below max; only limits that follow from law, schooling or biography are listed, never an attitude. 'not_applicable_below': the dimension is not applicable under that age. 'not_applicable_when': the dimension is not applicable when the named dimension holds an option with one of the tags. 'new_dimensions': the dimensions added in dictionary 0.3.0.",
+ "never": [
+  {
+   "why": "An upper income band does not go with struggling to cover essentials",
+   "a": {
+    "dimension": "income_band",
+    "tags": [
+     "inc:high"
+    ]
+   },
+   "b": {
+    "dimension": "spending_capacity",
+    "options": [
+     "spending_capacity.very_tight",
+     "spending_capacity.tight"
+    ]
+   }
+  },
+  {
+   "why": "No or low income does not go with rarely being price-sensitive",
+   "a": {
+    "dimension": "income_band",
+    "tags": [
+     "inc:low"
+    ]
+   },
+   "b": {
+    "dimension": "spending_capacity",
+    "options": [
+     "spending_capacity.ample"
+    ]
+   }
+  },
+  {
+   "why": "Someone in paid work is not without any income of their own",
+   "a": {
+    "dimension": "employment_type",
+    "tags": [
+     "working"
+    ]
+   },
+   "b": {
+    "dimension": "income_band",
+    "options": [
+     "income_band.dependent",
+     "income_band.no_income"
+    ]
+   }
+  },
+  {
+   "why": "No, low or unstable income does not go with having no money worry",
+   "a": {
+    "dimension": "income_band",
+    "tags": [
+     "inc:low",
+     "inc:unstable"
+    ]
+   },
+   "b": {
+    "dimension": "financial_pressure",
+    "options": [
+     "financial_pressure.none_at_present"
+    ]
+   }
+  },
+  {
+   "why": "Struggling with essentials does not go with having no money worry",
+   "a": {
+    "dimension": "spending_capacity",
+    "tags": [
+     "sp:tight"
+    ]
+   },
+   "b": {
+    "dimension": "financial_pressure",
+    "options": [
+     "financial_pressure.none_at_present"
+    ]
+   }
+  },
+  {
+   "why": "An upper income band does not go with trouble paying rent, being one repair from trouble or stretching a fixed income",
+   "a": {
+    "dimension": "income_band",
+    "tags": [
+     "inc:high"
+    ]
+   },
+   "b": {
+    "dimension": "financial_pressure",
+    "options": [
+     "financial_pressure.rent_or_housing",
+     "financial_pressure.unexpected_repair",
+     "financial_pressure.fixed_income_stretch"
+    ]
+   }
+  },
+  {
+   "why": "Comfortable spending room does not go with trouble paying rent or being one repair from trouble",
+   "a": {
+    "dimension": "spending_capacity",
+    "tags": [
+     "sp:ample"
+    ]
+   },
+   "b": {
+    "dimension": "financial_pressure",
+    "options": [
+     "financial_pressure.rent_or_housing",
+     "financial_pressure.unexpected_repair"
+    ]
+   }
+  },
+  {
+   "why": "A retired person does not worry about irregular pay or about keeping the job",
+   "a": {
+    "dimension": "employment_type",
+    "tags": [
+     "retired"
+    ]
+   },
+   "b": {
+    "dimension": "financial_pressure",
+    "options": [
+     "financial_pressure.irregular_pay",
+     "financial_pressure.job_security"
+    ]
+   }
+  },
+  {
+   "why": "Someone on a fixed salary does not worry about irregular pay",
+   "a": {
+    "dimension": "employment_type",
+    "tags": [
+     "fixed_pay"
+    ]
+   },
+   "b": {
+    "dimension": "financial_pressure",
+    "options": [
+     "financial_pressure.irregular_pay"
+    ]
+   }
+  },
+  {
+   "why": "Someone who runs their own business is not learning to budget a first salary or worrying that an employer will let them go",
+   "a": {
+    "dimension": "employment_type",
+    "tags": [
+     "owner"
+    ]
+   },
+   "b": {
+    "dimension": "financial_pressure",
+    "options": [
+     "financial_pressure.job_security",
+     "financial_pressure.first_paycheck_budget"
+    ]
+   }
+  },
+  {
+   "why": "Someone with a career is not living on an allowance",
+   "a": {
+    "dimension": "employment_type",
+    "tags": [
+     "has_career"
+    ]
+   },
+   "b": {
+    "dimension": "financial_pressure",
+    "options": [
+     "financial_pressure.pocket_money_limits"
+    ]
+   }
+  },
+  {
+   "why": "Someone in work, in study, retired, on leave or outside the labour market has not just lost a job",
+   "a": {
+    "dimension": "employment_type",
+    "tags": [
+     "working",
+     "retired",
+     "student",
+     "unpaid",
+     "on_leave"
+    ]
+   },
+   "b": {
+    "dimension": "life_event",
+    "options": [
+     "life_event.lost_job"
+    ]
+   }
+  },
+  {
+   "why": "Someone repaying debt or buying in instalments is not someone who will not borrow for anything",
+   "a": {
+    "dimension": "spending_capacity",
+    "tags": [
+     "sp:debt"
+    ]
+   },
+   "b": {
+    "dimension": "money_attitude",
+    "options": [
+     "money_attitude.debt_averse"
+    ]
+   }
+  },
+  {
+   "why": "Someone who avoids cards does not treat credit as a normal tool",
+   "a": {
+    "dimension": "spending_capacity",
+    "tags": [
+     "sp:cash"
+    ]
+   },
+   "b": {
+    "dimension": "money_attitude",
+    "options": [
+     "money_attitude.credit_comfortable"
+    ]
+   }
+  },
+  {
+   "why": "Someone struggling with essentials does not pay extra for convenience, invest regularly, pay for help or pay to avoid tracking",
+   "a": {
+    "dimension": "spending_capacity",
+    "tags": [
+     "sp:tight"
+    ]
+   },
+   "b": {
+    "dimension": "money_attitude",
+    "options": [
+     "money_attitude.pays_for_convenience",
+     "money_attitude.invests_small_amounts"
+    ]
+   }
+  },
+  {
+   "why": "Someone struggling with essentials does not pay someone to sort things out",
+   "a": {
+    "dimension": "spending_capacity",
+    "tags": [
+     "sp:tight"
+    ]
+   },
+   "b": {
+    "dimension": "help_seeking",
+    "options": [
+     "help_seeking.pays_someone"
+    ]
+   }
+  },
+  {
+   "why": "Someone struggling with essentials does not pay more to avoid tracking",
+   "a": {
+    "dimension": "spending_capacity",
+    "tags": [
+     "sp:tight"
+    ]
+   },
+   "b": {
+    "dimension": "privacy_attitude",
+    "options": [
+     "privacy_attitude.pays_to_avoid_tracking"
+    ]
+   }
+  },
+  {
+   "why": "No or low income does not go with paying extra for convenience or investing regularly",
+   "a": {
+    "dimension": "income_band",
+    "tags": [
+     "inc:low"
+    ]
+   },
+   "b": {
+    "dimension": "money_attitude",
+    "options": [
+     "money_attitude.pays_for_convenience",
+     "money_attitude.invests_small_amounts"
+    ]
+   }
+  },
+  {
+   "why": "Someone who is rarely price-sensitive does not compare every price, buy the cheapest or haggle",
+   "a": {
+    "dimension": "spending_capacity",
+    "tags": [
+     "sp:carefree"
+    ]
+   },
+   "b": {
+    "dimension": "money_attitude",
+    "options": [
+     "money_attitude.price_compares_always",
+     "money_attitude.cheapest_that_works",
+     "money_attitude.haggles"
+    ]
+   }
+  },
+  {
+   "why": "Someone who spends on impulse does not record every expense or save before spending",
+   "a": {
+    "dimension": "spending_capacity",
+    "tags": [
+     "sp:impulse"
+    ]
+   },
+   "b": {
+    "dimension": "money_attitude",
+    "options": [
+     "money_attitude.tracks_every_coin",
+     "money_attitude.saves_first"
+    ]
+   }
+  },
+  {
+   "why": "Someone who will not borrow for anything is not repaying a debt or a student loan",
+   "a": {
+    "dimension": "money_attitude",
+    "tags": [
+     "no_debt"
+    ]
+   },
+   "b": {
+    "dimension": "financial_pressure",
+    "options": [
+     "financial_pressure.debt_repayment",
+     "financial_pressure.student_loan"
+    ]
+   }
+  },
+  {
+   "why": "Someone who has just paid off a debt is not worried about monthly repayments",
+   "a": {
+    "dimension": "financial_pressure",
+    "tags": [
+     "fp:debt"
+    ]
+   },
+   "b": {
+    "dimension": "life_event",
+    "options": [
+     "life_event.paid_off_debt"
+    ]
+   }
+  },
+  {
+   "why": "Someone who has just paid off a debt is not limited by debt repayment",
+   "a": {
+    "dimension": "spending_capacity",
+    "tags": [
+     "sp:debt"
+    ]
+   },
+   "b": {
+    "dimension": "life_event",
+    "options": [
+     "life_event.paid_off_debt"
+    ]
+   }
+  },
+  {
+   "why": "Someone who needs help with basic device features is not a heavy AI user",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:low"
+    ]
+   },
+   "b": {
+    "dimension": "ai_familiarity",
+    "tags": [
+     "ai:heavy"
+    ]
+   }
+  },
+  {
+   "why": "Someone who uses only calls and texts does not use AI services",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:none"
+    ]
+   },
+   "b": {
+    "dimension": "ai_familiarity",
+    "options": [
+     "ai_familiarity.tried_once",
+     "ai_familiarity.occasional",
+     "ai_familiarity.study_helper",
+     "ai_familiarity.daily_assistant",
+     "ai_familiarity.workflow_builder",
+     "ai_familiarity.developer",
+     "ai_familiarity.skeptic",
+     "ai_familiarity.translation_only",
+     "ai_familiarity.image_generation",
+     "ai_familiarity.writing_polisher",
+     "ai_familiarity.coding_helper",
+     "ai_familiarity.double_checks",
+     "ai_familiarity.privacy_wary",
+     "ai_familiarity.model_news_follower",
+     "ai_familiarity.approved_tools_only",
+     "ai_familiarity.with_guardian_only",
+     "ai_familiarity.conversation_partner",
+     "ai_familiarity.trip_planner",
+     "ai_familiarity.household_questions",
+     "ai_familiarity.teaches_others",
+     "ai_familiarity.prompt_tinkerer",
+     "ai_familiarity.cautious_returner",
+     "ai_familiarity.reading_listening_aid",
+     "ai_familiarity.idea_sparring"
+    ]
+   }
+  },
+  {
+   "why": "Someone who builds tools or works in IT has at least tried AI services",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:high"
+    ]
+   },
+   "b": {
+    "dimension": "ai_familiarity",
+    "options": [
+     "ai_familiarity.never_used",
+     "ai_familiarity.heard_only"
+    ]
+   }
+  },
+  {
+   "why": "Heavy AI use needs a connection",
+   "a": {
+    "dimension": "ai_familiarity",
+    "tags": [
+     "ai:heavy"
+    ]
+   },
+   "b": {
+    "dimension": "digital_access",
+    "options": [
+     "digital_access.offline_mostly"
+    ]
+   }
+  },
+  {
+   "why": "Someone who needs help with basic features is not a first-day adopter or beta tester",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:low"
+    ]
+   },
+   "b": {
+    "dimension": "change_attitude",
+    "options": [
+     "change_attitude.first_day_adopter",
+     "change_attitude.likes_beta_versions"
+    ]
+   }
+  },
+  {
+   "why": "Someone who tries new features at once does not wait, postpone updates or need to be shown",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:early"
+    ]
+   },
+   "b": {
+    "dimension": "change_attitude",
+    "options": [
+     "change_attitude.waits_for_second_version",
+     "change_attitude.adopts_when_peers_do",
+     "change_attitude.keeps_until_broken",
+     "change_attitude.skips_updates",
+     "change_attitude.needs_a_person_to_show"
+    ]
+   }
+  },
+  {
+   "why": "A power user does not need a person to show them",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:high"
+    ]
+   },
+   "b": {
+    "dimension": "change_attitude",
+    "options": [
+     "change_attitude.needs_a_person_to_show"
+    ]
+   }
+  },
+  {
+   "why": "A power user does not ask someone else to do it for them",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:high"
+    ]
+   },
+   "b": {
+    "dimension": "help_seeking",
+    "options": [
+     "help_seeking.asks_someone_to_do_it"
+    ]
+   }
+  },
+  {
+   "why": "A power user does not need a helper to operate the device and has not forgotten how",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:high"
+    ]
+   },
+   "b": {
+    "dimension": "usage_context",
+    "options": [
+     "usage_context.with_someone_helping",
+     "usage_context.once_a_month_only"
+    ]
+   }
+  },
+  {
+   "why": "A power user has not just got a first device",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:high"
+    ]
+   },
+   "b": {
+    "dimension": "life_event",
+    "options": [
+     "life_event.first_own_device"
+    ]
+   }
+  },
+  {
+   "why": "Someone who has never used or avoids AI does not sign up for new AI tools",
+   "a": {
+    "dimension": "ai_familiarity",
+    "tags": [
+     "ai:none"
+    ]
+   },
+   "b": {
+    "dimension": "change_attitude",
+    "options": [
+     "change_attitude.tries_new_ai_tools"
+    ]
+   }
+  },
+  {
+   "why": "Someone who has never used or avoids AI does not ask an AI assistant first",
+   "a": {
+    "dimension": "ai_familiarity",
+    "tags": [
+     "ai:none"
+    ]
+   },
+   "b": {
+    "dimension": "help_seeking",
+    "options": [
+     "help_seeking.asks_an_ai_assistant"
+    ]
+   }
+  },
+  {
+   "why": "Careful security settings do not go with one password everywhere, sharing details freely or sharing passwords",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:secure"
+    ]
+   },
+   "b": {
+    "dimension": "privacy_attitude",
+    "options": [
+     "privacy_attitude.one_password_everywhere",
+     "privacy_attitude.shares_freely",
+     "privacy_attitude.family_knows_passwords"
+    ]
+   }
+  },
+  {
+   "why": "Someone who needs help with basic features does not run a password manager, audit app permissions or post publicly by default",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:low"
+    ]
+   },
+   "b": {
+    "dimension": "privacy_attitude",
+    "options": [
+     "privacy_attitude.password_manager",
+     "privacy_attitude.checks_app_permissions",
+     "privacy_attitude.public_by_default"
+    ]
+   }
+  },
+  {
+   "why": "Someone who keeps files organised in the cloud does not avoid cloud storage",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:cloud"
+    ]
+   },
+   "b": {
+    "dimension": "privacy_attitude",
+    "options": [
+     "privacy_attitude.avoids_cloud"
+    ]
+   }
+  },
+  {
+   "why": "Someone who uses only calls and texts does not adopt apps and updates early",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:none"
+    ]
+   },
+   "b": {
+    "dimension": "change_attitude",
+    "options": [
+     "change_attitude.first_day_adopter",
+     "change_attitude.tries_new_ai_tools",
+     "change_attitude.updates_at_once",
+     "change_attitude.likes_beta_versions",
+     "change_attitude.enjoys_relearning"
+    ]
+   }
+  },
+  {
+   "why": "Someone who uses only calls and texts does not message with emoji, recordings or group chats",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:none"
+    ]
+   },
+   "b": {
+    "dimension": "communication_style",
+    "options": [
+     "communication_style.recorded_messages",
+     "communication_style.short_messages_many",
+     "communication_style.one_long_message",
+     "communication_style.emoji_heavy",
+     "communication_style.group_chat_lurker"
+    ]
+   }
+  },
+  {
+   "why": "Someone who uses only calls and texts does not look for help online",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:none"
+    ]
+   },
+   "b": {
+    "dimension": "help_seeking",
+    "options": [
+     "help_seeking.uses_chat_support",
+     "help_seeking.watches_a_video",
+     "help_seeking.asks_an_ai_assistant",
+     "help_seeking.posts_in_a_forum",
+     "help_seeking.reads_forums_silently"
+    ]
+   }
+  },
+  {
+   "why": "Someone who uses only calls and texts has no online accounts to manage",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:none"
+    ]
+   },
+   "b": {
+    "dimension": "privacy_attitude",
+    "options": [
+     "privacy_attitude.gives_false_details",
+     "privacy_attitude.refuses_location",
+     "privacy_attitude.separate_email_for_signups",
+     "privacy_attitude.avoids_cloud",
+     "privacy_attitude.public_by_default",
+     "privacy_attitude.trades_data_for_discounts",
+     "privacy_attitude.pays_to_avoid_tracking",
+     "privacy_attitude.wary_of_ai_training",
+     "privacy_attitude.deletes_accounts"
+    ]
+   }
+  },
+  {
+   "why": "Someone who uses only calls and texts does not use a computer",
+   "a": {
+    "dimension": "digital_proficiency",
+    "tags": [
+     "dp:none"
+    ]
+   },
+   "b": {
+    "dimension": "usage_context",
+    "options": [
+     "usage_context.shared_family_computer",
+     "usage_context.at_a_public_terminal",
+     "usage_context.big_screen_and_keyboard"
+    ]
+   }
+  },
+  {
+   "why": "Someone who is mostly offline does not adopt apps and updates early",
+   "a": {
+    "dimension": "digital_access",
+    "tags": [
+     "offline"
+    ]
+   },
+   "b": {
+    "dimension": "change_attitude",
+    "options": [
+     "change_attitude.first_day_adopter",
+     "change_attitude.tries_new_ai_tools",
+     "change_attitude.updates_at_once",
+     "change_attitude.likes_beta_versions"
+    ]
+   }
+  },
+  {
+   "why": "Someone who is mostly offline does not message constantly",
+   "a": {
+    "dimension": "digital_access",
+    "tags": [
+     "offline"
+    ]
+   },
+   "b": {
+    "dimension": "communication_style",
+    "options": [
+     "communication_style.recorded_messages",
+     "communication_style.short_messages_many",
+     "communication_style.emoji_heavy",
+     "communication_style.instant_replier",
+     "communication_style.group_chat_lurker"
+    ]
+   }
+  },
+  {
+   "why": "Someone who is mostly offline does not look for help online",
+   "a": {
+    "dimension": "digital_access",
+    "tags": [
+     "offline"
+    ]
+   },
+   "b": {
+    "dimension": "help_seeking",
+    "options": [
+     "help_seeking.uses_chat_support",
+     "help_seeking.watches_a_video",
+     "help_seeking.asks_an_ai_assistant",
+     "help_seeking.posts_in_a_forum",
+     "help_seeking.reads_forums_silently"
+    ]
+   }
+  },
+  {
+   "why": "Someone who is mostly offline does not manage a life of online accounts",
+   "a": {
+    "dimension": "digital_access",
+    "tags": [
+     "offline"
+    ]
+   },
+   "b": {
+    "dimension": "privacy_attitude",
+    "options": [
+     "privacy_attitude.separate_email_for_signups",
+     "privacy_attitude.public_by_default",
+     "privacy_attitude.pays_to_avoid_tracking",
+     "privacy_attitude.deletes_accounts"
+    ]
+   }
+  },
+  {
+   "why": "Someone who is mostly offline is not online on public transport or on roaming",
+   "a": {
+    "dimension": "digital_access",
+    "tags": [
+     "offline"
+    ]
+   },
+   "b": {
+    "dimension": "usage_context",
+    "options": [
+     "usage_context.crowded_transport_one_hand",
+     "usage_context.travelling_abroad"
+    ]
+   }
+  },
+  {
+   "why": "An always-connected person is not mostly offline or in a poor-signal area",
+   "a": {
+    "dimension": "digital_access",
+    "tags": [
+     "full"
+    ]
+   },
+   "b": {
+    "dimension": "usage_context",
+    "options": [
+     "usage_context.poor_signal_area",
+     "usage_context.offline_then_sync"
+    ]
+   }
+  },
+  {
+   "why": "Someone living alone does not decide spending with the household",
+   "a": {
+    "dimension": "household_composition",
+    "tags": [
+     "solo"
+    ]
+   },
+   "b": {
+    "dimension": "money_attitude",
+    "options": [
+     "money_attitude.shared_purse"
+    ]
+   }
+  },
+  {
+   "why": "Someone living alone has no family computer and nobody to wake",
+   "a": {
+    "dimension": "household_composition",
+    "tags": [
+     "solo"
+    ]
+   },
+   "b": {
+    "dimension": "usage_context",
+    "options": [
+     "usage_context.shared_family_computer",
+     "usage_context.early_morning_before_others_wake"
+    ]
+   }
+  },
+  {
+   "why": "Someone living alone, in shared accommodation or in a facility has no small child on their lap",
+   "a": {
+    "dimension": "household_composition",
+    "tags": [
+     "solo",
+     "shared",
+     "facility"
+    ]
+   },
+   "b": {
+    "dimension": "usage_context",
+    "options": [
+     "usage_context.with_child_on_lap"
+    ]
+   }
+  },
+  {
+   "why": "Someone living alone, in shared accommodation or in a facility has not had a baby join the family at home or just moved in with a partner",
+   "a": {
+    "dimension": "household_composition",
+    "tags": [
+     "solo",
+     "shared",
+     "facility"
+    ]
+   },
+   "b": {
+    "dimension": "life_event",
+    "options": [
+     "life_event.new_baby",
+     "life_event.new_partner"
+    ]
+   }
+  },
+  {
+   "why": "A household without children has no childcare costs",
+   "a": {
+    "dimension": "household_composition",
+    "tags": [
+     "solo",
+     "shared",
+     "facility",
+     "couple"
+    ]
+   },
+   "b": {
+    "dimension": "financial_pressure",
+    "options": [
+     "financial_pressure.childcare_costs"
+    ]
+   }
+  },
+  {
+   "why": "Someone who already drives is not learning to drive",
+   "a": {
+    "dimension": "transport_mode",
+    "tags": [
+     "drives"
+    ]
+   },
+   "b": {
+    "dimension": "life_event",
+    "options": [
+     "life_event.learning_to_drive"
+    ]
+   }
+  },
+  {
+   "why": "Someone who stays with the current way unless pushed is not an early adopter or a champion of change",
+   "a": {
+    "dimension": "cognitive_tendency",
+    "tags": [
+     "ct:status_quo"
+    ]
+   },
+   "b": {
+    "dimension": "change_attitude",
+    "options": [
+     "change_attitude.first_day_adopter",
+     "change_attitude.tries_new_ai_tools",
+     "change_attitude.updates_at_once",
+     "change_attitude.switches_freely",
+     "change_attitude.champions_change",
+     "change_attitude.likes_beta_versions"
+    ]
+   }
+  },
+  {
+   "why": "Someone drawn to whatever is newest does not wait, keep things until they break or postpone updates",
+   "a": {
+    "dimension": "cognitive_tendency",
+    "tags": [
+     "ct:novelty"
+    ]
+   },
+   "b": {
+    "dimension": "change_attitude",
+    "options": [
+     "change_attitude.waits_for_second_version",
+     "change_attitude.keeps_until_broken",
+     "change_attitude.skips_updates",
+     "change_attitude.suspicious_of_hype"
+    ]
+   }
+  },
+  {
+   "why": "Someone who grows more sceptical when told experts say so does not trust institutions, professionals and textbooks most",
+   "a": {
+    "dimension": "cognitive_tendency",
+    "tags": [
+     "ct:doubts_authority"
+    ]
+   },
+   "b": {
+    "dimension": "trust_basis",
+    "options": [
+     "trust_basis.official_institutions",
+     "trust_basis.professional_advice",
+     "trust_basis.teachers_and_textbooks"
+    ]
+   }
+  },
+  {
+   "why": "Someone suspicious of what everyone praises does not trust a large number of reviews or big names most",
+   "a": {
+    "dimension": "cognitive_tendency",
+    "tags": [
+     "ct:popularity_wary"
+    ]
+   },
+   "b": {
+    "dimension": "trust_basis",
+    "options": [
+     "trust_basis.many_reviews",
+     "trust_basis.big_names"
+    ]
+   }
+  },
+  {
+   "why": "Someone who takes a small benefit now does not keep a plan several years out",
+   "a": {
+    "dimension": "cognitive_tendency",
+    "tags": [
+     "ct:present"
+    ]
+   },
+   "b": {
+    "dimension": "time_orientation",
+    "options": [
+     "time_orientation.five_year_planner"
+    ]
+   }
+  },
+  {
+   "why": "Someone who takes a small benefit now does not save first or invest regularly",
+   "a": {
+    "dimension": "cognitive_tendency",
+    "tags": [
+     "ct:present"
+    ]
+   },
+   "b": {
+    "dimension": "money_attitude",
+    "options": [
+     "money_attitude.saves_first",
+     "money_attitude.invests_small_amounts"
+    ]
+   }
+  },
+  {
+   "why": "Someone who gives up comfort now for later does not plan only for today or this week",
+   "a": {
+    "dimension": "cognitive_tendency",
+    "tags": [
+     "ct:future"
+    ]
+   },
+   "b": {
+    "dimension": "time_orientation",
+    "options": [
+     "time_orientation.lives_week_to_week",
+     "time_orientation.today_only"
+    ]
+   }
+  },
+  {
+   "why": "Someone who reads all the material first does not skim, skip the text or ignore instructions",
+   "a": {
+    "dimension": "uncertainty_response",
+    "tags": [
+     "ur:reads_all"
+    ]
+   },
+   "b": {
+    "dimension": "reading_style",
+    "options": [
+     "reading_style.skims_headings",
+     "reading_style.jumps_to_the_button",
+     "reading_style.ignores_instructions"
+    ]
+   }
+  },
+  {
+   "why": "Someone who accepts terms without reading does not read every word or go to the fine print",
+   "a": {
+    "dimension": "privacy_attitude",
+    "tags": [
+     "pv:skips_terms"
+    ]
+   },
+   "b": {
+    "dimension": "reading_style",
+    "options": [
+     "reading_style.reads_every_word",
+     "reading_style.reads_fine_print"
+    ]
+   }
+  },
+  {
+   "why": "Someone who reads the terms does not skim, skip the text or ignore instructions",
+   "a": {
+    "dimension": "privacy_attitude",
+    "tags": [
+     "pv:reads_terms"
+    ]
+   },
+   "b": {
+    "dimension": "reading_style",
+    "options": [
+     "reading_style.skims_headings",
+     "reading_style.jumps_to_the_button",
+     "reading_style.ignores_instructions"
+    ]
+   }
+  },
+  {
+   "why": "Someone who reads the manual first does not start without reading instructions",
+   "a": {
+    "dimension": "help_seeking",
+    "tags": [
+     "hs:manual"
+    ]
+   },
+   "b": {
+    "dimension": "reading_style",
+    "options": [
+     "reading_style.ignores_instructions"
+    ]
+   }
+  },
+  {
+   "why": "Someone who never opens the manual does not read every word or follow numbered steps exactly",
+   "a": {
+    "dimension": "help_seeking",
+    "tags": [
+     "hs:no_manual"
+    ]
+   },
+   "b": {
+    "dimension": "reading_style",
+    "options": [
+     "reading_style.reads_every_word",
+     "reading_style.follows_numbered_steps"
+    ]
+   }
+  },
+  {
+   "why": "Someone who asks for help early does not search alone until it works or delay out of embarrassment",
+   "a": {
+    "dimension": "stress_response",
+    "tags": [
+     "sr:asks_early"
+    ]
+   },
+   "b": {
+    "dimension": "help_seeking",
+    "options": [
+     "help_seeking.searches_alone",
+     "help_seeking.embarrassed_to_ask"
+    ]
+   }
+  },
+  {
+   "why": "Someone who asks for help only when nothing else is left does not ask at once or hand the task over",
+   "a": {
+    "dimension": "stress_response",
+    "tags": [
+     "sr:asks_late"
+    ]
+   },
+   "b": {
+    "dimension": "help_seeking",
+    "options": [
+     "help_seeking.asks_at_once",
+     "help_seeking.asks_someone_to_do_it"
+    ]
+   }
+  },
+  {
+   "why": "Someone who asks for feedback often is not someone who rarely asks how they are doing",
+   "a": {
+    "dimension": "collaboration_style",
+    "tags": [
+     "cs:asks_feedback"
+    ]
+   },
+   "b": {
+    "dimension": "feedback_preference",
+    "options": [
+     "feedback_preference.rarely_asks"
+    ]
+   }
+  },
+  {
+   "why": "A long career does not go with being a beginner, newly certified or new to the field",
+   "a": {
+    "dimension": "career_stage",
+    "tags": [
+     "long_career"
+    ]
+   },
+   "b": {
+    "dimension": "expertise_depth",
+    "options": [
+     "expertise_depth.curious_beginner",
+     "expertise_depth.learns_from_family",
+     "expertise_depth.changed_field_recently",
+     "expertise_depth.certified_but_new",
+     "expertise_depth.learned_with_newest_tools",
+     "expertise_depth.theory_strong"
+    ]
+   }
+  },
+  {
+   "why": "Someone just starting out is not yet the reliable practitioner, the go-to person, a deep specialist or a teacher of the field",
+   "a": {
+    "dimension": "career_stage",
+    "tags": [
+     "years:0"
+    ]
+   },
+   "b": {
+    "dimension": "expertise_depth",
+    "options": [
+     "expertise_depth.competent_practitioner",
+     "expertise_depth.go_to_person",
+     "expertise_depth.deep_specialist",
+     "expertise_depth.teaches_the_field"
+    ]
+   }
+  },
+  {
+   "why": "Someone one or two years in is not yet the go-to person, a deep specialist or a teacher of the field",
+   "a": {
+    "dimension": "career_stage",
+    "tags": [
+     "years:1"
+    ]
+   },
+   "b": {
+    "dimension": "expertise_depth",
+    "options": [
+     "expertise_depth.go_to_person",
+     "expertise_depth.deep_specialist",
+     "expertise_depth.teaches_the_field"
+    ]
+   }
+  },
+  {
+   "why": "Someone who runs their own business is not in the first year of a job",
+   "a": {
+    "dimension": "employment_type",
+    "tags": [
+     "owner"
+    ]
+   },
+   "b": {
+    "dimension": "expertise_depth",
+    "options": [
+     "expertise_depth.first_year_on_the_job"
+    ]
+   }
+  },
+  {
+   "why": "Someone who runs their own business has not just started a first job",
+   "a": {
+    "dimension": "employment_type",
+    "tags": [
+     "owner"
+    ]
+   },
+   "b": {
+    "dimension": "life_event",
+    "options": [
+     "life_event.first_job"
+    ]
+   }
+  }
+ ],
+ "requires": [
+  {
+   "option": "disability_status.none",
+   "dimension": "accessibility_need",
+   "tags": [
+    "none"
+   ]
+  },
+  {
+   "option": "life_event.retired_recently",
+   "dimension": "employment_type",
+   "tags": [
+    "retired"
+   ]
+  },
+  {
+   "option": "life_event.first_job",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "life_event.first_job",
+   "dimension": "career_stage",
+   "tags": [
+    "years:0",
+    "years:1"
+   ]
+  },
+  {
+   "option": "life_event.changed_job",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "life_event.changed_shift_pattern",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "life_event.started_a_business",
+   "dimension": "employment_type",
+   "tags": [
+    "owner"
+   ]
+  },
+  {
+   "option": "life_event.started_studying",
+   "dimension": "education_stage",
+   "tags": [
+    "in_progress"
+   ]
+  },
+  {
+   "option": "life_event.graduated",
+   "dimension": "education_stage",
+   "tags": [
+    "tertiary_completed"
+   ]
+  },
+  {
+   "option": "life_event.started_caring",
+   "dimension": "family_care",
+   "tags": [
+    "giving"
+   ]
+  },
+  {
+   "option": "life_event.moved_country",
+   "dimension": "migration_experience",
+   "tags": [
+    "abroad"
+   ]
+  },
+  {
+   "option": "life_event.returned_home_country",
+   "dimension": "migration_experience",
+   "tags": [
+    "abroad"
+   ]
+  },
+  {
+   "option": "financial_pressure.job_security",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "financial_pressure.irregular_pay",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "financial_pressure.first_paycheck_budget",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "financial_pressure.first_paycheck_budget",
+   "dimension": "career_stage",
+   "tags": [
+    "years:0",
+    "years:1"
+   ]
+  },
+  {
+   "option": "financial_pressure.business_cash_flow",
+   "dimension": "employment_type",
+   "tags": [
+    "owner"
+   ]
+  },
+  {
+   "option": "financial_pressure.fixed_income_stretch",
+   "dimension": "employment_type",
+   "tags": [
+    "retired",
+    "unpaid"
+   ]
+  },
+  {
+   "option": "financial_pressure.tuition_ahead",
+   "dimension": "education_stage",
+   "tags": [
+    "in_progress"
+   ]
+  },
+  {
+   "option": "financial_pressure.student_loan",
+   "dimension": "education_stage",
+   "tags": [
+    "tertiary"
+   ]
+  },
+  {
+   "option": "usage_context.noisy_workplace",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "usage_context.in_a_parked_vehicle",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "usage_context.during_night_shift",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "usage_context.at_the_counter_with_customer",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "usage_context.during_class_breaks",
+   "dimension": "employment_type",
+   "tags": [
+    "student"
+   ]
+  },
+  {
+   "option": "usage_context.at_a_public_terminal",
+   "dimension": "digital_access",
+   "tags": [
+    "public"
+   ]
+  },
+  {
+   "option": "usage_context.during_care_duties",
+   "dimension": "family_care",
+   "tags": [
+    "giving"
+   ]
+  },
+  {
+   "option": "help_seeking.asks_a_colleague",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "collaboration_style.across_time_zones",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "time_orientation.time_is_money",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "expertise_depth.school_basics",
+   "dimension": "employment_type",
+   "tags": [
+    "student"
+   ]
+  },
+  {
+   "option": "expertise_depth.first_year_on_the_job",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "expertise_depth.first_year_on_the_job",
+   "dimension": "career_stage",
+   "tags": [
+    "years:0"
+   ]
+  },
+  {
+   "option": "expertise_depth.competent_practitioner",
+   "dimension": "employment_type",
+   "tags": [
+    "has_career"
+   ]
+  },
+  {
+   "option": "expertise_depth.go_to_person",
+   "dimension": "employment_type",
+   "tags": [
+    "has_career"
+   ]
+  },
+  {
+   "option": "expertise_depth.deep_specialist",
+   "dimension": "employment_type",
+   "tags": [
+    "has_career"
+   ]
+  },
+  {
+   "option": "expertise_depth.teaches_the_field",
+   "dimension": "employment_type",
+   "tags": [
+    "has_career"
+   ]
+  },
+  {
+   "option": "expertise_depth.decades_of_practice",
+   "dimension": "employment_type",
+   "tags": [
+    "has_career"
+   ]
+  },
+  {
+   "option": "expertise_depth.decades_of_practice",
+   "dimension": "career_stage",
+   "tags": [
+    "long_career"
+   ]
+  },
+  {
+   "option": "expertise_depth.changed_field_recently",
+   "dimension": "employment_type",
+   "tags": [
+    "working"
+   ]
+  },
+  {
+   "option": "privacy_attitude.self_hosts",
+   "dimension": "digital_proficiency",
+   "tags": [
+    "dp:high"
+   ]
+  }
+ ],
+ "age": [
+  {
+   "option": "usage_context.with_child_on_lap",
+   "min": 18
+  },
+  {
+   "option": "usage_context.in_a_parked_vehicle",
+   "min": 18
+  },
+  {
+   "option": "usage_context.under_supervision",
+   "max": 17
+  },
+  {
+   "option": "usage_context.during_night_shift",
+   "min": 19
+  },
+  {
+   "option": "privacy_attitude.guardian_manages_accounts",
+   "max": 17
+  },
+  {
+   "option": "money_attitude.asks_guardian_to_pay",
+   "max": 17
+  },
+  {
+   "option": "money_attitude.debt_averse",
+   "min": 19
+  },
+  {
+   "option": "money_attitude.credit_comfortable",
+   "min": 19
+  },
+  {
+   "option": "money_attitude.invests_small_amounts",
+   "min": 19
+  },
+  {
+   "option": "help_seeking.pays_someone",
+   "min": 19
+  },
+  {
+   "option": "privacy_attitude.pays_to_avoid_tracking",
+   "min": 19
+  },
+  {
+   "option": "expertise_depth.school_basics",
+   "max": 18
+  },
+  {
+   "option": "expertise_depth.decades_of_practice",
+   "min": 45
+  },
+  {
+   "option": "life_event.child_left_home",
+   "min": 40
+  },
+  {
+   "option": "life_event.learning_to_drive",
+   "min": 16
+  },
+  {
+   "option": "life_event.lost_job",
+   "min": 19,
+   "max": 64
+  },
+  {
+   "option": "financial_pressure.helping_adult_children",
+   "min": 48
+  },
+  {
+   "option": "financial_pressure.student_loan",
+   "min": 19
+  },
+  {
+   "option": "financial_pressure.retirement_savings",
+   "min": 40
+  },
+  {
+   "option": "financial_pressure.supporting_parents",
+   "min": 30,
+   "max": 70
+  }
+ ],
+ "not_applicable_below": [
+  {
+   "dimension": "financial_pressure",
+   "age": 16
+  }
+ ],
+ "not_applicable_when": [
+  {
+   "why": "Someone living in a village, on a farm or in a remote area has no city of residence",
+   "dimension": "residence_city",
+   "when": {
+    "dimension": "living_environment",
+    "tags": [
+     "rural"
+    ]
+   }
+  }
+ ],
+ "new_dimensions": [
+  "cognitive_tendency",
+  "uncertainty_response",
+  "time_orientation",
+  "motivation_driver",
+  "stress_response",
+  "change_attitude",
+  "communication_style",
+  "conflict_style",
+  "collaboration_style",
+  "feedback_preference",
+  "help_seeking",
+  "trust_basis",
+  "privacy_attitude",
+  "money_attitude",
+  "financial_pressure",
+  "usage_context",
+  "reading_style",
+  "expertise_depth",
+  "life_event"
+ ]
+}

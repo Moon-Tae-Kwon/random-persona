@@ -13,7 +13,7 @@ blocklist.json                 (optional)
 
 All files are UTF-8 JSON. Fields marked "required" in the tables below must be present even when they have no value (`null`, `[]`, `{}`). Fields that are not in the tables are not allowed.
 
-Two dictionaries are bundled with the package: `random_persona/catalog` (name `full`, the default, 66 dimensions) and `random_persona/starter_catalog` (name `starter`, a small 8-dimension example to copy). `--catalog` (alias `--catalog-dir`) takes a directory or one of these names; without it the environment variable `RANDOM_PERSONA_CATALOG` is used, and if that is not set, `full`. For how to add options and dimensions, see [CONTRIBUTING.md](../CONTRIBUTING.md).
+Two dictionaries are bundled with the package: `random_persona/catalog` (name `full`, the default, 85 dimensions) and `random_persona/starter_catalog` (name `starter`, a small 8-dimension example to copy). `--catalog` (alias `--catalog-dir`) takes a directory or one of these names; without it the environment variable `RANDOM_PERSONA_CATALOG` is used, and if that is not set, `full`. For how to add options and dimensions, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## manifest.json
 
@@ -118,7 +118,7 @@ Example:
 | `dimension_id` | yes | The dimension ID, same as the file name. |
 | `option_id` | yes | Of the form `<dimension_id>.<name>`. Must be unique in the whole dictionary. The name may contain letters, digits, `_`, `.` and `-`. |
 | `parent_id` | yes | The `option_id` of the parent option, or `null`. (1) If the dimension has a `parent_dimension`, an option of that dimension (required). (2) Otherwise, a grouping option in the same dimension. An option that is the parent of another option in the same dimension is a **group heading** and is never drawn. |
-| `labels_by_locale` | yes | Display name. `ko` and `en` are required. |
+| `labels_by_locale` | yes | Display name. `ko` and `en` are required. A label is a single line: line breaks and other control characters are rejected (labels are put into prompts line by line). |
 | `tags` | yes | List of strings. Rules refer to them. `[]` for none. |
 | `applicability_rules` | yes | Conditions under which this option can be chosen. `{}` for none. |
 | `range` | yes for a `range` dimension | `{"min": 7, "max": 12}` — a band. The active bands must cover the dimension's range with no gap and no overlap. Not allowed on a categorical dimension. |

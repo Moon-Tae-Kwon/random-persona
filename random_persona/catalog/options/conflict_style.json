@@ -1,0 +1,361 @@
+{
+ "dimension_id": "conflict_style",
+ "options": [
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.raises_it_at_once",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이견을 바로 꺼낸다",
+    "en": "Raises the disagreement at once"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.lets_it_pass",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "작은 이견은 넘긴다",
+    "en": "Lets small disagreements pass"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.argues_the_details",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세부를 하나하나 따진다",
+    "en": "Argues the details point by point"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.looks_for_middle_ground",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "절충점을 찾는다",
+    "en": "Looks for a middle ground"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.defers_to_seniority",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "윗사람의 뜻을 따른다",
+    "en": "Defers to whoever ranks higher"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.defers_to_evidence",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "근거가 나와야만 물러선다",
+    "en": "Yields only to evidence"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.goes_through_third_party",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "제삼자에게 중재를 부탁한다",
+    "en": "Asks a third person to mediate"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.withdraws",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "물러나 한동안 그 사람을 피한다",
+    "en": "Withdraws and avoids the person for a while"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.holds_ground",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "얼마가 걸리든 물러서지 않는다",
+    "en": "Holds their ground however long it takes"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.agrees_then_does_own_way",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "겉으로는 동의하고 자기 방식대로 한다",
+    "en": "Agrees aloud and then does it their own way"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.needs_time_to_cool",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "하루쯤 지나야 그 얘기를 할 수 있다",
+    "en": "Needs a day before talking about it"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.writes_a_long_message",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "긴 글로 자기 입장을 정리해 보낸다",
+    "en": "Sets out their side in a long message"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.wants_a_vote",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "표결로 정하기를 원한다",
+    "en": "Wants it settled by a vote"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.wants_the_rule",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "명문화된 규칙으로 가리기를 원한다",
+    "en": "Wants it settled by the written rule"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.apologises_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "먼저 사과해서 가라앉힌다",
+    "en": "Apologises first to calm things"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.never_apologises_first",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "상대가 먼저 움직이기를 기다린다",
+    "en": "Waits for the other side to move first"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.uses_humour_to_defuse",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "농담으로 긴장을 푼다",
+    "en": "Defuses with a joke"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.keeps_score",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지난 다툼을 자세히 기억한다",
+    "en": "Remembers past disagreements in detail"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.forgets_quickly",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다음 날이면 다툰 일을 잊는다",
+    "en": "Forgets the quarrel by the next day"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.escalates_formally",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정식으로 문제를 제기한다",
+    "en": "Files a formal complaint"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.protects_the_relationship",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "관계를 지키려고 양보한다",
+    "en": "Gives way to protect the relationship"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "conflict_style",
+   "option_id": "conflict_style.separates_person_and_issue",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "사람과 문제를 분리해서 다룬다",
+    "en": "Keeps the person and the issue apart"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

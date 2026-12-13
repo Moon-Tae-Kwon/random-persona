@@ -1,0 +1,537 @@
+{
+ "dimension_id": "expertise_depth",
+ "options": [
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.school_basics",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학교에서 기초를 배우고 있다",
+    "en": "Is still learning the basics at school"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 18,
+    "requires_tags": {
+     "employment_type": [
+      "student"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.curious_beginner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "호기심 많은 초보다",
+    "en": "Is a curious beginner"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "career_stage": [
+      "long_career"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.learns_from_family",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "가족 중 누군가에게 배우고 있다",
+    "en": "Is learning it from someone in the family"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "career_stage": [
+      "long_career"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.knows_one_thing_deeply",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "좋아하는 한 가지 주제를 놀랄 만큼 깊이 안다",
+    "en": "Knows one favourite subject in surprising depth"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.self_taught_hobbyist",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "취미로 독학했다",
+    "en": "Taught themselves through a hobby"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 10
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.first_year_on_the_job",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일을 시작한 첫해다",
+    "en": "Is in the first year on the job"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ],
+     "career_stage": [
+      "years:0"
+     ]
+    },
+    "excludes_tags": {
+     "employment_type": [
+      "owner"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.competent_practitioner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "감독 없이도 일을 안정적으로 해낸다",
+    "en": "Does the work reliably without supervision"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22,
+    "requires_tags": {
+     "employment_type": [
+      "has_career"
+     ]
+    },
+    "excludes_tags": {
+     "career_stage": [
+      "years:0"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.go_to_person",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "동료들이 문제를 들고 찾아오는 사람이다",
+    "en": "Is the person colleagues bring problems to"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25,
+    "requires_tags": {
+     "employment_type": [
+      "has_career"
+     ]
+    },
+    "excludes_tags": {
+     "career_stage": [
+      "years:0",
+      "years:1"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.deep_specialist",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "좁은 한 분야를 깊이 판다",
+    "en": "Specialises deeply in one narrow area"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 28,
+    "requires_tags": {
+     "employment_type": [
+      "has_career"
+     ]
+    },
+    "excludes_tags": {
+     "career_stage": [
+      "years:0",
+      "years:1"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.broad_generalist",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "인접한 여러 분야를 두루 조금씩 안다",
+    "en": "Knows a little of many neighbouring areas"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.decades_of_practice",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수십 년의 현장 경험이 있다",
+    "en": "Has several decades of hands-on practice"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 45,
+    "requires_tags": {
+     "employment_type": [
+      "has_career"
+     ],
+     "career_stage": [
+      "long_career"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.teaches_the_field",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "그 분야를 남에게 가르친다",
+    "en": "Teaches the field to others"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25,
+    "requires_tags": {
+     "employment_type": [
+      "has_career"
+     ]
+    },
+    "excludes_tags": {
+     "career_stage": [
+      "years:0",
+      "years:1"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.changed_field_recently",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "얼마 전 다른 분야에서 옮겨 왔다",
+    "en": "Recently moved over from another field"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25,
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ]
+    },
+    "excludes_tags": {
+     "career_stage": [
+      "long_career"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.rusty_after_break",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "예전에는 능숙했지만 긴 공백으로 무뎌졌다",
+    "en": "Was skilled once and is rusty after a long break"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.certified_but_new",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자격증은 있지만 경험은 적다",
+    "en": "Holds the certificate and has little experience"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "excludes_tags": {
+     "career_stage": [
+      "long_career"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.experienced_without_papers",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "경험은 길지만 공식 자격은 없다",
+    "en": "Has long experience and no formal qualification"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.learned_before_current_tools",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지금의 도구가 나오기 전에 일을 배웠다",
+    "en": "Learned the trade before the current tools arrived"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.learned_with_newest_tools",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "최신 도구로만 배웠다",
+    "en": "Learned with the newest tools only"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16,
+    "excludes_tags": {
+     "career_stage": [
+      "long_career"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.theory_strong",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "이론은 탄탄하고 실무 경험은 얕다",
+    "en": "Is strong on theory and light on practice"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "excludes_tags": {
+     "career_stage": [
+      "long_career"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.practice_strong",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "실무에 능하고 이론은 답답해한다",
+    "en": "Is strong in practice and impatient with theory"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.home_expert",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "집안 살림을 꾸리는 데 능숙하다",
+    "en": "Is skilled at running a household"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 25
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.lived_experience_expert",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "직접 겪어서 그 주제를 안다",
+    "en": "Knows the subject from living through it"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.knows_enough_to_doubt",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "허술한 주장을 알아볼 만큼은 안다",
+    "en": "Knows enough to spot a weak claim"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 16
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "expertise_depth",
+   "option_id": "expertise_depth.does_not_see_self_as_expert",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "능숙하지만 그것을 전문성이라 여기지 않는다",
+    "en": "Is skilled and does not think of it as expertise"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

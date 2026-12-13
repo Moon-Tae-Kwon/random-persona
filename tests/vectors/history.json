@@ -16,21 +16,21 @@
    "now": null,
    "history_considered": 5,
    "modes": [
+    "uniform",
     "under_explored",
-    "under_explored",
-    "under_explored",
-    "under_explored",
-    "under_explored"
+    "uniform",
+    "uniform",
+    "revisit"
    ],
    "revisit_of": [
     null,
     null,
     null,
     null,
-    null
+    "p_0553a35125bb5215"
    ],
-   "cohort_sha256": "e731e30a7d2714781f9f984dd93cb2d2a9dcda9c7b81204b441b229dc857d63f",
-   "json_sha256": "bd04995ed04a5b1b98008d466e155683f74b66f14928c4006f48402423ef6568"
+   "cohort_sha256": "54b9f57827009ad31bb3f43c19a5b0a260583fd3c050e067237c714347ac3e59",
+   "json_sha256": "f38f365f0c86499c5500712e3d6c24ccb67c93611eca408adbc3631ac2627f17"
   },
   {
    "catalog": "full",
@@ -52,9 +52,9 @@
    "now": null,
    "history_considered": 6,
    "modes": [
-    "under_explored",
-    "under_explored",
-    "under_explored",
+    "uniform",
+    "uniform",
+    "uniform",
     "under_explored",
     "under_explored"
    ],
@@ -65,8 +65,8 @@
     null,
     null
    ],
-   "cohort_sha256": "2e9f0c52d86199df34b1085b37c273749d1a87ef949426ccb26a7a0a3c6b3f3d",
-   "json_sha256": "a7cb0cbac0e0dc0741dd94254fedb27ca19a8482971e3affe37cd7d441580a07"
+   "cohort_sha256": "53ee1b81188e28ab874dc31d449422f13cd0abbca13a3b7859ba323b36aca190",
+   "json_sha256": "cc4f36f099cd4ef158741e589c3b8c967aa38e68f0daac8a846f78ea780d64be"
   },
   {
    "catalog": "full",
@@ -83,27 +83,27 @@
    "now": null,
    "history_considered": 8,
    "modes": [
-    "revisit",
-    "uniform",
-    "under_explored",
     "under_explored",
     "under_explored",
     "under_explored",
     "revisit",
-    "under_explored"
+    "under_explored",
+    "revisit",
+    "under_explored",
+    "revisit"
    ],
    "revisit_of": [
-    "p_2c15d5e20ccdeff9",
     null,
     null,
     null,
+    "p_615f71574a5c4bbc",
     null,
+    "p_595c51b9d010d551",
     null,
-    "p_e2df39cc867c405f",
-    null
+    "p_99295f7cc2157183"
    ],
-   "cohort_sha256": "9fb4c0fd8f3a205ea75b3625226c971b0b07f2bc224a8392c8287342524037c5",
-   "json_sha256": "1c70c2b75cec230c2a9e97ad47eab7e57d628e20fdd5debfe101ddc8e72e5182"
+   "cohort_sha256": "abfa5c7022cc70a4d2508385fae4666dee4e2236a8f8dff9a9c73b3bd2285eb0",
+   "json_sha256": "ac381a5f764d477e8c7da4b3d0cf6b6f8f79e76551f9ddbda8a3756c85380f5f"
   },
   {
    "catalog": "full",
@@ -127,8 +127,8 @@
    "modes": [
     "uniform",
     "under_explored",
-    "under_explored",
     "uniform",
+    "under_explored",
     "under_explored"
    ],
    "revisit_of": [
@@ -138,8 +138,8 @@
     null,
     null
    ],
-   "cohort_sha256": "0cfe8c05bfc1ee1c21d2bd0a0f3eb73a992a8aa3808cff3d089f055df9943ccd",
-   "json_sha256": "754743466c1c88e29749cd3e50897e5d248f9f7ae09b254dcc06343d1f750d6e"
+   "cohort_sha256": "0be7cd39d63cd47ef2d2f0c7f5c3b6ecc6a4b2fbed23158462310d45fc53570b",
+   "json_sha256": "ac50f27d0a7b5bfbc8f76f4dd3d42aaa16c3668afdf4bdb0fb80edf73da2e1bc"
   },
   {
    "catalog": "full",
@@ -156,21 +156,21 @@
    "now": null,
    "history_considered": 5,
    "modes": [
+    "under_explored",
+    "under_explored",
     "uniform",
     "under_explored",
-    "under_explored",
-    "revisit",
-    "uniform"
+    "revisit"
    ],
    "revisit_of": [
     null,
     null,
     null,
-    "p_f44f824f09bed307",
-    null
+    null,
+    "p_873c61d5287726e9"
    ],
-   "cohort_sha256": "5ca2232c5ae1e1df440c6847510a9b35705db9c72ebe8b2386d059ec5d2259a9",
-   "json_sha256": "83ea2db8c0f8ed21377b35ea59943895755ff1aa184cbc7c12e63150179a27e2"
+   "cohort_sha256": "58a5a4eee72685a959135ea16d2b179aee7f413cb3b735e185d4b1215210d248",
+   "json_sha256": "f16251076e43346b5fa371848be1a27545dd31b8f3be6accbbae9c38a9301520"
   },
   {
    "catalog": "full",
@@ -188,13 +188,13 @@
    "history_considered": 2,
    "modes": [
     "under_explored",
+    "under_explored",
+    "under_explored",
+    "under_explored",
+    "under_explored",
+    "under_explored",
     "uniform",
-    "under_explored",
-    "under_explored",
     "uniform",
-    "uniform",
-    "under_explored",
-    "under_explored",
     "under_explored",
     "uniform",
     "under_explored",
@@ -214,8 +214,8 @@
     null,
     null
    ],
-   "cohort_sha256": "12cc2666175bc73e47af160ec5fd48b2a4d880a43f8444fe03ffaa2865b1ff79",
-   "json_sha256": "70b771549f35621c310a6dca80cc44ed518b0c097bf4b944c19ac99aec1e6d88"
+   "cohort_sha256": "f4dd0d509d98cee5f60dd125dd73fd4e5547504e1a745790b8f8040659c3eebc",
+   "json_sha256": "7d5d60e848c3292bdf18d1e2fd7e404b965d4c3e78de7a5c4f2afb2a8832533e"
   },
   {
    "catalog": "starter",

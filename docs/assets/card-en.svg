@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="732" viewBox="0 0 760 732" role="img" aria-label="Random persona p_cda098b2c09ea65f">
+<style>text{font-family:-apple-system, 'Segoe UI', 'Noto Sans', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', Helvetica, Arial, sans-serif}.name{font-size:14px;fill:#6b6455}.value{font-size:14px;fill:#1f1c17;font-weight:600}.title{font-size:22px;font-weight:700;fill:#fffaf0}.sub{font-size:13px;fill:#e9dfc9}.foot{font-size:12px;fill:#6b6455}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;fill:#3b362c}</style>
+<rect width="760" height="732" rx="16" fill="#fffdf8" stroke="#d9d0bd"/>
+<path d="M0 16a16 16 0 0 1 16-16h728a16 16 0 0 1 16 16v66H0z" fill="#3d5a80"/>
+<circle cx="52" cy="40" r="20" fill="#ee6c4d"/><circle cx="52" cy="34" r="7" fill="#fffaf0"/><path d="M38 53a14 12 0 0 1 28 0z" fill="#fffaf0"/>
+<text x="88" y="36" class="title">Random persona</text>
+<text x="88" y="60" class="sub">p_cda098b2c09ea65f · seed 42 · dictionary 0.3.0</text>
+<rect x="20" y="102" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="120" class="name">Age</text>
+<text x="300" y="120" class="value">62 years old</text>
+<text x="32" y="154" class="name">Country / region</text>
+<text x="300" y="154" class="value">Colombia</text>
+<rect x="20" y="170" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="188" class="name">City of residence</text>
+<text x="300" y="188" class="value">Bogotá</text>
+<text x="32" y="222" class="name">Education stage</text>
+<text x="300" y="222" class="value">Completed a master's degree</text>
+<rect x="20" y="238" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="256" class="name">Employment type</text>
+<text x="300" y="256" class="value">Not working for health reasons</text>
+<text x="32" y="290" class="name">Hobby</text>
+<text x="300" y="290" class="value">Furniture refinishing</text>
+<rect x="20" y="306" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="324" class="name">Thinking style</text>
+<text x="300" y="324" class="value">Starts from people's feelings</text>
+<text x="32" y="358" class="name">Value priority</text>
+<text x="300" y="358" class="value">Reliability</text>
+<rect x="20" y="374" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="392" class="name">Life goal</text>
+<text x="300" y="392" class="value">Become the expert colleagues come to for advice</text>
+<text x="32" y="426" class="name">Everyday pain point</text>
+<text x="300" y="426" class="value">Feels unsafe walking home at night</text>
+<rect x="20" y="442" width="720" height="56" rx="6" fill="#f4f1ea"/>
+<text x="32" y="460" class="name">Settlement type while growing</text>
+<text x="32" y="482" class="name">up</text>
+<text x="300" y="460" class="value">Residential outskirts of a big city</text>
+<text x="32" y="516" class="name">Judgement habit</text>
+<text x="300" y="516" class="value">Grows suspicious when everyone praises something</text>
+<rect x="20" y="532" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="550" class="name">Communication style</text>
+<text x="300" y="550" class="value">Wraps most things in humour</text>
+<text x="32" y="584" class="name">What they trust</text>
+<text x="300" y="584" class="value">Whoever answers questions quickly</text>
+<rect x="20" y="600" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="618" class="name">Typical conditions of use</text>
+<text x="300" y="618" class="value">With a small child on their lap</text>
+<text x="32" y="678" class="foot">Same person again:</text>
+<text x="32" y="696" class="mono">random-persona lens --seed 42</text>
+<text x="32" y="718" class="foot">A fictional person assembled at random. Not a real person, not a sample of any population.</text>
+</svg>

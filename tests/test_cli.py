@@ -34,16 +34,25 @@ def test_locale_default_follows_the_environment(tmp_path):
     assert "가상 페르소나 1/1" in run_cli("sample", "--seed", "1", cwd=tmp_path, env={"RANDOM_PERSONA_LOCALE": "ko"}).stdout
 
 
-def test_lens_prompt_and_panel_match_the_library(tmp_path):
+def test_lens_and_prompt_match_the_library(tmp_path):
     catalog = rp.load_catalog()
     lens = run_cli("lens", "--seed", "3", "-n", "2", "--detail", "full", cwd=tmp_path)
     assert lens.stdout.rstrip("\n") == rp.render_lens(rp.draw(catalog, 3, 2, "en"), catalog, "en", "full")
-    panel = run_cli("panel", "--seed", "5", "-n", "3", "pricing", "page", cwd=tmp_path)
-    assert panel.stdout.rstrip("\n") == rp.render_panel(rp.draw(catalog, 5, 3, "en"), catalog, "pricing page", "en")
-    assert run_cli("panel", "--seed", "5", cwd=tmp_path).stdout.count("### P") == 5
+    assert run_cli("panel", "--seed", "5", cwd=tmp_path).returncode == 2          # removed in 0.3.0
     prompt = run_cli("prompt", "--seed", "8", cwd=tmp_path)
     assert prompt.stdout.rstrip("\n") == rp.render_agent_prompt(rp.draw(catalog, 8, 1, "en")["personas"][0], catalog, "en")
     assert prompt.stderr.strip().startswith("seed 8 · dictionary ")
+
+
+def test_lens_chance_draws_only_some_of_the_time(tmp_path):
+    always = run_cli("lens", "--chance", "always", "--seed", "3", cwd=tmp_path)
+    assert always.returncode == 0 and always.stdout == run_cli("lens", "--seed", "3", cwd=tmp_path).stdout
+    never = run_cli("lens", "--chance", "never", cwd=tmp_path)
+    assert never.returncode == 0 and never.stdout == "" and "no persona this time" in never.stderr
+    bad = run_cli("lens", "--chance", "sometimes", cwd=tmp_path)
+    assert bad.returncode == 2 and bad.stdout == "" and "not understood" in bad.stderr
+    drawn = sum(bool(run_cli("lens", "--chance", "1/2", "--catalog", "starter", cwd=tmp_path).stdout) for _ in range(40))
+    assert 5 <= drawn <= 35
 
 
 def test_validate_reports_problems_and_exit_codes(tmp_path, starter_copy):
@@ -76,4 +85,4 @@ def test_the_library_example_runs(tmp_path):
     from conftest import CLEAN_ENV, REPO
     proc = subprocess.run([sys.executable, str(REPO / "examples" / "library.py")], cwd=tmp_path, env=CLEAN_ENV, capture_output=True, text=True, encoding="utf-8")
     assert proc.returncode == 0, proc.stderr
-    assert "# Random persona lens  (seed 2026" in proc.stdout and "# Persona panel  (seed 2026" in proc.stdout
+    assert "# Random persona  (seed 2026" in proc.stdout and "Persona view:" in proc.stdout

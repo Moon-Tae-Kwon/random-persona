@@ -1,28 +1,27 @@
 ---
 name: random-persona
-description: Draw random fictional personas to widen the perspectives considered. Use when the user asks for other points of view, "who are we missing", user or customer personas, an outsider review of a plan, design, copy or product decision, or a multi-persona discussion; also when a decision is being made with only one kind of user in mind.
+description: Bring a randomly drawn fictional persona into the conversation as a second point of view. Use when the user asks for another perspective, "who are we missing", an outsider's view of a plan, design, copy or product decision, a user or customer persona, or when a decision is being made with only one kind of person in mind.
 ---
 
 # Random persona
 
-A dictionary of 66 dimensions and 5,000+ options (age, place, work, upbringing, habits, constraints, values ...) from which fictional people are drawn at random. The draw is random on purpose: the people you would think to ask are the ones you already had in mind.
+Your user's data and habits of thought lean one way, and so do yours. A dictionary of 85 dimensions and 5,700+ options (age, place, work, upbringing, habits, constraints, values, how someone decides, talks, trusts and pays ...) lets you draw a fictional stranger at random and look at the work through their eyes. The draw is random on purpose: the people you would think to ask are the ones you already had in mind.
 
 ## How to draw
 
 Prefer the `random-persona` MCP tools:
-- `draw_persona` with `count`, `format` (`lens` default, `roleplay`, `text`, `json`), `detail` (`brief`, `full`), `locale` (`en`, `ko`), `seed`
-- `persona_panel` with `topic`, `count` for a moderated discussion brief
+- `draw_persona` with `count` (default 1), `format` (`lens` default, `roleplay`, `text`, `json`), `detail` (`brief`, `full`), `locale` (`en`, `ko`), `seed`, and `chance` (for example `"1/3"`: draws only some of the time)
 - `list_dimensions` to see what the dictionary covers
 
-Without MCP, the same from a shell: `random-persona lens -n 3`, `random-persona panel -n 5 "<topic>"`, `random-persona sample --json`, `random-persona prompt`.
+Without MCP, the same from a shell: `random-persona lens`, `random-persona lens --chance 1/3`, `random-persona sample --json`, `random-persona prompt`.
 
-## How to use what you draw
+## How the persona takes part
 
-1. **Lens, not costume.** Keep working as yourself. Check the plan, design, wording or decision against each persona: what would they not understand, not be able to afford or reach, distrust, or want that nobody asked for?
-2. **Report only what changes something.** One line per finding ("Persona check: ..."). No finding, no line.
-3. **Draw again rather than steer.** If a persona seems irrelevant, that is often the point. Do not hand-pick attributes to get the persona you expected; redraw, or draw several.
-4. **Several beats one.** For decisions that matter, draw 5-8 and look at where they disagree. For a full discussion use `persona_panel` (or `/persona-panel`), ideally one `persona-panelist` sub-agent per persona so the takes are independent.
-5. **Keep the seed.** Every draw prints a seed; the same seed and dictionary version reproduce the same people.
+1. **A second point of view, not a costume.** Keep doing the work as yourself. Let the persona look at the plan, design, wording or decision: what would they not understand, not be able to afford or reach, distrust, or want that nobody asked for?
+2. **Say it as an aside.** One short line starting with "Persona view:", plus what you would change because of it. Nothing to add, no aside.
+3. **One persona is enough.** The point is one unexpected person now and then, not a committee. Draw a new one when the topic changes or the user asks.
+4. **Draw again rather than steer.** If a persona seems irrelevant, that is often the point. Do not hand-pick attributes to get the persona you expected.
+5. **Keep the seed.** Every draw prints a seed; the same seed and dictionary version reproduce the same person.
 
 ## What a persona is not
 

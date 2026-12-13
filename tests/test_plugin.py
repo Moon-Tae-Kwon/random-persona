@@ -34,18 +34,24 @@ def test_hook_and_mcp_server_point_at_the_launcher():
     assert (REPO / "bin" / "random-persona").is_file()
 
 
-def test_commands_skill_and_agent_have_frontmatter_and_name_real_tools():
+def test_command_and_skill_have_frontmatter_and_name_real_tools():
     from random_persona.mcp_server import TOOLS
     tools = {t["name"] for t in TOOLS}
     meta, body = frontmatter(REPO / "commands" / "persona.md")
     assert meta["description"].strip() and "$ARGUMENTS" in body and "draw_persona" in body
-    meta, body = frontmatter(REPO / "commands" / "persona-panel.md")
-    assert meta["description"].strip() and "persona_panel" in body and "persona-panelist" in body
+    assert sorted(p.name for p in (REPO / "commands").iterdir()) == ["persona.md"] and not (REPO / "agents").exists()
     meta, body = frontmatter(REPO / "skills" / "random-persona" / "SKILL.md")
     assert meta["name"].strip() == "random-persona" and meta["description"].strip()
-    assert set(re.findall(r"`(draw_persona|persona_panel|list_dimensions)`", body)) == tools
-    meta, _ = frontmatter(REPO / "agents" / "persona-panelist.md")
-    assert meta["name"].strip() == "persona-panelist" and meta["description"].strip()
+    assert set(re.findall(r"`(draw_persona|persona_panel|list_dimensions)`", body)) == tools == {"draw_persona", "list_dimensions"}
+
+
+def test_nothing_shipped_still_talks_about_a_panel():
+    shipped = [REPO / "commands" / "persona.md", REPO / "skills" / "random-persona" / "SKILL.md", REPO / "hooks" / "hooks.json",
+               REPO / ".claude-plugin" / "plugin.json", REPO / ".claude-plugin" / "marketplace.json", REPO / "README.md",
+               REPO / "README.ko.md", *PACKAGE.glob("*.py"), *(REPO / "js" / "src").glob("*.mjs")]
+    for path in shipped:
+        text = path.read_text(encoding="utf-8").lower()
+        assert "panel" not in text and "패널" not in text, path.name
 
 
 def test_numbers_quoted_in_plugin_texts_match_the_dictionary():

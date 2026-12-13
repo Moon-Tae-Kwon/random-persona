@@ -34,6 +34,11 @@ RULE_TAG_KEYS = ("requires_tags", "excludes_tags")
 DIMENSIONS_FILE = "dimensions.json"
 MANIFEST_FILE = "manifest.json"
 BLOCKLIST_FILE = "blocklist.json"
+# Dictionary strings are put into prompts line by line: one that carries its own line breaks could smuggle in
+# instructions. Checked: every label, the dictionary version, range display formats and tags. (U+FFFE / U+FFFF are
+# not allowed in XML, which the SVG card is.)
+_CONTROL = re.compile("[\\x00-\\x1f\\x7f\\u0085\\u2028\\u2029\\ufffe\\uffff]")
+_ONE_LINE = "must be a single line without control characters"
 SAMPLING_KEY = "sampling"
 AGE_DIMENSION = "age"     # the age dimension when the dictionary does not declare a different one via sampling.age_dimension
 
@@ -318,6 +323,19 @@ def _check_references(catalog: Catalog, sources: dict[str, str]) -> list[Issue]:
         for locale, text in opt["labels_by_locale"].items():
             for hit in check_text(text, catalog.blocklist):
                 opt_issue(f"label[{locale}] hits the blocklist ({hit})")
+            if _CONTROL.search(text):
+                opt_issue(f"label[{locale}] {_ONE_LINE}")
+        if any(_CONTROL.search(tag) for tag in opt["tags"]):
+            opt_issue(f"tags: each tag {_ONE_LINE}")
+    for kind, records, key in (("group", catalog.groups, "group_id"), ("dimension", catalog.dimensions, "dimension_id")):
+        for record in records:
+            texts = [(f"label[{locale}]", text) for locale, text in record["labels_by_locale"].items()]
+            texts += [(f"value_format_by_locale[{locale}]", text) for locale, text in (record.get("value_format_by_locale") or {}).items()]
+            for where, text in texts:
+                if isinstance(text, str) and _CONTROL.search(text):
+                    issues.append(Issue(DIMENSIONS_FILE, f"{kind} {record[key]}", f"{where} {_ONE_LINE}"))
+    if _CONTROL.search(catalog.dictionary_version):
+        issues.append(Issue(MANIFEST_FILE, "dictionary_version", _ONE_LINE))
     for did, reason in _check_range_cover(catalog):
         dim_issue(did, reason)
     issues.extend(Issue(MANIFEST_FILE, f"{SAMPLING_KEY}.{item}", reason) for item, reason in _check_sampling(catalog))

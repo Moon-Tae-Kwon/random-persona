@@ -11,7 +11,7 @@ The file format is described in [docs/DICTIONARY-SCHEMA.md](docs/DICTIONARY-SCHE
 - Python 3.9 or later. The package uses the standard library only, so there is nothing to install.
 - From a checkout, run commands as `python3 -m random_persona <command>` in the repository root. If the package is installed, `random-persona <command>` is the same thing.
 - Two dictionaries are bundled:
-  - `random_persona/catalog` — name `full`, the default (66 dimensions). Contributions of options and dimensions go here.
+  - `random_persona/catalog` — name `full`, the default (85 dimensions). Contributions of options and dimensions go here.
   - `random_persona/starter_catalog` — name `starter`, a small 8-dimension example to copy when you write your own dictionary.
 - `--catalog <directory|full|starter>` (alias `--catalog-dir`) chooses the dictionary. Without it, the environment variable `RANDOM_PERSONA_CATALOG` is used, and if that is not set, `full`.
 - `--locale en|ko` chooses the output language. Without it, the environment variable `RANDOM_PERSONA_LOCALE` is used; if that is not set, Korean on a Korean system and English otherwise. The examples below pass `--locale en` so that the output is the same everywhere.
@@ -28,7 +28,9 @@ The file format is described in [docs/DICTIONARY-SCHEMA.md](docs/DICTIONARY-SCHE
 1. **No real people.** Do not add names of people, expressions that point to a specific person, or profiles of actual individuals. Institutions such as universities and companies are written as a type or category, not by their real name.
 2. **No stereotypes or demeaning labels.** An option describes one person's situation or taste. Generalisations such as "people from country X are ..." and labels that demean a sensitive attribute (nationality, religion, gender, disability, age and so on) are not accepted.
 3. **Record the source and its terms of use.** Items you wrote yourself have `provenance: "authored"`. If you followed a public classification, use `provenance: "public_standard"` and put the source in `source_url` and its terms of use in `license`, and list it in [DATA-SOURCES.md](DATA-SOURCES.md). Do not add material whose terms of use you could not confirm.
-4. **Do not make it look like statistics.** This tool does not model any real population distribution. Do not add items that imitate rates or probabilities.
+4. **Traits do not depend on who someone is.** A rule may not make a trait (how someone decides, talks, trusts, pays, uses a device ...) more or less likely because of country, culture, language, migration, disability or generation. `tests/test_consistency.py` fails on such a rule. Rules are for combinations that contradict each other (a retired person who has just started a first job), not for what seems typical. For the same reason an attitude may not be limited by age: an age rule in an attitude dimension needs a law, an account or a payment behind it.
+5. **Combinations that cannot go together are written down.** If your option contradicts an option of an earlier dimension, add an `excludes_tags` / `requires_tags` rule and list the pair in `tests/vectors/consistency.json`; the Python and JavaScript tests both read that file.
+6. **Do not make it look like statistics.** This tool does not model any real population distribution. Do not add items that imitate rates or probabilities.
 
 ## The most common contribution: adding an option
 

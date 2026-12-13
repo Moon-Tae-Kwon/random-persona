@@ -1,0 +1,563 @@
+{
+ "dimension_id": "financial_pressure",
+ "options": [
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.none_at_present",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "특별한 돈 걱정 없음",
+    "en": "No particular money worry at present"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "income_band": [
+      "inc:low",
+      "inc:unstable"
+     ],
+     "spending_capacity": [
+      "sp:tight"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.rent_or_housing",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "월세·주거비를 제때 내는 일",
+    "en": "Keeping up with rent or housing payments"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "excludes_tags": {
+     "income_band": [
+      "inc:high"
+     ],
+     "spending_capacity": [
+      "sp:ample"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.student_loan",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "학자금 대출 상환",
+    "en": "Paying back a student loan"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "requires_tags": {
+     "education_stage": [
+      "tertiary"
+     ]
+    },
+    "excludes_tags": {
+     "money_attitude": [
+      "no_debt"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.tuition_ahead",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다음 학기 등록금",
+    "en": "Tuition due next term"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "education_stage": [
+      "in_progress"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.childcare_costs",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보육비와 교육비",
+    "en": "Childcare and school costs"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22,
+    "excludes_tags": {
+     "household_composition": [
+      "solo",
+      "shared",
+      "facility",
+      "couple"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.supporting_parents",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "나이 든 부모 부양",
+    "en": "Supporting ageing parents"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 30,
+    "age_max": 70
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.medical_bills",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "의료비",
+    "en": "Medical bills"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.irregular_pay",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다음 달 수입이 얼마일지 모른다는 것",
+    "en": "Not knowing how much will come in next month"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ]
+    },
+    "excludes_tags": {
+     "employment_type": [
+      "retired",
+      "fixed_pay"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.job_security",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "내년에도 일자리가 있을지",
+    "en": "Whether the job will still be there next year"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ]
+    },
+    "excludes_tags": {
+     "employment_type": [
+      "owner",
+      "retired"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.retirement_savings",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "은퇴 뒤까지 모아 둔 돈이 버틸지",
+    "en": "Whether savings will last through retirement"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 40
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.saving_for_a_home",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "첫 집을 마련하려는 저축",
+    "en": "Saving for a first home"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.business_cash_flow",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "운영하는 사업의 현금 흐름",
+    "en": "Cash flow of their own business"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "employment_type": [
+      "owner"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.debt_repayment",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "매달 갚는 빚",
+    "en": "Monthly debt repayments"
+   },
+   "tags": [
+    "fp:debt"
+   ],
+   "applicability_rules": {
+    "age_min": 19,
+    "excludes_tags": {
+     "money_attitude": [
+      "no_debt"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.rising_prices",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "수입보다 빨리 오르는 생활 물가",
+    "en": "Everyday prices rising faster than income"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.unexpected_repair",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "뜻밖의 수리비 한 번에도 흔들리는 한 달 살림",
+    "en": "Being one unexpected repair away from a bad month"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19,
+    "excludes_tags": {
+     "income_band": [
+      "inc:high"
+     ],
+     "spending_capacity": [
+      "sp:ample"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.first_paycheck_budget",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "첫 월급으로 살림을 꾸리는 법",
+    "en": "Learning to budget a first salary"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ],
+     "career_stage": [
+      "years:0",
+      "years:1"
+     ]
+    },
+    "excludes_tags": {
+     "employment_type": [
+      "owner"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.wedding_or_family_event",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다가오는 집안 행사 비용",
+    "en": "Paying for a coming family event"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 22
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.helping_adult_children",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "성인 자녀를 경제적으로 돕는 일",
+    "en": "Helping grown children financially"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 48
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.inheritance_or_estate",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "상속 문제 정리",
+    "en": "Sorting out an inheritance"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 35
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.tax_paperwork",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "세금과 서류를 틀리지 않게 처리하는 일",
+    "en": "Getting taxes and paperwork right"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.pocket_money_limits",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "용돈으로 한 달을 버티는 일",
+    "en": "Making an allowance last the month"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_max": 22,
+    "excludes_tags": {
+     "employment_type": [
+      "has_career"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.currency_or_remittance",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "해외로 보내는 돈의 환율",
+    "en": "Exchange rates on money sent across borders"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.insurance_gaps",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "보험이 무엇을 보장하는지 확신이 없다는 것",
+    "en": "Not being sure what insurance covers"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.fixed_income_stretch",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "정해진 수입으로 버티는 일",
+    "en": "Stretching a fixed income"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "employment_type": [
+      "retired",
+      "unpaid"
+     ]
+    },
+    "excludes_tags": {
+     "income_band": [
+      "inc:high"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "financial_pressure",
+   "option_id": "financial_pressure.lumpy_big_purchase",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "미룰 수 없는 큰 지출",
+    "en": "A large purchase that cannot be put off"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 19
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

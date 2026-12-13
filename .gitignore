@@ -6,3 +6,23 @@ dist/
 .pytest_cache/
 node_modules/
 .venv/
+
+# never commit secrets or local settings
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets*.json
+.npmrc
+.pypirc
+.mcp.json
+.claude/settings.*.json
+
+# editor and OS
+.DS_Store
+.idea/
+.vscode/
+*.log

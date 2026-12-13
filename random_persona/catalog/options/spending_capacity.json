@@ -27,13 +27,20 @@
     "ko": "필수 지출도 빠듯함",
     "en": "Struggles even with essentials"
    },
-   "tags": [],
+   "tags": [
+    "sp:tight"
+   ],
    "applicability_rules": {
-    "age_min": 19
+    "age_min": 19,
+    "excludes_tags": {
+     "income_band": [
+      "inc:high"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -45,13 +52,20 @@
     "ko": "필수 지출 후 여유가 거의 없음",
     "en": "Little left after essentials"
    },
-   "tags": [],
+   "tags": [
+    "sp:tight"
+   ],
    "applicability_rules": {
-    "age_min": 16
+    "age_min": 16,
+    "excludes_tags": {
+     "income_band": [
+      "inc:high"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -81,13 +95,15 @@
     "ko": "계획적 여가 지출이 가능",
     "en": "Can plan leisure spending"
    },
-   "tags": [],
+   "tags": [
+    "sp:ample"
+   ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -99,13 +115,21 @@
     "ko": "가격을 크게 따지지 않음",
     "en": "Rarely price-sensitive"
    },
-   "tags": [],
+   "tags": [
+    "sp:ample",
+    "sp:carefree"
+   ],
    "applicability_rules": {
-    "age_min": 25
+    "age_min": 25,
+    "excludes_tags": {
+     "income_band": [
+      "inc:low"
+     ]
+    }
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -135,13 +159,16 @@
     "ko": "빚 상환이 소비를 제한",
     "en": "Debt repayment limits spending"
    },
-   "tags": [],
+   "tags": [
+    "sp:tight",
+    "sp:debt"
+   ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -297,13 +324,15 @@
     "ko": "가족 돌봄 비용 때문에 여유가 적음",
     "en": "Family care costs leave little room"
    },
-   "tags": [],
+   "tags": [
+    "sp:tight"
+   ],
    "applicability_rules": {
     "age_min": 30
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.7",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -315,13 +344,15 @@
     "ko": "주거비가 지출의 대부분을 차지",
     "en": "Housing takes most of the budget"
    },
-   "tags": [],
+   "tags": [
+    "sp:tight"
+   ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.7",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -333,13 +364,15 @@
     "ko": "할부로 나눠 사는 일이 잦음",
     "en": "Often buys in instalments"
    },
-   "tags": [],
+   "tags": [
+    "sp:debt"
+   ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.7",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -351,13 +384,15 @@
     "ko": "현금으로만 쓰고 카드는 피함",
     "en": "Prefers to pay cash and avoids cards"
    },
-   "tags": [],
+   "tags": [
+    "sp:cash"
+   ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.7",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -387,13 +422,15 @@
     "ko": "즉흥적으로 쓰고 나서 후회함",
     "en": "Tends to spend on impulse and regret it"
    },
-   "tags": [],
+   "tags": [
+    "sp:impulse"
+   ],
    "applicability_rules": {
     "age_min": 16
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.7",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },

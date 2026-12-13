@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "random-persona"
-version = "0.2.1"
-description = "Draw random fictional personas from a 66-dimension attribute dictionary - library, CLI, MCP server and Claude Code plugin. Standard library only."
+version = "0.3.0"
+description = "Draw random fictional personas from an 85-dimension attribute dictionary - library, CLI, MCP server and Claude Code plugin. Standard library only."
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = []

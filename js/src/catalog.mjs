@@ -27,6 +27,11 @@ const RULE_TAG_KEYS = ['requires_tags', 'excludes_tags'];
 const DIMENSIONS_FILE = 'dimensions.json';
 const MANIFEST_FILE = 'manifest.json';
 const BLOCKLIST_FILE = 'blocklist.json';
+// Dictionary strings are put into prompts line by line: one that carries its own line breaks could smuggle in
+// instructions. Checked: every label, the dictionary version, range display formats and tags. (U+FFFE / U+FFFF are
+// not allowed in XML.)
+const CONTROL = /[\u0000-\u001f\u007f\u0085\u2028\u2029\ufffe\uffff]/;
+const ONE_LINE = 'must be a single line without control characters';
 const SAMPLING_KEY = 'sampling';
 const AGE_DIMENSION = 'age';     // unless the dictionary names another one in sampling.age_dimension
 
@@ -366,8 +371,20 @@ function checkReferences(catalog, sources) {
     }
     for (const [locale, text] of Object.entries(opt.labels_by_locale)) {
       for (const hit of checkText(text, catalog.blocklist)) optIssue(`label[${locale}] hits the blocklist (${hit})`);
+      if (CONTROL.test(text)) optIssue(`label[${locale}] ${ONE_LINE}`);
+    }
+    if (opt.tags.some((tag) => CONTROL.test(tag))) optIssue(`tags: each tag ${ONE_LINE}`);
+  }
+  for (const [kind, records, key] of [['group', catalog.groups, 'group_id'], ['dimension', catalog.dimensions, 'dimension_id']]) {
+    for (const record of records) {
+      const texts = Object.entries(record.labels_by_locale).map(([locale, text]) => [`label[${locale}]`, text]);
+      for (const [locale, text] of Object.entries(record.value_format_by_locale || {})) texts.push([`value_format_by_locale[${locale}]`, text]);
+      for (const [where, text] of texts) {
+        if (typeof text === 'string' && CONTROL.test(text)) issues.push(new Issue(DIMENSIONS_FILE, `${kind} ${record[key]}`, `${where} ${ONE_LINE}`));
+      }
     }
   }
+  if (CONTROL.test(catalog.dictionary_version)) issues.push(new Issue(MANIFEST_FILE, 'dictionary_version', ONE_LINE));
   for (const [did, reason] of checkRangeCover(catalog)) dimIssue(did, reason);
   for (const [item, reason] of checkSampling(catalog)) issues.push(new Issue(MANIFEST_FILE, `${SAMPLING_KEY}.${item}`, reason));
   return issues;

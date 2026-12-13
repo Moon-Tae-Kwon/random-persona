@@ -51,7 +51,11 @@ function argumentLists(catalogName) {
     lists.push(['sample', '--json', '-n', count, ...common]);
     lists.push(['sample', '-n', count, ...common]);
     lists.push(['lens', '-n', count, '--detail', i % 3 ? 'brief' : 'full', ...common]);
-    lists.push(['panel', '-n', count, '--detail', i % 4 ? 'brief' : 'full', ...common, ...(i % 2 ? ['pricing', 'page', 'redesign'] : [])]);
+    if (catalogName === 'full' && i < 6) {     // conditions: both engines walk the same seeds and stop at the same one
+      const where = [['--where', 'age>=60'], ['--where', 'generation=gen_z,alpha', '--not', 'digital_access=offline'], ['--not', 'country=kr,us,jp', '--where', 'age<=30']][i % 3];
+      lists.push(['lens', ...where, ...common]);
+      lists.push(['sample', '--json', ...where, ...common]);
+    }
     lists.push(['prompt', ...common]);
   }
   return lists;

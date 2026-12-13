@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="710" viewBox="0 0 760 710" role="img" aria-label="랜덤 페르소나 p_cda098b2c09ea65f">
+<style>text{font-family:-apple-system, 'Segoe UI', 'Noto Sans', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', Helvetica, Arial, sans-serif}.name{font-size:14px;fill:#6b6455}.value{font-size:14px;fill:#1f1c17;font-weight:600}.title{font-size:22px;font-weight:700;fill:#fffaf0}.sub{font-size:13px;fill:#e9dfc9}.foot{font-size:12px;fill:#6b6455}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;fill:#3b362c}</style>
+<rect width="760" height="710" rx="16" fill="#fffdf8" stroke="#d9d0bd"/>
+<path d="M0 16a16 16 0 0 1 16-16h728a16 16 0 0 1 16 16v66H0z" fill="#3d5a80"/>
+<circle cx="52" cy="40" r="20" fill="#ee6c4d"/><circle cx="52" cy="34" r="7" fill="#fffaf0"/><path d="M38 53a14 12 0 0 1 28 0z" fill="#fffaf0"/>
+<text x="88" y="36" class="title">랜덤 페르소나</text>
+<text x="88" y="60" class="sub">p_cda098b2c09ea65f · seed 42 · 사전 버전 0.3.0</text>
+<rect x="20" y="102" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="120" class="name">나이</text>
+<text x="300" y="120" class="value">62세</text>
+<text x="32" y="154" class="name">국가·지역</text>
+<text x="300" y="154" class="value">콜롬비아</text>
+<rect x="20" y="170" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="188" class="name">거주 도시</text>
+<text x="300" y="188" class="value">보고타</text>
+<text x="32" y="222" class="name">교육 단계</text>
+<text x="300" y="222" class="value">석사 졸업</text>
+<rect x="20" y="238" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="256" class="name">고용 형태</text>
+<text x="300" y="256" class="value">건강 사유로 일하지 않음</text>
+<text x="32" y="290" class="name">취미</text>
+<text x="300" y="290" class="value">가구 리폼</text>
+<rect x="20" y="306" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="324" class="name">사고 스타일</text>
+<text x="300" y="324" class="value">사람의 마음부터 헤아리는 사고</text>
+<text x="32" y="358" class="name">가치 우선순위</text>
+<text x="300" y="358" class="value">믿음직함</text>
+<rect x="20" y="374" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="392" class="name">생활 목표</text>
+<text x="300" y="392" class="value">동료들이 찾아와 묻는 전문가 되기</text>
+<text x="32" y="426" class="name">불편 상황</text>
+<text x="300" y="426" class="value">밤길이 불안함</text>
+<rect x="20" y="442" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="460" class="name">성장기 거주 환경</text>
+<text x="300" y="460" class="value">대도시 외곽 주거지</text>
+<text x="32" y="494" class="name">판단 습관</text>
+<text x="300" y="494" class="value">모두가 칭찬하면 오히려 수상하게 본다</text>
+<rect x="20" y="510" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="528" class="name">소통 방식</text>
+<text x="300" y="528" class="value">웬만한 말은 농담에 섞어서 한다</text>
+<text x="32" y="562" class="name">무엇을 믿는가</text>
+<text x="300" y="562" class="value">질문에 빨리 답해 주는 쪽</text>
+<rect x="20" y="578" width="720" height="34" rx="6" fill="#f4f1ea"/>
+<text x="32" y="596" class="name">주로 쓰는 상황</text>
+<text x="300" y="596" class="value">어린아이를 무릎에 앉힌 채</text>
+<text x="32" y="656" class="foot">같은 사람 다시 뽑기:</text>
+<text x="32" y="674" class="mono">random-persona lens --seed 42 --locale ko</text>
+<text x="32" y="696" class="foot">무작위로 조합한 가상 인물입니다. 실존 인물도, 어떤 집단의 표본도 아닙니다.</text>
+</svg>

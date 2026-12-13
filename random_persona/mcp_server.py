@@ -2,56 +2,62 @@
 
     random-persona mcp          # or: python3 -m random_persona mcp
 
-Tools:  draw_persona · persona_panel · list_dimensions
-Prompts: persona_lens · persona_panel
+Tools:  draw_persona · list_dimensions
+Prompts: persona_lens
 No network, no model calls: every tool only draws from the dictionary and builds text.
 """
 from __future__ import annotations
 
 import json
+import re
 import sys
 
-from . import __version__, draw
+from . import __version__, daily_seed, draw
 from .agent_prompt import render_agent_prompt
-from .catalog import CatalogError, load_catalog
+from .catalog import BUNDLED_CATALOGS, CatalogError, load_catalog
 from .constraints import check_constraints
+from .frequency import appears, parse_frequency
 from .lens import DETAILS, render_lens
 from .locale import LOCALES, default_locale
-from .panel import panelists, render_panel
 from .render import render_text
 from .sampler import SamplingError, meaningful_relaxations
 
 PROTOCOL_VERSIONS = ("2025-06-18", "2025-03-26", "2024-11-05")
 FORMATS = ("lens", "roleplay", "text", "json")
+# One call answers while every other request waits, and a draw costs about 10 ms per persona on a laptop-class CPU
+# (measured: 1,000 personas = 25 s). 200 keeps a call to a few seconds; a model-chosen count must not stall the server.
+MAX_COUNT = 200
 
 _COMMON = {
     "seed": {"type": "integer", "description": "Same seed (and dictionary) gives the same personas. Omit for a new draw each call."},
     "locale": {"type": "string", "enum": list(LOCALES), "description": "Language of labels and instructions."},
     "detail": {"type": "string", "enum": list(DETAILS),
                "description": "brief = the 12-20 attributes picked for prompts (default); full = every attribute."},
-    "catalog": {"type": "string", "description": 'Bundled dictionary name ("full", "starter") or a dictionary directory. Default: full.'},
+    "catalog": {"type": "string", "enum": sorted(BUNDLED_CATALOGS),
+                "description": "Bundled dictionary name. Default: the server's RANDOM_PERSONA_CATALOG setting, else full."},
 }
 TOOLS = [
     {
         "name": "draw_persona",
         "description": "Draw random fictional personas (age, place, work, upbringing, habits, values, constraints ...) "
-                       "from a large attribute dictionary. Use it to check a plan, design, text or decision against people "
-                       "you did not have in mind. format=lens (default) returns a perspective to consult; roleplay returns "
-                       "a system prompt for acting as the persona; text and json return the raw persona. "
+                       "from a large attribute dictionary. Use it to bring a stranger's point of view into the conversation: "
+                       "someone the user and you did not have in mind. format=lens (default) returns the persona with "
+                       "instructions for letting it take part; roleplay returns a system prompt for acting as the persona; "
+                       "text and json return the raw persona. With chance (for example \"1/3\") the tool draws only some of "
+                       "the time and otherwise answers that no persona appears this time - call it once at the start of a "
+                       "conversation to get an occasional persona. "
                        "Random combinations only: not a model of any real population, never a real person.",
         "inputSchema": {"type": "object", "additionalProperties": False, "properties": {
-            "count": {"type": "integer", "minimum": 1, "description": "How many personas (default 1)."},
+            "count": {"type": "integer", "minimum": 1, "maximum": MAX_COUNT, "description": "How many personas (default 1)."},
             "format": {"type": "string", "enum": list(FORMATS), "description": "lens (default) | roleplay | text | json"},
-            **_COMMON}},
-    },
-    {
-        "name": "persona_panel",
-        "description": "Draw several diverse fictional personas and return the brief for a panel discussion on a topic: "
-                       "independent takes, cross-talk, then a synthesis that keeps disagreements and blind spots. "
-                       "Run the discussion yourself from the returned brief, or give each panelist card to a sub-agent.",
-        "inputSchema": {"type": "object", "additionalProperties": False, "properties": {
-            "topic": {"type": "string", "description": "What the panel discusses."},
-            "count": {"type": "integer", "minimum": 2, "description": "Number of panelists (default 5)."},
+            "where": {"type": "array", "items": {"type": "string"},
+                      "description": "Conditions the persona must fit, e.g. [\"age>=60\", \"generation!=gen_z\"]. "
+                                     "Everything else stays random. Only with count 1. The draw is repeated until a "
+                                     "persona fits (rare combinations take a few seconds; after 1,000 tries, about 20 "
+                                     "seconds, the tool gives up and says so)."},
+            "daily": {"type": "boolean", "description": "true = the persona of the day (today's date is the seed)."},
+            "chance": {"type": "string", "description": "Draw only some of the time: always | never | 0.25 | 25% | 1/4. "
+                                                        "Omit to always draw."},
             **_COMMON}},
     },
     {
@@ -61,12 +67,10 @@ TOOLS = [
             "locale": _COMMON["locale"], "catalog": _COMMON["catalog"]}},
     },
 ]
+NO_PERSONA = "No persona appears this time. Carry on as usual and do not mention this."
 PROMPTS = [
-    {"name": "persona_lens", "description": "Draw random personas and consult them as a lens for the rest of the conversation.",
+    {"name": "persona_lens", "description": "Draw a random persona that takes part in the rest of the conversation as a second point of view.",
      "arguments": [{"name": "count", "description": "How many personas (default 1)", "required": False}]},
-    {"name": "persona_panel", "description": "Run a panel discussion among randomly drawn personas on a topic.",
-     "arguments": [{"name": "topic", "description": "What the panel discusses", "required": True},
-                   {"name": "count", "description": "Number of panelists (default 5)", "required": False}]},
 ]
 
 
@@ -74,12 +78,24 @@ class ToolError(Exception):
     """Bad arguments or a dictionary problem: reported to the model as a tool result with isError."""
 
 
+def _catalog_name(arguments: dict):
+    """Only bundled dictionaries can be named in a call. A directory of the user's own is chosen by the user, through
+    the RANDOM_PERSONA_CATALOG setting of the server process, never by whoever writes the tool arguments."""
+    name = arguments.get("catalog") or None
+    if name is not None and not (isinstance(name, str) and name in BUNDLED_CATALOGS):
+        raise ToolError(f"catalog must be one of {', '.join(sorted(BUNDLED_CATALOGS))} "
+                        "(to use your own dictionary, start the server with RANDOM_PERSONA_CATALOG=<directory>)")
+    return name
+
+
 def _draw(arguments: dict, default_count: int):
     count = arguments.get("count", default_count)
-    if isinstance(count, str) and count.strip().isdigit():
+    if isinstance(count, str) and re.fullmatch(r"[0-9]{1,9}", count):
         count = int(count)
     if not isinstance(count, int) or isinstance(count, bool) or count < 1:
         raise ToolError("count must be an integer >= 1")
+    if count > MAX_COUNT:
+        raise ToolError(f"count must be at most {MAX_COUNT} per call (the command line and the library have no limit)")
     seed = arguments.get("seed")
     if seed is not None and (not isinstance(seed, int) or isinstance(seed, bool)):
         raise ToolError("seed must be an integer")
@@ -90,8 +106,18 @@ def _draw(arguments: dict, default_count: int):
     if detail not in DETAILS:
         raise ToolError(f"detail must be one of {', '.join(DETAILS)}")
     try:
-        catalog = load_catalog(arguments.get("catalog") or None)
-        cohort = draw(catalog, seed, count, locale)
+        catalog = load_catalog(_catalog_name(arguments))
+        where = arguments.get("where") or []
+        if not isinstance(where, list) or not all(isinstance(w, str) for w in where):
+            raise ToolError("where must be a list of strings such as [\"age>=60\"]")
+        daily = arguments.get("daily", False)
+        if not isinstance(daily, bool):
+            raise ToolError("daily must be true or false")
+        if daily:
+            if seed is not None:
+                raise ToolError("daily and seed cannot be combined")
+            seed = daily_seed()
+        cohort = draw(catalog, seed, count, locale, where)
     except CatalogError as exc:
         raise ToolError("dictionary is not valid: " + "; ".join(str(i) for i in exc.issues[:5])) from exc
     except (ValueError, SamplingError) as exc:
@@ -107,6 +133,13 @@ def call_tool(name: str, arguments: dict) -> str:
         fmt = arguments.get("format") or "lens"
         if fmt not in FORMATS:
             raise ToolError(f"format must be one of {', '.join(FORMATS)}")
+        if arguments.get("chance") is not None:
+            try:
+                probability = parse_frequency(arguments["chance"])
+            except ValueError as exc:
+                raise ToolError(str(exc)) from exc
+            if not appears(probability):
+                return NO_PERSONA
         catalog, cohort, locale, detail = _draw(arguments, 1)
         if fmt == "lens":
             return render_lens(cohort, catalog, locale, detail)
@@ -118,17 +151,12 @@ def call_tool(name: str, arguments: dict) -> str:
         cohort["relaxations"] = meaningful_relaxations(cohort)
         return json.dumps({k: cohort[k] for k in ("seed", "dictionary_version", "personas", "relaxations", "disclaimer")},
                           ensure_ascii=False, indent=1)
-    if name == "persona_panel":
-        catalog, cohort, locale, detail = _draw(arguments, 5)
-        if len(cohort["personas"]) < 2:
-            raise ToolError("a panel needs at least 2 personas")
-        return render_panel(cohort, catalog, str(arguments.get("topic") or ""), locale, detail)
     if name == "list_dimensions":
         locale = arguments.get("locale") or default_locale()
         if locale not in LOCALES:
             raise ToolError(f"locale must be one of {', '.join(LOCALES)}")
         try:
-            catalog = load_catalog(arguments.get("catalog") or None)
+            catalog = load_catalog(_catalog_name(arguments))
         except CatalogError as exc:
             raise ToolError("dictionary is not valid: " + "; ".join(str(i) for i in exc.issues[:5])) from exc
         groups = {g["group_id"]: (g["labels_by_locale"].get(locale) or g["labels_by_locale"]["en"]) for g in catalog.groups}
@@ -146,8 +174,6 @@ def call_tool(name: str, arguments: dict) -> str:
 def get_prompt(name: str, arguments: dict) -> dict:
     if name == "persona_lens":
         text = call_tool("draw_persona", {"count": arguments.get("count", 1), "format": "lens"})
-    elif name == "persona_panel":
-        text = call_tool("persona_panel", {"topic": arguments.get("topic", ""), "count": arguments.get("count", 5)})
     else:
         raise ToolError(f"unknown prompt {name!r}")
     return {"messages": [{"role": "user", "content": {"type": "text", "text": text}}]}
@@ -172,7 +198,8 @@ def handle(message: dict) -> dict | None:
         return ok({"protocolVersion": asked if asked in PROTOCOL_VERSIONS else PROTOCOL_VERSIONS[0],
                    "capabilities": {"tools": {}, "prompts": {}},
                    "serverInfo": {"name": "random-persona", "version": __version__},
-                   "instructions": "Draw random fictional personas to widen the perspectives considered. "
+                   "instructions": "Draw a random fictional persona to bring a point of view into the conversation that the user and "
+                                   "the model did not have in mind. "
                                    "Personas are random combinations, not real people or population statistics."})
     if method == "ping":
         return ok({})
@@ -195,16 +222,22 @@ def handle(message: dict) -> dict | None:
     return fail(-32601, f"method not found: {method}")
 
 
+def _no_constants(name: str):
+    raise ValueError(f"{name} is not valid JSON")
+
+
 def serve(stdin=None, stdout=None) -> int:
     stdin = sys.stdin if stdin is None else stdin
     stdout = sys.stdout if stdout is None else stdout
+    if hasattr(stdin, "reconfigure"):          # a line that is not valid UTF-8 must be a parse error, not the end of the server
+        stdin.reconfigure(encoding="utf-8", errors="replace")
     for line in stdin:
         line = line.strip()
         if not line:
             continue
         try:
-            message = json.loads(line)
-        except ValueError:
+            message = json.loads(line, parse_constant=_no_constants)      # NaN / Infinity are not JSON
+        except (ValueError, RecursionError):
             response = {"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": "parse error"}}
         else:
             if not isinstance(message, dict):
@@ -215,6 +248,6 @@ def serve(stdin=None, stdout=None) -> int:
                 except Exception as exc:   # noqa: BLE001 - keep serving; report as an internal error
                     response = {"jsonrpc": "2.0", "id": message.get("id"), "error": {"code": -32603, "message": f"{type(exc).__name__}: {exc}"}}
         if response is not None:
-            stdout.write(json.dumps(response, ensure_ascii=False) + "\n")
+            stdout.write(json.dumps(response) + "\n")     # ASCII-only JSON: safe whatever encoding stdout has
             stdout.flush()
     return 0

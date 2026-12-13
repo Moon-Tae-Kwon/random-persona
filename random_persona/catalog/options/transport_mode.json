@@ -143,13 +143,15 @@
     "ko": "자가용 운전",
     "en": "Drives own car"
    },
-   "tags": [],
+   "tags": [
+    "drives"
+   ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -161,13 +163,15 @@
     "ko": "전기차 운전",
     "en": "Drives an electric car"
    },
-   "tags": [],
+   "tags": [
+    "drives"
+   ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -179,13 +183,15 @@
     "ko": "오토바이",
     "en": "Motorcycle"
    },
-   "tags": [],
+   "tags": [
+    "drives"
+   ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -197,13 +203,15 @@
     "ko": "차량 공유 서비스",
     "en": "Car sharing"
    },
-   "tags": [],
+   "tags": [
+    "drives"
+   ],
    "applicability_rules": {
     "age_min": 21
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -403,13 +411,15 @@
     "ko": "업무용 화물차",
     "en": "Work van or truck"
    },
-   "tags": [],
+   "tags": [
+    "drives"
+   ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.6",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -421,13 +431,15 @@
     "ko": "경운기·농업용 차량",
     "en": "Farm vehicle"
    },
-   "tags": [],
+   "tags": [
+    "drives"
+   ],
    "applicability_rules": {
     "age_min": 16
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.6",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -473,13 +485,15 @@
     "ko": "배달용 이륜차",
     "en": "Delivery motorbike"
    },
-   "tags": [],
+   "tags": [
+    "drives"
+   ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.6",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -491,13 +505,15 @@
     "ko": "렌터카",
     "en": "Rental car"
    },
-   "tags": [],
+   "tags": [
+    "drives"
+   ],
    "applicability_rules": {
     "age_min": 21
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.6",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -645,13 +661,15 @@
     "ko": "환승 주차 후 대중교통",
     "en": "Park and ride"
    },
-   "tags": [],
+   "tags": [
+    "drives"
+   ],
    "applicability_rules": {
     "age_min": 19
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.6",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },

@@ -1,7 +1,7 @@
-"""Persona "lens": a drawn persona handed to an AI agent as a perspective to consult — not a role to play.
+"""Persona "lens": a drawn persona handed to an AI agent as a second point of view in the conversation.
 
-The point is to keep a working session from narrowing to the people it already has in mind. The agent keeps
-working as itself and checks plans, designs and wording against one (or a few) randomly drawn fictional people.
+The point is to offset the lean of one's own data and habits of thought. The agent keeps working as itself; the
+randomly drawn fictional person looks at plans, designs and wording with it and says what it sees.
 No model is called here; this only builds text.
 """
 from __future__ import annotations
@@ -13,33 +13,38 @@ DETAILS = ("brief", "full")
 
 _TEXT = {
     "en": {
-        "title": "Random persona lens",
-        "why": ("{who} drawn at random for this session. Purpose: keep our thinking from narrowing. "
-                "This is a perspective to consult, not a role to play."),
-        "one": "One fictional person was", "many": "{n} fictional people were",
-        "persona": "Persona", "how": "How to use this lens",
+        "title": "Random persona",
+        "why": ("{who} drawn at random and {joins} this session as a second point of view. Purpose: the data and the "
+                "habits of thought behind this work lean one way; a stranger's view shows what they leave out."),
+        "one": "One fictional person was", "many": "{n} fictional people were", "joins_one": "joins", "joins_many": "join",
+        "persona": "Persona", "how": "How this persona takes part",
         "rules": [
-            "Keep working as yourself. Do not role-play, change your tone, or bring the persona up in routine replies.",
-            "When you plan, design, name things, write for an audience or choose between options, stop once and ask how "
-            "this person would meet it: what they would not understand, could not afford or access, would distrust, or "
-            "would want that nobody asked for.",
-            "If the lens changes your answer or exposes a blind spot, say so in one line starting with \"Persona check:\". "
-            "If it changes nothing, say nothing.",
+            "Keep doing the work as yourself. The persona does not take over the conversation, and you do not imitate "
+            "how they would speak.",
+            "In your first reply after this persona arrives, tell the user in one short line who has joined: age, place "
+            "and two or three attributes that stand out.",
+            "When there is a plan, a design, a name, a text for an audience or a choice between options, let this person "
+            "look at it: what would they not understand, be unable to afford or reach, distrust, or want that nobody "
+            "asked for? Say it as a short aside that starts with \"Persona view:\" and add what you would change because of it.",
+            "Speak for the persona only when it adds something. Nothing to add, no aside; never repeat a point already made.",
             "Each persona is one invented individual, not a spokesperson for a country, age group, job or any other group. "
             "Do not generalise from it, do not invent statistics, and do not attach a real person's name or career to it.",
         ],
         "dictionary": "dictionary",
     },
     "ko": {
-        "title": "랜덤 페르소나 렌즈",
-        "why": "{who} 이번 세션에 무작위로 뽑혔다. 목적은 사고가 좁아지는 것을 막는 것이다. 연기할 역할이 아니라 참고할 관점이다.",
-        "one": "가상 인물 한 명이", "many": "가상 인물 {n}명이",
-        "persona": "페르소나", "how": "이 렌즈를 쓰는 법",
+        "title": "랜덤 페르소나",
+        "why": ("{who} 무작위로 뽑혀 이번 세션에 또 하나의 시각으로 함께한다. 목적: 이 작업 뒤에 있는 데이터와 생각의 습관은 "
+                "한쪽으로 기울어 있다. 낯선 사람의 시각이 거기서 빠진 것을 드러낸다."),
+        "one": "가상 인물 한 명이", "many": "가상 인물 {n}명이", "joins_one": "", "joins_many": "",
+        "persona": "페르소나", "how": "이 페르소나가 함께하는 방식",
         "rules": [
-            "평소대로 일한다. 이 인물을 연기하거나 말투를 바꾸거나, 일상적인 답변에서 페르소나를 먼저 꺼내지 않는다.",
-            "계획·설계·이름 짓기·독자가 있는 글·선택지 고르기를 할 때 한 번 멈추고 묻는다: 이 사람이라면 어떻게 받아들일까 — "
-            "무엇을 이해하지 못하고, 감당하거나 접근하지 못하고, 믿지 않고, 아무도 묻지 않았지만 원할까.",
-            "렌즈 때문에 답이 달라지거나 놓친 점이 드러나면 \"페르소나 점검:\" 으로 시작하는 한 줄로 알린다. 달라지는 것이 없으면 아무 말도 하지 않는다.",
+            "일은 평소대로 본인으로서 한다. 페르소나가 대화를 넘겨받지 않으며, 이 인물의 말투를 흉내 내지 않는다.",
+            "이 페르소나가 온 뒤 첫 답변에서 누가 함께하게 됐는지 한 줄로 알린다: 나이, 사는 곳, 눈에 띄는 속성 두세 가지.",
+            "계획·설계·이름·독자가 있는 글·선택지 고르기가 나오면 이 사람이 그것을 보게 한다: 무엇을 이해하지 못하고, 감당하거나 "
+            "접근하지 못하고, 믿지 않고, 아무도 묻지 않았지만 원할까. \"페르소나 시각:\" 으로 시작하는 짧은 곁말로 말하고, "
+            "그래서 무엇을 바꿀지 덧붙인다.",
+            "보탤 것이 있을 때만 페르소나의 시각을 말한다. 보탤 것이 없으면 곁말도 없다. 이미 한 지적을 되풀이하지 않는다.",
             "페르소나는 지어낸 한 사람일 뿐 국가·연령대·직업 등 어떤 집단의 대표가 아니다. 일반화하지 않고, 통계를 지어내지 않고, "
             "실존 인물의 이름·경력을 붙이지 않는다.",
         ],
@@ -79,8 +84,9 @@ def render_lens(cohort: dict, catalog: Catalog, locale: str = "en", detail: str 
     text = _check_locale(locale)
     personas = cohort["personas"]
     who = text["one"] if len(personas) == 1 else text["many"].format(n=len(personas))
+    joins = text["joins_one"] if len(personas) == 1 else text["joins_many"]
     lines = [f"# {text['title']}  (seed {cohort['seed']} · {text['dictionary']} {cohort['dictionary_version']})", "",
-             text["why"].format(who=who), ""]
+             text["why"].format(who=who, joins=joins), ""]
     for number, persona in enumerate(personas, 1):
         head = text["persona"] if len(personas) == 1 else f"{text['persona']} {number}"
         lines.append(f"## {head}  [{persona['persona_id']}]")

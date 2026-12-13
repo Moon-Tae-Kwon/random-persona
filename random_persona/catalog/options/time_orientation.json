@@ -1,0 +1,302 @@
+{
+ "dimension_id": "time_orientation",
+ "options": [
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.lives_week_to_week",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다가오는 한 주까지만 계획한다",
+    "en": "Plans no further than the coming week"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "cognitive_tendency": [
+      "ct:future"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.five_year_planner",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몇 년 뒤까지 계획을 세워 둔다",
+    "en": "Keeps a plan several years out"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "age_min": 13,
+    "excludes_tags": {
+     "cognitive_tendency": [
+      "ct:present"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.season_by_season",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "계절·학기·분기 단위로 생각한다",
+    "en": "Thinks in seasons and school or work terms"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.today_only",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "오늘 일만 처리하고 내일은 내일 생각한다",
+    "en": "Deals with today and lets tomorrow come"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "excludes_tags": {
+     "cognitive_tendency": [
+      "ct:future"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.looks_back_often",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "지금을 예전과 자주 견준다",
+    "en": "Often measures the present against the past"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.next_generation_view",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다음 세대에 무엇을 남기는지로 선택을 판단한다",
+    "en": "Judges choices by what they leave for those who come after"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.deadline_driven",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "다음 마감을 중심으로 생활을 짠다",
+    "en": "Organises life around the next deadline"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.always_early",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "일찍 도착하고 미리 끝낸다",
+    "en": "Arrives early and finishes ahead of time"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.always_last_minute",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "더 미룰 수 없을 때 시작한다",
+    "en": "Starts when it can no longer be put off"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.slow_and_steady",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "느리더라도 오래 꾸준히 가는 쪽을 택한다",
+    "en": "Prefers a slow pace kept up for a long time"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.bursts_and_rests",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "몰아서 하고 쉰다",
+    "en": "Works in intense bursts and then rests"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.counts_the_minutes",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "기다리는 시간을 분 단위로 의식한다",
+    "en": "Notices every minute of waiting"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.unhurried",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "좀처럼 조급해하지 않는다",
+    "en": "Rarely feels rushed"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.milestone_counter",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "자신에게 중요한 특정 날짜까지 날을 센다",
+    "en": "Counts down to a specific date that matters to them"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.time_is_money",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시간을 그 시간에 벌 수 있었을 돈으로 환산한다",
+    "en": "Converts time into what it could have earned"
+   },
+   "tags": [],
+   "applicability_rules": {
+    "requires_tags": {
+     "employment_type": [
+      "working"
+     ]
+    }
+   },
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.time_is_for_people",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "시간을 누구와 보냈는지로 잰다",
+    "en": "Measures time by who it was spent with"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  },
+  {
+   "dimension_id": "time_orientation",
+   "option_id": "time_orientation.waits_for_right_moment",
+   "parent_id": null,
+   "labels_by_locale": {
+    "ko": "알맞은 때가 있다고 믿고 기다린다",
+    "en": "Believes there is a right moment and waits for it"
+   },
+   "tags": [],
+   "applicability_rules": {},
+   "source_url": null,
+   "license": "CC0-1.0 (project-authored)",
+   "version": "0.3.0",
+   "active": true,
+   "provenance": "authored"
+  }
+ ]
+}

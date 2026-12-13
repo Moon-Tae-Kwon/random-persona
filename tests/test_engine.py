@@ -18,7 +18,7 @@ def test_bundled_dictionaries_are_valid_and_sized():
     for name in BUNDLED_CATALOGS:
         assert rp.validate_dir(name) == []
     full, starter = rp.load_catalog("full"), rp.load_catalog("starter")
-    assert (len(full.dimensions), len(full.options)) == (66, 5269)
+    assert (len(full.dimensions), len(full.options)) == (85, 5762)
     assert (len(starter.dimensions), len(starter.options)) == (8, 51)
 
 

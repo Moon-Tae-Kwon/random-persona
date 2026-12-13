@@ -53,7 +53,8 @@
    },
    "tags": [
     "working",
-    "has_career"
+    "has_career",
+    "fixed_pay"
    ],
    "applicability_rules": {
     "age_min": 19,
@@ -61,7 +62,7 @@
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -291,7 +292,8 @@
    },
    "tags": [
     "working",
-    "has_career"
+    "has_career",
+    "fixed_pay"
    ],
    "applicability_rules": {
     "age_min": 20,
@@ -299,7 +301,7 @@
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.0",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -527,7 +529,8 @@
    },
    "tags": [
     "working",
-    "has_career"
+    "has_career",
+    "fixed_pay"
    ],
    "applicability_rules": {
     "age_min": 19,
@@ -535,7 +538,7 @@
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.8",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   },
@@ -634,7 +637,8 @@
     "en": "On parental leave"
    },
    "tags": [
-    "has_career"
+    "has_career",
+    "on_leave"
    ],
    "applicability_rules": {
     "age_min": 22,
@@ -642,7 +646,7 @@
    },
    "source_url": null,
    "license": "CC0-1.0 (project-authored)",
-   "version": "0.1.8",
+   "version": "0.3.0",
    "active": true,
    "provenance": "authored"
   }

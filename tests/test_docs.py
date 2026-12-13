@@ -58,3 +58,47 @@ def test_every_documented_setting_is_read_by_the_code():
     source = "".join(p.read_text(encoding="utf-8") for p in (REPO / "random_persona").glob("*.py"))
     used = set(re.findall(r'"(RANDOM_PERSONA\w*)"', source))
     assert documented == used, documented ^ used
+
+
+def test_the_before_and_after_answers_in_the_readmes_are_the_recorded_sessions():
+    transcripts = REPO / "docs" / "assets" / "transcripts"
+    for readme, names in (("README.md", ("without-persona.md", "with-persona-seed-13.md")),
+                          ("README.ko.md", ("without-persona-ko.md", "with-persona-seed-13-ko.md"))):
+        text = (REPO / readme).read_text(encoding="utf-8")
+        for name in names:
+            recorded = (transcripts / name).read_text(encoding="utf-8").strip()
+            assert "```text\n" + recorded + "\n```" in text, f"{readme} does not quote {name} as recorded"
+    for readme, name in (("README.md", "question.txt"), ("README.ko.md", "question-ko.txt")):
+        question = (transcripts / name).read_text(encoding="utf-8").strip()
+        assert question in " ".join((REPO / readme).read_text(encoding="utf-8").split()), name
+
+
+def test_readme_images_are_built_from_current_output():
+    import subprocess
+    import sys
+    from conftest import CLEAN_ENV
+    proc = subprocess.run([sys.executable, str(REPO / "scripts" / "make_assets.py"), "--check"], cwd=REPO, env=CLEAN_ENV,
+                          capture_output=True, text=True, encoding="utf-8")
+    assert proc.returncode == 0, proc.stdout + proc.stderr
+    for readme in ("README.md", "README.ko.md"):
+        for image in re.findall(r'src="(docs/assets/[^"]+)"', (REPO / readme).read_text(encoding="utf-8")):
+            assert (REPO / image).is_file(), image
+    for svg in (REPO / "docs" / "assets").glob("*.svg"):
+        lowered = svg.read_text(encoding="utf-8").lower()
+        assert not any(bad in lowered for bad in ("<script", "href", "<image", "<foreignobject", "url(")), svg.name
+
+
+def test_claims_in_the_readme_hold(tmp_path):
+    readme = (REPO / "README.md").read_text(encoding="utf-8")
+    catalog = rp.load_catalog("full")
+    lens = run_cli("lens", "--seed", "42", cwd=tmp_path).stdout
+    assert "about 2,000 characters" in readme and 1600 <= len(lens) <= 2600
+    from conftest import read_json
+    new = read_json(REPO / "tests" / "vectors" / "consistency.json")["new_dimensions"]
+    new_options = sum(len(catalog.options_for(d)) for d in new)
+    assert f"({len(new)} dimensions, {new_options} options) are new in 0.3.0" in readme
+    assert f"분류 {len(new)}개 · 선택지 {new_options}개" in (REPO / "README.ko.md").read_text(encoding="utf-8")
+    from random_persona.frequency import DEFAULT_FREQUENCY
+    assert f"| `{DEFAULT_FREQUENCY}` (default) |" in readme and f"| `RANDOM_PERSONA_FREQUENCY` | `{DEFAULT_FREQUENCY}` |" in readme
+    for link in re.findall(r"\]\(((?!https?://|#)[^)]+)\)", readme + (REPO / "README.ko.md").read_text(encoding="utf-8")):
+        assert (REPO / link).exists(), link

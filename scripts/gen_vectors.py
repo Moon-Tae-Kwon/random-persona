@@ -29,7 +29,6 @@ tests/vectors/cohorts.json — draw(catalog, seed, count, locale)
     {"format": 1, "cases": [{
         "catalog": "full" | "starter",        bundled dictionary name
         "seed": "<decimal string>", "count": <int>, "locale": "en" | "ko",
-        "topic": "<panel topic>",
         "dictionary_version": "<str>",
         "cohort_sha256": sha256(canonical(comparable(cohort))),
         "json_sha256": sha256 of the stdout of `random-persona sample --json` for these arguments, i.e.
@@ -38,7 +37,6 @@ tests/vectors/cohorts.json — draw(catalog, seed, count, locale)
         "first_persona": the first persona in full, with "seed" as a decimal string,
         "text_sha256": {"text": render_text(cohort, catalog, locale),
                         "lens_brief": render_lens(..., "brief"), "lens_full": render_lens(..., "full"),
-                        "panel": render_panel(cohort, catalog, topic, locale, "brief"),
                         "agent_prompt": render_agent_prompt(first persona, catalog, locale)}   (each value is a sha256)
     }, ...]}
 
@@ -83,7 +81,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from random_persona import (  # noqa: E402
-    SamplingPolicy, draw, load_catalog, meaningful_relaxations, render_agent_prompt, render_lens, render_panel,
+    SamplingPolicy, draw, load_catalog, meaningful_relaxations, render_agent_prompt, render_lens,
     render_text, sample_cohort,
 )
 
@@ -144,7 +142,7 @@ def cohort_vectors(catalogs: dict) -> dict:
                     first = cohort["personas"][0]
                     printed = dict(cohort, relaxations=meaningful_relaxations(cohort))
                     return {
-                        "catalog": name, "seed": str(seed), "count": count, "locale": locale, "topic": TOPIC,
+                        "catalog": name, "seed": str(seed), "count": count, "locale": locale,
                         "dictionary_version": cohort["dictionary_version"],
                         "cohort_sha256": sha256(canonical(comparable(cohort))),
                         "json_sha256": sha256(json.dumps(printed, ensure_ascii=False, indent=1) + "\n"),
@@ -154,7 +152,6 @@ def cohort_vectors(catalogs: dict) -> dict:
                             "text": sha256(render_text(cohort, catalog, locale)),
                             "lens_brief": sha256(render_lens(cohort, catalog, locale, "brief")),
                             "lens_full": sha256(render_lens(cohort, catalog, locale, "full")),
-                            "panel": sha256(render_panel(cohort, catalog, TOPIC, locale, "brief")),
                             "agent_prompt": sha256(render_agent_prompt(first, catalog, locale)),
                         },
                     }

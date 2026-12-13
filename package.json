@@ -1,7 +1,7 @@
 {
   "name": "random-persona",
-  "version": "0.2.1",
-  "description": "Draw random fictional personas from a 66-dimension attribute dictionary - a dependency-free library and CLI. The same engine as the Python package: same seed, same people.",
+  "version": "0.3.0",
+  "description": "Draw random fictional personas from an 85-dimension attribute dictionary - a dependency-free library and CLI. The same engine as the Python package: same seed, same people.",
   "type": "module",
   "license": "MIT",
   "exports": "./js/src/index.mjs",
@@ -30,6 +30,7 @@
   "keywords": [
     "persona",
     "random",
+    "bias",
     "diversity",
     "user-research",
     "llm",
